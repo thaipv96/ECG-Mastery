@@ -71,27 +71,29 @@ button{cursor:pointer}
   width:var(--sidebar-w); flex:0 0 var(--sidebar-w); position:sticky; top:0; height:100vh;
   display:flex; flex-direction:column; background:var(--bg-elev); border-right:1px solid var(--line); z-index:40;
 }
-.brand{display:flex; align-items:center; gap:10px; padding:18px 16px 14px}
-.brand-mark{width:36px; height:36px; flex:0 0 36px; border-radius:10px}
+.brand{display:flex; align-items:center; gap:10px; padding:16px 16px 12px}
+.brand-mark{width:34px; height:34px; flex:0 0 34px; border-radius:10px}
 .brand-text{display:flex; flex-direction:column; min-width:0}
-.brand-name{font-weight:700; font-size:15.5px; letter-spacing:-.02em}
-.brand-sub{font-size:11.5px; color:var(--text-3)}
+.brand-name{font-weight:700; font-size:15px; letter-spacing:-.02em}
+.brand-sub{font-size:11px; color:var(--text-3)}
 .sidebar-close{display:none; margin-left:auto}
-.nav{flex:1; overflow-y:auto; padding:4px 10px 16px; scrollbar-width:thin}
-.nav-group{margin-top:14px; padding:0 8px 6px; font-size:11px; font-weight:650; letter-spacing:.06em; text-transform:uppercase; color:var(--text-3)}
+.nav{flex:1; overflow-y:auto; padding:2px 10px 14px; scrollbar-width:thin}
+.nav-group{margin-top:16px; padding:0 10px 4px; font-size:10.5px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--text-3); opacity:.85}
 .nav-item{
-  display:flex; align-items:center; gap:10px; width:100%; padding:8px 10px; margin:1px 0;
-  border:0; border-radius:9px; background:transparent; color:var(--text-2); font-size:14px; text-align:left;
+  display:flex; align-items:center; gap:10px; width:100%; padding:7px 10px; margin:1px 0;
+  border:0; border-radius:8px; background:transparent; color:var(--text-2); font-size:13.5px; text-align:left;
   transition:background .12s, color .12s;
 }
-.nav-item svg{width:18px; height:18px; flex:0 0 18px; opacity:.85}
+.nav-item svg{width:17px; height:17px; flex:0 0 17px; opacity:.8}
 .nav-item:hover{background:var(--surface-2); color:var(--text); text-decoration:none}
 .nav-item[aria-current="page"]{background:var(--accent-soft); color:var(--accent); font-weight:600}
 .nav-item .nav-dot{margin-left:auto; width:7px; height:7px; border-radius:50%; background:var(--accent); opacity:0}
 .nav-item[data-soon="1"]{opacity:.4; pointer-events:none}
-.sidebar-foot{padding:12px 16px 16px; border-top:1px solid var(--line); font-size:11.5px; color:var(--text-3)}
-.storage-note{font-size:11.5px; line-height:1.5; margin-bottom:8px; color:var(--text-3)}
-.storage-note .badge{display:inline-block; margin-bottom:5px; font-size:10.5px}
+.sidebar-foot{padding:10px 16px 14px; border-top:1px solid var(--line); font-size:11px; color:var(--text-3)}
+.storage-note{font-size:11px; line-height:1.45; color:var(--text-3)}
+.storage-note:empty{display:none}
+.storage-note .badge{display:inline-block; font-size:10.5px}
+.storage-note + .version{margin-top:5px}
 
 /* khối giải thích mở rộng */
 details.exp{border:1px solid var(--line); border-radius:10px; padding:10px 13px; background:var(--surface-2); margin-top:10px}
@@ -173,20 +175,20 @@ html[data-theme="dark"] .ic-moon{display:block}
 .page-title-block{min-width:0}
 
 /* ---- cards & grids ---- */
-.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2); padding:20px; box-shadow:var(--shadow-1)}
-.card.pad-lg{padding:26px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2); padding:18px; box-shadow:none}
+.card.pad-lg{padding:22px}
 .card.flat{box-shadow:none}
 .card-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px}
 .card h3{font-size:calc(var(--fs-4) * var(--content-scale))}
 .grid{display:grid; gap:16px}
-.grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.grid.auto{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.stat{background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2); padding:16px 18px}
-.stat .k{font-size:12px; color:var(--text-3); font-weight:550}
-.stat .v{font-size:28px; font-weight:680; letter-spacing:-.02em; margin-top:4px; font-variant-numeric:tabular-nums}
-.stat .s{font-size:12px; color:var(--text-3); margin-top:2px}
+.grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start}
+.grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr)); align-items:start}
+.grid.auto{grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); align-items:start}
+.stat{background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2); padding:14px 16px}
+.stat .k{font-size:11.5px; color:var(--text-3); font-weight:550}
+.stat .v{font-size:24px; font-weight:660; letter-spacing:-.02em; margin-top:2px; font-variant-numeric:tabular-nums; line-height:1.2}
+.stat .s{font-size:11.5px; color:var(--text-3); margin-top:2px}
 
 /* ---- buttons ---- */
 .btn{
@@ -209,7 +211,8 @@ html[data-theme="dark"] .ic-moon{display:block}
 .btn-row{display:flex; gap:10px; flex-wrap:wrap}
 
 /* ---- badges / chips ---- */
-.badge{display:inline-flex; align-items:center; gap:5px; padding:2px 8px; border-radius:var(--r-pill); font-size:11.5px; font-weight:600; white-space:nowrap; background:var(--surface-2); color:var(--text-2); border:1px solid var(--line)}
+.badge{display:inline-flex; align-items:center; gap:5px; padding:2px 7px; border-radius:var(--r-pill); font-size:11px; font-weight:600; white-space:nowrap; background:var(--surface-2); color:var(--text-2); border:1px solid var(--line)}
+.badge.quiet{background:transparent; color:var(--text-3)}
 .badge.accent{background:var(--accent-soft); color:var(--accent); border-color:transparent}
 .badge.red{background:var(--red-soft); color:var(--red); border-color:transparent}
 .badge.amber{background:var(--amber-soft); color:var(--amber); border-color:transparent}
@@ -596,6 +599,50 @@ input[type=range]{width:100%; accent-color:var(--accent); height:22px}
 .clean{list-style:none;padding-left:0;margin:0}
 .clean li{display:block}
 
+/* ===== tinh giản giao diện (2026-12) ===== */
+/* dải số liệu gọn: một khối, không icon, không thẻ rời */
+.stat-strip{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2)}
+.stat-strip > div{padding:11px 16px; border-left:1px solid var(--line); min-width:0}
+.stat-strip > div:first-child{border-left:0}
+.stat-strip .k{font-size:11.5px; color:var(--text-3); line-height:1.35}
+.stat-strip .v{font-size:19px; font-weight:660; letter-spacing:-.01em; font-variant-numeric:tabular-nums; line-height:1.3}
+.stat-strip .s{font-size:11px; color:var(--text-3); line-height:1.35}
+@media (max-width:820px){
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .stat-strip > div:nth-child(2n+1){border-left:0}
+  .stat-strip > div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+/* hàng tiến độ theo quyển */
+.book-row{padding:9px 0; border-bottom:1px solid var(--line)}
+.book-row:last-child{border-bottom:0}
+.book-row .rb{display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+.book-row a{font-size:13.5px; font-weight:550}
+.book-row .n{font-size:11.5px; color:var(--text-3); font-variant-numeric:tabular-nums; white-space:nowrap}
+.book-row .bar{margin-top:6px}
+.bar.slim{height:4px}
+/* danh sách mô-đun dạng hàng gọn, bỏ đoạn mô tả dài */
+.mod-list{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:8px}
+.mod-row{display:flex; align-items:center; gap:11px; padding:10px 13px; border:1px solid var(--line); border-radius:var(--r-1); background:var(--surface); color:inherit; text-decoration:none; transition:border-color .12s, background .12s}
+.mod-row:hover{text-decoration:none; border-color:var(--line-strong); background:var(--surface-2)}
+.mod-row .ic{width:30px; height:30px; flex:0 0 30px; border-radius:8px; background:var(--accent-soft); color:var(--accent); display:grid; place-items:center}
+.mod-row .ic svg{width:17px; height:17px}
+.mod-row .t{font-size:13.5px; font-weight:600; line-height:1.3; min-width:0}
+.mod-row .n{margin-left:auto; font-size:11px; color:var(--text-3); white-space:nowrap}
+/* trạng thái rỗng: gọn thành một dòng thay vì nhiều thẻ trống */
+.empty-line{font-size:12.5px; color:var(--text-3); background:var(--surface-2); border-radius:var(--r-1); padding:10px 13px; line-height:1.5}
+.hm-dim{opacity:.4}
+/* thẻ thư viện: một pill thay vì hai */
+.lib-meta{display:flex; align-items:center; gap:8px; margin-top:10px; min-width:0}
+.lib-meta .cat{font-size:11.5px; color:var(--text-3); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.lib-meta .badge{margin-left:auto; flex:0 0 auto}
+.lib-card .lib-meta{margin-top:auto; padding-top:8px}
+/* mô phỏng: nút kịch bản nhỏ, nhạt hơn để thanh trượt lên gần màn hình đầu */
+.scenario-btns{gap:4px}
+.scenario-btns .btn{min-height:29px; padding:4px 8px; font-size:11.5px; font-weight:500; border-color:transparent; background:var(--surface-2); color:var(--text-2); border-radius:7px}
+.scenario-btns .btn:hover{background:var(--surface-3); color:var(--text); border-color:transparent}
+.scenario-btns .btn.on{background:var(--accent-soft); color:var(--accent); font-weight:600; border-color:transparent}
+.sim-controls .grp{margin-bottom:12px}
+
 </style>
 </head>
 <body>
@@ -619,7 +666,7 @@ input[type=range]{width:100%; accent-color:var(--accent); height:22px}
     <nav class="nav" id="nav"></nav>
     <div class="sidebar-foot">
       <div class="storage-note" id="storage-note"></div>
-      <div class="version">v1.0 · Dữ liệu lưu cục bộ trên thiết bị</div>
+      <div class="version">v1.0 · Dữ liệu lưu trên thiết bị</div>
     </div>
   </aside>
 
@@ -6000,84 +6047,84 @@ window.DATA = window.DATA || {};
   const r = (m) => m; // readability
 
   /* ---------- 1–12: normal rhythms, baseline patterns ---------- */
-  ECG('e001', 'Nhịp xoang bình thường', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 72 }), {
+  ECG('e001', 'Nhịp xoang bình thường', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 72, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang đều', axis: 60,
     f: ['P dương ở II, aVF; âm ở aVR', 'PR khoảng 160 ms, mỗi P có một QRS', 'QRS hẹp khoảng 88 ms', 'T dương ở V3–V6, không ST chênh'],
     i: 'Điện tâm đồ nhịp xoang bình thường, tần số 72 lần/phút, các khoảng dẫn truyền và hình thái ST-T trong giới hạn.',
     ddx: ['Nhịp xoang bình thường'], c: 'Mẫu tham chiếu để so sánh mọi bất thường khác.',
     l: ['Dùng mẫu này để luyện quy trình 12 bước.', 'Ghi nhớ biên độ và thời gian bình thường của P, PR, QRS, QT.']
   });
-  ECG('e002', 'Nhịp xoang chậm', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 46 }), {
+  ECG('e002', 'Nhịp xoang chậm', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 46, pr: 160, qrs: 88, qt: 470, axis: 55 }), {
     rhythm: 'Nhịp xoang chậm', axis: 55,
     f: ['Tần số khoảng 46 lần/phút', 'P bình thường, PR 160 ms', 'QT kéo dài theo tần số nhưng QTc bình thường'],
     i: 'Nhịp xoang chậm. Cần đối chiếu triệu chứng, thuốc và bệnh nền trước khi kết luận bệnh lý.',
     ddx: ['Nhịp xoang chậm sinh lý', 'Suy giáp', 'Tác dụng thuốc chẹn beta hoặc chẹn calci'], c: 'Thường gặp ở vận động viên hoặc khi ngủ; có thể do thuốc.',
     l: ['Nhịp chậm không đồng nghĩa bệnh lý.', 'Luôn tính QTc khi nhịp chậm vì QT có thể trông dài giả tạo.']
   });
-  ECG('e003', 'Nhịp xoang nhanh', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 124 }), {
+  ECG('e003', 'Nhịp xoang nhanh', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 124, pr: 140, qrs: 86, qt: 320, axis: 70 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 70,
     f: ['Tần số khoảng 124 lần/phút', 'Mỗi QRS có P đi trước với PR hằng định', 'P có thể chồng lên T ở tần số cao'],
     i: 'Nhịp nhanh xoang. Cần tìm nguyên nhân: sốt, đau, mất nước, thiếu máu, cường giáp, suy tim.',
     ddx: ['Nhịp nhanh xoang', 'SVT', 'Cuồng nhĩ 2:1'], c: 'Đáp ứng sinh lý với nhu cầu tăng chuyển hoá hoặc giao cảm.',
     l: ['Phân biệt với SVT dựa vào P rõ và khởi phát từ từ.', 'Điều trị nguyên nhân, không chỉ làm chậm nhịp.']
   });
-  ECG('e004', 'Loạn nhịp xoang', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 66, rhythm: 'sinus_arr' }), {
+  ECG('e004', 'Loạn nhịp xoang', 'Nhịp xoang & biến thể', 'beginner', r({ hr: 66, rhythm: 'sinus_arr', arrhythmia: true, pr: 160, qrs: 88, qt: 420, axis: 60 }), {
     rhythm: 'Loạn nhịp xoang', axis: 60,
     f: ['RR thay đổi theo chu kỳ hô hấp', 'Mọi P giống nhau, PR hằng định', 'Không có phức bộ đến sớm bất thường'],
     i: 'Loạn nhịp xoang — biến thể sinh lý thường gặp ở người trẻ, liên quan trương lực phế vị.',
     ddx: ['Loạn nhịp xoang', 'Ngoại tâm thu nhĩ', 'Rung nhĩ chậm'], c: 'Thường lành tính, không cần điều trị.',
     l: ['Phân biệt với ngoại tâm thu: P đồng nhất và PR không đổi.', 'Tính tần số trung bình khi nhịp không đều.']
   });
-  ECG('e005', 'Nhịp xoang với phì đại thất trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 68, lvh: true }), {
+  ECG('e005', 'Nhịp xoang với phì đại thất trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 68, lvh: true, pr: 170, qrs: 104, qt: 410, axis: 10 }), {
     rhythm: 'Nhịp xoang đều', axis: 10,
     f: ['Biên độ R ở V5–V6 cao, S ở V1–V2 sâu', 'Đáp ứng tiêu chuẩn điện thế phì đại thất trái', 'ST chênh xuống nhẹ và T đảo ở V5–V6 (strain)'],
     i: 'Phì đại thất trái kèm biến đổi ST-T kiểu strain. Cần đối chiếu tăng huyết áp, bệnh van và bệnh cơ tim.',
     ddx: ['Phì đại thất trái', 'Bệnh cơ tim phì đại', 'Tác dụng digoxin'], c: 'Hình ảnh thường gặp ở tăng huyết áp lâu năm.',
     l: ['Tiêu chuẩn điện thế có độ nhạy thấp.', 'ST-T strain khác thiếu máu cục bộ cấp ở chỗ lan toả và đi kèm QRS cao.']
   });
-  ECG('e006', 'Điện thế thấp', 'Bệnh toàn thân', 'intermediate', r({ hr: 84, lowVoltage: true }), {
+  ECG('e006', 'Điện thế thấp', 'Bệnh toàn thân', 'intermediate', r({ hr: 84, lowVoltage: true, pr: 160, qrs: 90, qt: 380, axis: 50 }), {
     rhythm: 'Nhịp xoang đều', axis: 50,
     f: ['QRS < 5 mm ở tất cả chuyển đạo chi', 'Biên độ P và T cũng giảm', 'Không có ST chênh rõ'],
     i: 'Điện thế thấp lan toả. Cần tìm tràn dịch màng ngoài tim, béo phì, khí phế thũng, suy giáp hoặc bệnh cơ tim.',
     ddx: ['Tràn dịch màng ngoài tim', 'Khí phế thũng', 'Suy giáp', 'Béo phì'], c: 'Xác nhận hiệu chuẩn 10 mm/mV trước khi kết luận.',
     l: ['Điện thế thấp là dấu hiệu cần tìm nguyên nhân ngoài tim.', 'Kèm nhịp nhanh và tụt huyết áp phải nghĩ chèn ép tim.']
   });
-  ECG('e007', 'Nhịp bộ nối', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 46, rhythm: 'junctional' }), {
+  ECG('e007', 'Nhịp bộ nối', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 46, rhythm: 'junctional', qrs: 88, qt: 450, axis: 45 }), {
     rhythm: 'Nhịp bộ nối', axis: 45,
     f: ['QRS hẹp, tần số khoảng 46 lần/phút', 'Không thấy P trước QRS', 'Có thể thấy P âm sau QRS hoặc P ẩn trong QRS'],
     i: 'Nhịp bộ nối, nhịp thoát khi nút xoang không hoạt động đủ.',
     ddx: ['Nhịp bộ nối', 'Nhịp xoang chậm với P ẩn', 'Block AV độ III'], c: 'Gặp sau phẫu thuật tim, tăng trương lực phế vị, tác dụng thuốc.',
     l: ['QRS hẹp với tần số 40–60 gợi ý nguồn bộ nối.', 'Tìm nguyên nhân nút xoang ngừng hoạt động.']
   });
-  ECG('e008', 'Nhịp thoát thất', 'Loạn nhịp thất', 'advanced', r({ hr: 32, rhythm: 'ivr', qrs: 150 }), {
+  ECG('e008', 'Nhịp thoát thất', 'Loạn nhịp thất', 'advanced', r({ hr: 32, rhythm: 'ivr', qrs: 152, axis: -60, ectopicMorph: 'pvc_rv' }), {
     rhythm: 'Nhịp thoát thất (bộ nối thất)', axis: -60,
     f: ['QRS rộng khoảng 150 ms', 'Tần số rất chậm 30–35 lần/phút', 'Không có P dẫn truyền'],
     i: 'Nhịp thoát thất chậm — tình huống có thể mất ổn định huyết động, cần đánh giá khẩn.',
     ddx: ['Nhịp thoát thất', 'Block AV độ III', 'Tăng kali máu nặng'], c: 'Thường là cơ chế bảo vệ khi dẫn truyền trên thất thất bại.',
     l: ['QRS rộng + tần số rất chậm là cảnh báo.', 'Cần theo dõi và chuẩn bị hỗ trợ nhịp.']
   });
-  ECG('e009', 'Tạo nhịp thất', 'Máy tạo nhịp', 'intermediate', r({ hr: 60, rhythm: 'paced', qrs: 150 }), {
+  ECG('e009', 'Tạo nhịp thất', 'Máy tạo nhịp', 'intermediate', r({ hr: 60, rhythm: 'paced', pacedMode: 'ventricular', qrs: 152, axis: -30 }), {
     rhythm: 'Nhịp tạo nhịp thất', axis: -30,
     f: ['Xung tạo nhịp nhỏ trước mỗi QRS', 'QRS rộng, hình dạng giống block nhánh trái', 'Tần số đúng cài đặt khoảng 60'],
     i: 'Nhịp tạo nhịp thất đều, chức năng máy có vẻ bình thường. Cần kiểm tra máy định kỳ.',
     ddx: ['Tạo nhịp thất', 'Nhịp thoát thất', 'Block nhánh trái'], c: 'Bệnh nhân có máy tạo nhịp cấy ghép.',
     l: ['Tìm xung tạo nhịp (spike) trước QRS.', 'QRS rộng là bình thường với tạo nhịp thất.']
   });
-  ECG('e010', 'Block AV độ I', 'Block AV', 'beginner', r({ hr: 62, pr: 280 }), {
+  ECG('e010', 'Block AV độ I', 'Block AV', 'beginner', r({ hr: 62, rhythm: 'avb1', pr: 280, qrs: 88, qt: 420, axis: 55 }), {
     rhythm: 'Nhịp xoang đều, block AV độ I', axis: 55,
     f: ['PR kéo dài khoảng 280 ms', 'Mỗi P đều có QRS theo sau', 'QRS hẹp'],
     i: 'Block AV độ I. Thường lành tính nhưng cần xem xét thuốc và bệnh dẫn truyền.',
     ddx: ['Block AV độ I', 'Tác dụng thuốc chẹn beta/chẹn calci', 'Tăng trương lực phế vị'], c: 'Có thể gặp ở người khoẻ mạnh hoặc do thuốc.',
     l: ['PR > 200 ms với 1:1 dẫn truyền là block AV độ I.', 'Theo dõi nếu PR tiếp tục dài ra.']
   });
-  ECG('e011', 'Trục lệch trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 70, axis: -50 }), {
+  ECG('e011', 'Trục lệch trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 70, axis: -50, pr: 160, qrs: 92, qt: 400 }), {
     rhythm: 'Nhịp xoang đều', axis: -50,
     f: ['I dương, II và aVF âm', 'Trục khoảng −50°', 'QRS hẹp, không có block nhánh hoàn toàn'],
     i: 'Trục lệch trái. Nghĩ đến block phân nhánh trái trước hoặc phì đại thất trái.',
     ddx: ['Block phân nhánh trái trước', 'Phì đại thất trái', 'Nhồi máu thành dưới cũ'], c: 'Cần so sánh với ECG trước và đánh giá lâm sàng.',
     l: ['Lệch trái < −30° mới có ý nghĩa.', 'Kiểm tra II để phân biệt với trục bình thường.']
   });
-  ECG('e012', 'Trục lệch phải', 'Bệnh tim phải', 'intermediate', r({ hr: 78, axis: 115 }), {
+  ECG('e012', 'Trục lệch phải', 'Bệnh tim phải', 'intermediate', r({ hr: 78, axis: 115, pr: 160, qrs: 92, qt: 400, leads: {V1: {r: 0.45,s: -0.55}} }), {
     rhythm: 'Nhịp xoang đều', axis: 115,
     f: ['I âm, III dương mạnh', 'Trục khoảng +115°', 'Có thể kèm R cao ở V1'],
     i: 'Trục lệch phải. Nghĩ đến phì đại thất phải, bệnh phổi mạn hoặc block phân nhánh sau.',
@@ -6086,56 +6133,56 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 13–20: atrial arrhythmias ---------- */
-  ECG('e013', 'Rung nhĩ đáp ứng thất trung bình', 'Loạn nhịp nhĩ', 'beginner', r({ hr: 96, rhythm: 'af' }), {
+  ECG('e013', 'Rung nhĩ đáp ứng thất trung bình', 'Loạn nhịp nhĩ', 'beginner', r({ hr: 96, rhythm: 'af', qrs: 88, fibAmp: 0.05, axis: 60 }), {
     rhythm: 'Rung nhĩ', axis: 60,
     f: ['Không có sóng P rõ', 'Đường nền rung nhỏ', 'RR không đều hoàn toàn', 'QRS hẹp'],
     i: 'Rung nhĩ với đáp ứng thất trung bình. Cần đánh giá nguy cơ huyết khối và triệu chứng.',
     ddx: ['Rung nhĩ', 'Cuồng nhĩ dẫn truyền thay đổi', 'Nhịp nhĩ đa ổ'], c: 'Loạn nhịp bền vững phổ biến nhất.',
     l: ['Chẩn đoán dựa vào không có P + RR không đều.', 'Tính tần số bằng cách đếm QRS trong 6–10 giây.']
   });
-  ECG('e014', 'Rung nhĩ đáp ứng thất chậm', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 58, rhythm: 'af' }), {
+  ECG('e014', 'Rung nhĩ đáp ứng thất chậm', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 58, rhythm: 'af', qrs: 88, fibAmp: 0.05, axis: 55 }), {
     rhythm: 'Rung nhĩ', axis: 55,
     f: ['Không có P, nền rung', 'RR không đều', 'Tần số thất khoảng 55–60'],
     i: 'Rung nhĩ với đáp ứng thất chậm — có thể do thuốc điều trị hoặc bệnh nút AV kèm theo.',
     ddx: ['Rung nhĩ chậm', 'Rung nhĩ + block AV', 'Tác dụng thuốc'], c: 'Cần kiểm tra thuốc chẹn nút AV.',
     l: ['Rung nhĩ không có nghĩa là tần số thất nhanh.', 'Đáp ứng chậm có thể gây mệt, ngất.']
   });
-  ECG('e015', 'Rung nhĩ đáp ứng thất nhanh', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 156, rhythm: 'af' }), {
+  ECG('e015', 'Rung nhĩ đáp ứng thất nhanh', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 156, rhythm: 'af', qrs: 88, fibAmp: 0.065, axis: 70 }), {
     rhythm: 'Rung nhĩ', axis: 70,
     f: ['RR rất không đều, nhiều khoảng ngắn', 'Không có P', 'QRS hẹp, có thể có biến đổi dẫn truyền'],
     i: 'Rung nhĩ đáp ứng thất nhanh. Cần đánh giá huyết động và kiểm soát tần số theo chỉ định.',
     ddx: ['Rung nhĩ nhanh', 'WPW + rung nhĩ', 'Nhịp nhanh nhĩ đa ổ'], c: 'Có thể gây suy tim do nhịp nhanh.',
     l: ['Rung nhĩ nhanh có thể giống SVT.', 'Nghi WPW nếu QRS rộng và không đều.']
   });
-  ECG('e016', 'Cuồng nhĩ dẫn truyền 2:1', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 150, rhythm: 'flutter', avRatio: 2 }), {
+  ECG('e016', 'Cuồng nhĩ dẫn truyền 2:1', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 150, rhythm: 'flutter', avRatio: 2, qrs: 88, flutterAmp: 0.22, rhythmLead: 'V1', axis: 70 }), {
     rhythm: 'Cuồng nhĩ 2:1', axis: 70,
     f: ['Sóng F đều khoảng 300 lần/phút', 'Mỗi QRS đi kèm hai sóng F', 'Tần số thất khoảng 150, đều'],
     i: 'Cuồng nhĩ 2:1. Tần số thất 150 đều là hình ảnh kinh điển, cần phân biệt với SVT.',
     ddx: ['Cuồng nhĩ 2:1', 'Nhịp nhanh xoang', 'AVNRT'], c: 'Thường gặp ở bệnh nhân lớn tuổi, bệnh tim cấu trúc.',
     l: ['150 đều là con số gợi ý cuồng nhĩ 2:1.', 'Tìm sóng F ở II, III, aVF hoặc V1.']
   });
-  ECG('e017', 'Cuồng nhĩ dẫn truyền 3:1', 'Loạn nhịp nhĩ', 'advanced', r({ hr: 100, rhythm: 'flutter', avRatio: 3 }), {
+  ECG('e017', 'Cuồng nhĩ dẫn truyền 3:1', 'Loạn nhịp nhĩ', 'advanced', r({ hr: 100, rhythm: 'flutter', avRatio: 3, qrs: 88, flutterAmp: 0.22, rhythmLead: 'V1', axis: 65 }), {
     rhythm: 'Cuồng nhĩ 3:1', axis: 65,
     f: ['Sóng F khoảng 300/phút', 'Ba sóng F cho mỗi QRS', 'Tần số thất khoảng 100'],
     i: 'Cuồng nhĩ 3:1 với sóng F rõ giữa các QRS.',
     ddx: ['Cuồng nhĩ 3:1', 'Nhịp nhanh nhĩ', 'Rung nhĩ thô'], c: 'Tỉ lệ dẫn truyền cố định giúp nhận diện sóng F.',
     l: ['Đếm sóng F giữa hai QRS để xác định tỉ lệ.', 'Sóng F thường âm ở II, III, aVF.']
   });
-  ECG('e018', 'Cuồng nhĩ dẫn truyền 4:1', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 75, rhythm: 'flutter', avRatio: 4 }), {
+  ECG('e018', 'Cuồng nhĩ dẫn truyền 4:1', 'Loạn nhịp nhĩ', 'intermediate', r({ hr: 75, rhythm: 'flutter', avRatio: 4, qrs: 88, flutterAmp: 0.24, rhythmLead: 'V1', axis: 60 }), {
     rhythm: 'Cuồng nhĩ 4:1', axis: 60,
     f: ['Sóng F đều, rõ', 'Bốn sóng F mỗi QRS', 'Tần số thất khoảng 75, đều'],
     i: 'Cuồng nhĩ 4:1. Nhịp thất không nhanh nhưng vẫn cần đánh giá nguy cơ huyết khối.',
     ddx: ['Cuồng nhĩ 4:1', 'Rung nhĩ chậm', 'Nhịp xoang với artefact'], c: 'Dễ bị bỏ qua vì tần số thất bình thường.',
     l: ['Luôn nhìn kỹ đường nền giữa các QRS.', 'Cuồng nhĩ cũng có nguy cơ huyết khối như rung nhĩ.']
   });
-  ECG('e019', 'Nhịp nhanh nhĩ đa ổ (MAT)', 'Loạn nhịp nhĩ', 'advanced', r({ hr: 108, rhythm: 'mat' }), {
+  ECG('e019', 'Nhịp nhanh nhĩ đa ổ (MAT)', 'Loạn nhịp nhĩ', 'advanced', r({ hr: 108, rhythm: 'mat', qrs: 88, qt: 360, axis: 60 }), {
     rhythm: 'Nhịp nhanh nhĩ đa ổ', axis: 55,
     f: ['Ít nhất ba hình dạng P khác nhau', 'RR không đều', 'Tần số khoảng 108'],
     i: 'Nhịp nhanh nhĩ đa ổ. Thường gặp trong bệnh phổi nặng, thiếu oxy, rối loạn điện giải.',
     ddx: ['MAT', 'Rung nhĩ', 'Ngoại tâm thu nhĩ nhiều ổ'], c: 'Điều trị nguyên nhân là chính.',
     l: ['Cần thấy ≥ 3 hình dạng P để chẩn đoán.', 'Khác rung nhĩ ở chỗ vẫn có P.']
   });
-  ECG('e020', 'Ngoại tâm thu nhĩ', 'Loạn nhịp nhĩ', 'beginner', r({ hr: 72, rhythm: 'pac' }), {
+  ECG('e020', 'Ngoại tâm thu nhĩ', 'Loạn nhịp nhĩ', 'beginner', r({ hr: 72, rhythm: 'pac', extraCount: 2, qrs: 88, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang có ngoại tâm thu nhĩ', axis: 60,
     f: ['Một phức bộ đến sớm với P khác hình dạng', 'QRS hẹp theo sau', 'Khoảng nghỉ sau ngoại tâm thu'],
     i: 'Ngoại tâm thu nhĩ đơn độc, thường lành tính.',
@@ -6144,63 +6191,63 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 21–30: ventricular arrhythmias ---------- */
-  ECG('e021', 'Ngoại tâm thu thất', 'Loạn nhịp thất', 'beginner', r({ hr: 76, rhythm: 'pvc', qrs: 140 }), {
+  ECG('e021', 'Ngoại tâm thu thất', 'Loạn nhịp thất', 'beginner', r({ hr: 76, rhythm: 'pvc', extraCount: 2, ectopicMorph: 'pvc_rv', ectopicQrs: 150, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang có ngoại tâm thu thất', axis: 60,
     f: ['Phức bộ đến sớm, QRS rộng > 140 ms', 'Không có P trước phức bộ này', 'ST-T ngược chiều QRS chính'],
     i: 'Ngoại tâm thu thất đơn độc. Cần đánh giá tần suất và bệnh tim nền.',
     ddx: ['Ngoại tâm thu thất', 'Ngoại tâm thu nhĩ dẫn truyền lệch', 'Nhịp thoát thất'], c: 'Rất thường gặp; phần lớn lành tính ở người không có bệnh tim.',
     l: ['QRS rộng, không P trước, nghỉ bù.', 'Đếm số ngoại tâm thu/24 giờ nếu cần đánh giá.']
   });
-  ECG('e022', 'Ngoại tâm thu thất nhịp đôi (bigeminy)', 'Loạn nhịp thất', 'intermediate', r({ hr: 70, rhythm: 'bigeminy', qrs: 140 }), {
+  ECG('e022', 'Ngoại tâm thu thất nhịp đôi (bigeminy)', 'Loạn nhịp thất', 'intermediate', r({ hr: 70, rhythm: 'bigeminy', ectopicMorph: 'pvc_rv', ectopicQrs: 150, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang, ngoại tâm thu thất xen kẽ', axis: 60,
     f: ['Một phức bộ xoang — một phức bộ rộng xen kẽ', 'Quy luật đều đặn', 'QRS rộng có hình dạng giống nhau'],
     i: 'Ngoại tâm thu thất nhịp đôi, đơn dạng. Cần tìm bệnh tim thiếu máu hoặc rối loạn điện giải.',
     ddx: ['Bigeminy thất', 'Bigeminy nhĩ dẫn truyền lệch', 'Block AV 3:2'], c: 'Có thể gây hồi hộp, cảm giác nhịp đập mạnh.',
     l: ['Nhận diện quy luật bằng cách đo các khoảng RR xen kẽ.', 'Đơn dạng gợi ý một ổ ngoại vị.']
   });
-  ECG('e023', 'Ngoại tâm thu thất nhịp ba (trigeminy)', 'Loạn nhịp thất', 'intermediate', r({ hr: 72, rhythm: 'trigeminy', qrs: 140 }), {
+  ECG('e023', 'Ngoại tâm thu thất nhịp ba (trigeminy)', 'Loạn nhịp thất', 'intermediate', r({ hr: 72, rhythm: 'trigeminy', ectopicMorph: 'pvc_rv', ectopicQrs: 150, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang, ngoại tâm thu thất mỗi ba phức bộ', axis: 60,
     f: ['Hai phức bộ xoang rồi một phức bộ rộng', 'Quy luật lặp lại', 'QRS rộng đơn dạng'],
     i: 'Ngoại tâm thu thất nhịp ba, đơn dạng.',
     ddx: ['Trigeminy thất', 'Bigeminy nhĩ', 'Nhịp xoang có artefact'], c: 'Thường gặp ở bệnh nhân có bệnh tim.',
     l: ['Đếm chu kỳ để xác định bigeminy/trigeminy.', 'Đánh giá triệu chứng và bệnh nền.']
   });
-  ECG('e024', 'Hai ngoại tâm thu thất liên tiếp (couplet)', 'Loạn nhịp thất', 'advanced', r({ hr: 74, rhythm: 'couplet', qrs: 140 }), {
+  ECG('e024', 'Hai ngoại tâm thu thất liên tiếp (couplet)', 'Loạn nhịp thất', 'advanced', r({ hr: 74, rhythm: 'couplet', ectopicMorph: 'pvc_rv', ectopicQrs: 150, coupletRate: 150, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang có couplet thất', axis: 55,
     f: ['Hai phức bộ rộng liên tiếp', 'Không có P giữa hai phức bộ', 'Sau đó là khoảng nghỉ'],
     i: 'Couplet ngoại tâm thu thất — mức độ nặng hơn ngoại tâm thu đơn độc, cần đánh giá chuyên khoa.',
     ddx: ['Couplet thất', 'NSVT ngắn', 'Dẫn truyền lệch'], c: 'Có thể là dấu hiệu của bệnh tim cấu trúc.',
     l: ['≥ 3 phức bộ liên tiếp là nhịp nhanh thất.', 'Couplet cần đánh giá bệnh tim nền.']
   });
-  ECG('e025', 'Nhịp nhanh thất không bền (NSVT)', 'Loạn nhịp thất', 'advanced', r({ hr: 78, rhythm: 'nsvt', qrs: 150 }), {
+  ECG('e025', 'Nhịp nhanh thất không bền (NSVT)', 'Loạn nhịp thất', 'advanced', r({ hr: 78, rhythm: 'nsvt', nsvtRate: 165, ectopicMorph: 'pvc_rv', ectopicQrs: 155, pr: 160, qrs: 88, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang có chuỗi nhịp nhanh thất ngắn', axis: 50,
     f: ['Chuỗi bốn phức bộ rộng, tần số nhanh', 'Tự kết thúc', 'Trở lại nhịp xoang'],
     i: 'NSVT ngắn. Cần đánh giá chức năng thất trái và bệnh mạch vành.',
     ddx: ['NSVT', 'VT bền vững', 'Dẫn truyền lệch'], c: 'Có ý nghĩa tiên lượng ở bệnh nhân có bệnh tim cấu trúc.',
     l: ['Đếm số phức bộ trong chuỗi.', 'Đánh giá triệu chứng và bệnh nền.']
   });
-  ECG('e026', 'Nhịp nhanh thất đều', 'Loạn nhịp thất', 'advanced', r({ hr: 168, rhythm: 'vt', qrs: 160 }), {
+  ECG('e026', 'Nhịp nhanh thất đều', 'Loạn nhịp thất', 'advanced', r({ hr: 168, rhythm: 'vt', ectopicMorph: 'pvc_rv', ectopicQrs: 162, dissociatedP: true, atrialRate: 84, axis: -45 }), {
     rhythm: 'Nhịp nhanh thất', axis: -100,
     f: ['QRS rộng đều khoảng 160 ms', 'Tần số khoảng 170 lần/phút', 'Không thấy quan hệ P – QRS'],
     i: 'Nhịp nhanh thất đều. Cần xử trí như VT cho đến khi chứng minh ngược lại.',
     ddx: ['Nhịp nhanh thất', 'SVT dẫn truyền lệch', 'Nhịp nhanh có tiền kích thích'], c: 'Nhịp nhanh QRS rộng luôn cần đánh giá khẩn.',
     l: ['Phân ly nhĩ – thất là dấu hiệu mạnh của VT.', 'Không dùng thuốc chẹn calci khi chưa loại trừ VT.']
   });
-  ECG('e027', 'Nhịp nhanh thất chậm', 'Loạn nhịp thất', 'advanced', r({ hr: 130, rhythm: 'vt', qrs: 150 }), {
+  ECG('e027', 'Nhịp nhanh thất chậm', 'Loạn nhịp thất', 'advanced', r({ hr: 130, rhythm: 'vt', ectopicMorph: 'pvc_lv', ectopicQrs: 154, dissociatedP: true, atrialRate: 90, axis: 120 }), {
     rhythm: 'Nhịp nhanh thất', axis: -80,
     f: ['QRS rộng đều, tần số khoảng 130', 'Có thể thấy P phân ly', 'Không ST-T bình thường'],
     i: 'Nhịp nhanh thất. Cần đánh giá huyết động và xử trí theo phác đồ.',
     ddx: ['VT', 'SVT + block nhánh', 'Nhịp nhanh bộ nối có block nhánh'], c: 'Có thể dung nạp tốt tạm thời nhưng vẫn nguy hiểm.',
     l: ['QRS rộng + tần số nhanh = nghi VT.', 'Tụt huyết áp là dấu hiệu mất ổn định.']
   });
-  ECG('e028', 'Xoắn đỉnh', 'Rối loạn nhịp ác tính', 'advanced', r({ hr: 220, rhythm: 'torsades', qrs: 160, qt: 520 }), {
+  ECG('e028', 'Xoắn đỉnh', 'Rối loạn nhịp ác tính', 'advanced', r({ hr: 220, rhythm: 'torsades', ectopicMorph: 'pvc_rv', ectopicQrs: 175, qt: 540, twistPeriod: 1.55, axis: -30 }), {
     rhythm: 'Xoắn đỉnh', axis: 0,
     f: ['QRS rộng, biên độ tăng giảm theo chu kỳ', 'Trục xoắn quanh đường nền', 'QT dài trước cơn'],
     i: 'Xoắn đỉnh trên nền QT dài — loạn nhịp nguy hiểm, cần xử trí ngay.',
     ddx: ['Xoắn đỉnh', 'Rung thất', 'VT đa dạng'], c: 'Thường do thuốc kéo dài QT, hạ kali, hạ magiê.',
     l: ['Xoắn đỉnh là dạng VT đa dạng liên quan QT dài.', 'Cần kiểm tra điện giải và thuốc ngay.']
   });
-  ECG('e029', 'Rung thất', 'Rối loạn nhịp ác tính', 'advanced', r({ hr: 300, rhythm: 'vf' }), {
+  ECG('e029', 'Rung thất', 'Rối loạn nhịp ác tính', 'advanced', r({ hr: 300, rhythm: 'vf', vfCoarse: true }), {
     rhythm: 'Rung thất', axis: null,
     f: ['Không có sóng P, QRS, T rõ', 'Dao động hỗn loạn biên độ khác nhau', 'Không có phức bộ hiệu quả'],
     i: 'Rung thất — ngừng tuần hoàn, cần hồi sinh tim phổi và khử rung ngay.',
@@ -6214,14 +6261,14 @@ window.DATA = window.DATA || {};
     ddx: ['Vô tâm thu', 'Rung thất mịn', 'Điện cực tuột'], c: 'Tình huống ngừng tuần hoàn.',
     l: ['Luôn kiểm tra điện cực và tăng gain trước khi kết luận.', 'Điều trị theo phác đồ hồi sinh.']
   });
-  ECG('e031', 'Nhịp bộ nối chậm', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 40, rhythm: 'junctional' }), {
+  ECG('e031', 'Nhịp bộ nối chậm', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 40, rhythm: 'junctional', qrs: 88, qt: 460, axis: 45 }), {
     rhythm: 'Nhịp bộ nối', axis: 40,
     f: ['QRS hẹp, tần số 40', 'Không có P trước QRS', 'Nhịp đều'],
     i: 'Nhịp bộ nối chậm, cần đánh giá triệu chứng và nguyên nhân.',
     ddx: ['Nhịp bộ nối', 'Block AV độ III', 'Tăng kali máu'], c: 'Có thể do thuốc hoặc tổn thương nút xoang.',
     l: ['QRS hẹp + tần số 40–60 = bộ nối.', 'Tìm nguyên nhân ngừng xoang.']
   });
-  ECG('e032', 'Nhịp nhanh bộ nối', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 100, rhythm: 'junctional', retrogradeP: true }), {
+  ECG('e032', 'Nhịp nhanh bộ nối', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 100, rhythm: 'junctional', retrogradeP: true, rp: 0.085, qrs: 86, qt: 340, axis: 50 }), {
     rhythm: 'Nhịp nhanh bộ nối', axis: 35,
     f: ['QRS hẹp, tần số khoảng 100', 'P âm sau QRS (thoái lui)', 'PR rất ngắn hoặc P sau QRS'],
     i: 'Nhịp nhanh bộ nối với P thoái lui — gợi ý nguồn gốc nút AV.',
@@ -6230,70 +6277,70 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 33–41: AV blocks and bundle branch blocks ---------- */
-  ECG('e033', 'Block AV độ II kiểu Mobitz I', 'Block AV', 'intermediate', r({ hr: 58, rhythm: 'avb2i', pr: 200 }), {
+  ECG('e033', 'Block AV độ II kiểu Mobitz I', 'Block AV', 'intermediate', r({ hr: 58, rhythm: 'avb2i', pr: 180, group: 4, qrs: 90, qt: 430, axis: 55 }), {
     rhythm: 'Block AV độ II Mobitz I', axis: 55,
     f: ['PR dài dần qua các phức bộ', 'Một QRS bị mất sau P không dẫn truyền', 'Chu kỳ lặp lại'],
     i: 'Block AV độ II kiểu Wenckebach. Thường lành tính, hay gặp ở người trẻ khi ngủ.',
     ddx: ['Mobitz I', 'Block AV độ I', 'Ngoại tâm thu nhĩ bị block'], c: 'Thường do tăng trương lực phế vị hoặc thuốc.',
     l: ['PR dài dần rồi mất QRS là đặc trưng.', 'Thường không cần máy tạo nhịp nếu không triệu chứng.']
   });
-  ECG('e034', 'Block AV độ II kiểu Mobitz II', 'Block AV', 'advanced', r({ hr: 50, rhythm: 'avb2ii', pr: 180, qrs: 130 }), {
+  ECG('e034', 'Block AV độ II kiểu Mobitz II', 'Block AV', 'advanced', r({ hr: 50, rhythm: 'avb2ii', pr: 180, group: 3, morph: 'rbbb', qrs: 134, qt: 450, axis: 45 }), {
     rhythm: 'Block AV độ II Mobitz II', axis: -30,
     f: ['PR hằng định trước các phức bộ dẫn truyền', 'QRS bị mất đột ngột', 'QRS có thể rộng'],
     i: 'Block AV độ II kiểu Mobitz II — nguy cơ cao tiến triển thành block hoàn toàn, cần đánh giá chuyên khoa.',
     ddx: ['Mobitz II', 'Block AV độ III', 'Nhịp chậm xoang với ngoại tâm thu bị block'], c: 'Tổn thương dưới nút AV.',
     l: ['PR hằng định + mất QRS đột ngột là Mobitz II.', 'Cần đánh giá đặt máy tạo nhịp.']
   });
-  ECG('e035', 'Block AV độ I kèm block nhánh phải', 'Block AV', 'advanced', r({ hr: 64, pr: 280, qrs: 140 }), {
+  ECG('e035', 'Block AV độ I kèm block nhánh phải', 'Block AV', 'advanced', r({ hr: 64, rhythm: 'avb1', pr: 290, morph: 'rbbb', qrs: 140, qt: 430, axis: 50 }), {
     rhythm: 'Nhịp xoang, block AV độ I + RBBB', axis: 60,
     f: ['PR kéo dài 280 ms', 'QRS rộng 140 ms, hình rSR′ ở V1', 'P và QRS 1:1'],
     i: 'Block AV độ I kết hợp block nhánh phải — bệnh dẫn truyền lan rộng.',
     ddx: ['Block AV độ I + RBBB', 'Block hai bó', 'Brugada'], c: 'Cần đánh giá bệnh dẫn truyền toàn bộ.',
     l: ['Phối hợp block AV và block nhánh gợi ý bệnh hệ dẫn truyền.', 'Xem xét block hai bó.']
   });
-  ECG('e036', 'Block nhánh phải', 'Block nhánh', 'intermediate', r({ hr: 70, qrs: 140, leads: { V1: { r: 0.25, s: -0.5, r2: 0.6 } } }), {
+  ECG('e036', 'Block nhánh phải', 'Block nhánh', 'intermediate', r({ hr: 70, morph: 'rbbb', qrs: 140, pr: 170, qt: 420, axis: 60 }), {
     rhythm: 'Nhịp xoang, block nhánh phải', axis: 45,
     f: ['QRS rộng ≥ 120 ms', 'Hình rSR′ ở V1–V2', 'S rộng ở I, V5, V6'],
     i: 'Block nhánh phải hoàn toàn. Có thể gặp ở người không bệnh tim; cần loại trừ thuyên tắc phổi và bệnh tim phải.',
     ddx: ['RBBB', 'Brugada', 'Thuyên tắc phổi'], c: 'Thường lành tính nếu đơn độc và mạn tính.',
     l: ['rSR′ ở V1 là dấu hiệu kinh điển.', 'RBBB mới + khó thở cần loại trừ thuyên tắc phổi.']
   });
-  ECG('e037', 'Block nhánh trái', 'Block nhánh', 'intermediate', r({ hr: 66, qrs: 150, tInv: ['V5', 'V6', 'I', 'aVL'] }), {
+  ECG('e037', 'Block nhánh trái', 'Block nhánh', 'intermediate', r({ hr: 66, morph: 'lbbb', qrs: 150, pr: 180, qt: 440, axis: 25 }), {
     rhythm: 'Nhịp xoang, block nhánh trái', axis: 0,
     f: ['QRS rộng ≥ 150 ms', 'R rộng có khía ở I, aVL, V5, V6', 'S sâu ở V1–V3', 'ST-T ngược chiều QRS'],
     i: 'Block nhánh trái hoàn toàn. Cần đánh giá bệnh tim cấu trúc và so sánh với ECG cũ.',
     ddx: ['LBBB', 'Tạo nhịp thất', 'Phì đại thất trái nặng'], c: 'LBBB có thể che lấp nhồi máu cấp.',
     l: ['LBBB làm khó đọc ST-T.', 'LBBB mới + đau ngực cần đánh giá như hội chứng vành cấp.']
   });
-  ECG('e038', 'Block phân nhánh trái trước', 'Block nhánh', 'intermediate', r({ hr: 72, axis: -55, qrs: 100 }), {
+  ECG('e038', 'Block phân nhánh trái trước', 'Block nhánh', 'intermediate', r({ hr: 72, axis: -55, qrs: 100, pr: 160, qt: 410 }), {
     rhythm: 'Nhịp xoang, trục lệch trái', axis: -55,
     f: ['Trục lệch trái rõ', 'QRS hẹp hoặc giãn nhẹ', 'qR ở I, aVL; rS ở II, III, aVF'],
     i: 'Block phân nhánh trái trước — nguyên nhân thường gặp của trục lệch trái.',
     ddx: ['LAFB', 'Phì đại thất trái', 'Nhồi máu thành dưới'], c: 'Có thể gặp ở người không bệnh tim.',
     l: ['LAFB là nguyên nhân phổ biến của trục lệch trái.', 'Cần loại trừ nhồi máu thành dưới.']
   });
-  ECG('e039', 'Block phân nhánh trái sau', 'Block nhánh', 'advanced', r({ hr: 70, axis: 115, qrs: 100 }), {
+  ECG('e039', 'Block phân nhánh trái sau', 'Block nhánh', 'advanced', r({ hr: 70, axis: 118, qrs: 100, pr: 160, qt: 410 }), {
     rhythm: 'Nhịp xoang, trục lệch phải', axis: 115,
     f: ['Trục lệch phải ở người không có bệnh phổi', 'qR ở III, aVF; rS ở I, aVL', 'QRS không giãn nhiều'],
     i: 'Block phân nhánh trái sau — hiếm hơn LAFB, cần loại trừ phì đại thất phải.',
     ddx: ['LPFB', 'Phì đại thất phải', 'Bệnh phổi mạn'], c: 'Thường gợi ý bệnh dẫn truyền lan rộng.',
     l: ['LPFB gây lệch phải mà không có bệnh phổi.', 'Cần đánh giá block hai bó.']
   });
-  ECG('e040', 'Block hai bó', 'Block nhánh', 'advanced', r({ hr: 60, qrs: 150, axis: -50, leads: { V1: { r: 0.2, s: -0.5, r2: 0.55 } } }), {
+  ECG('e040', 'Block hai bó', 'Block nhánh', 'advanced', r({ hr: 60, morph: 'rbbb', qrs: 150, axis: -52, pr: 190, qt: 440 }), {
     rhythm: 'Nhịp xoang, block hai bó', axis: -50,
     f: ['QRS rộng hình RBBB', 'Trục lệch trái (LAFB)', 'PR có thể bình thường hoặc dài'],
     i: 'Block hai bó (RBBB + LAFB) — nguy cơ block AV hoàn toàn, cần theo dõi và đánh giá chuyên khoa.',
     ddx: ['Block hai bó', 'Block ba bó', 'Brugada'], c: 'Bệnh nhân có thể cần đánh giá đặt máy tạo nhịp.',
     l: ['Hai bó = RBBB + một phân nhánh.', 'Thêm PR dài gợi ý block ba bó.']
   });
-  ECG('e041', 'Nhịp xoang chậm nặng', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 36 }), {
+  ECG('e041', 'Nhịp xoang chậm nặng', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 36, pr: 170, qrs: 88, qt: 500, axis: 55 }), {
     rhythm: 'Nhịp xoang chậm', axis: 50,
     f: ['Tần số khoảng 36 lần/phút', 'P bình thường', 'QT dài do nhịp chậm'],
     i: 'Nhịp xoang chậm nặng. Cần đánh giá triệu chứng, thuốc và bệnh nút xoang.',
     ddx: ['Suy nút xoang', 'Tác dụng thuốc', 'Suy giáp'], c: 'Có thể gây ngất hoặc mệt.',
     l: ['Tần số < 40 cần đánh giá khẩn nếu có triệu chứng.', 'Xem xét thuốc chẹn nút AV.']
   });
-  ECG('e042', 'Nhịp bộ nối có P thoái lui', 'Nhịp xoang & biến thể', 'advanced', r({ hr: 52, rhythm: 'junctional', retrogradeP: true }), {
+  ECG('e042', 'Nhịp bộ nối có P thoái lui', 'Nhịp xoang & biến thể', 'advanced', r({ hr: 52, rhythm: 'junctional', retrogradeP: true, rp: 0.075, qrs: 88, qt: 440, axis: 45 }), {
     rhythm: 'Nhịp bộ nối', axis: 30,
     f: ['QRS hẹp', 'P âm sau QRS với PR rất ngắn', 'Nhịp đều 52'],
     i: 'Nhịp bộ nối với P thoái lui, khử cực nhĩ từ dưới lên.',
@@ -6302,56 +6349,56 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 43–50: SVT and pre-excitation, pacing ---------- */
-  ECG('e043', 'Nhịp nhanh trên thất', 'Nhịp nhanh trên thất', 'intermediate', r({ hr: 168, rhythm: 'svt' }), {
+  ECG('e043', 'Nhịp nhanh trên thất', 'Nhịp nhanh trên thất', 'intermediate', r({ hr: 168, rhythm: 'svt', rp: 0.05, qrs: 86, qt: 310, axis: 60 }), {
     rhythm: 'Nhịp nhanh trên thất', axis: 50,
     f: ['QRS hẹp, đều, tần số 168', 'P thường ẩn trong QRS hoặc sau QRS', 'Khởi phát đột ngột'],
     i: 'Nhịp nhanh trên thất (SVT). Cần đánh giá huyết động và xử trí theo phác đồ.',
     ddx: ['AVNRT', 'AVRT', 'Nhịp nhanh nhĩ'], c: 'Thường gặp ở người trẻ không bệnh tim.',
     l: ['QRS hẹp + đều + đột ngột = SVT.', 'Nghiệm pháp phế vị có thể cắt cơn.']
   });
-  ECG('e044', 'Nhịp nhanh vào lại nút AV (AVNRT)', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 180, rhythm: 'svt', pr: 120 }), {
+  ECG('e044', 'Nhịp nhanh vào lại nút AV (AVNRT)', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 180, rhythm: 'svt', rp: 0.04, pseudoR: true, qrs: 86, qt: 300, axis: 55, rhythmLead: 'V1' }), {
     rhythm: 'AVNRT', axis: 50,
     f: ['QRS hẹp, tần số 180', 'P ẩn trong QRS hoặc giả R′ ở V1', 'Đều hoàn toàn'],
     i: 'AVNRT — cơ chế vào lại trong nút AV, thường đáp ứng nghiệm pháp phế vị.',
     ddx: ['AVNRT', 'AVRT', 'Nhịp nhanh nhĩ'], c: 'Loạn nhịp thường gặp ở người trẻ.',
     l: ['P ẩn là đặc trưng của AVNRT điển hình.', 'Có thể thấy giả sóng s ở thành dưới.']
   });
-  ECG('e045', 'Nhịp nhanh vào lại nhĩ – thất (AVRT)', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 196, rhythm: 'svt', pr: 110 }), {
+  ECG('e045', 'Nhịp nhanh vào lại nhĩ – thất (AVRT)', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 196, rhythm: 'svt', rp: 0.1, qrs: 86, qt: 290, axis: 60 }), {
     rhythm: 'AVRT', axis: 55,
     f: ['QRS hẹp, tần số gần 200', 'P có thể thấy sau QRS', 'Rất đều'],
     i: 'AVRT sử dụng đường dẫn truyền phụ — cần đánh giá điện sinh lý.',
     ddx: ['AVRT', 'AVNRT', 'Nhịp nhanh nhĩ'], c: 'Bệnh nhân có thể có WPW nền.',
     l: ['AVRT có thể có QRS rộng nếu dẫn truyền xuôi qua đường phụ.', 'Cần đánh giá nguy cơ đột tử.']
   });
-  ECG('e046', 'Nhịp nhanh xoang 150', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 150 }), {
+  ECG('e046', 'Nhịp nhanh xoang 150', 'Nhịp xoang & biến thể', 'intermediate', r({ hr: 150, pr: 130, qrs: 86, qt: 300, axis: 70 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 65,
     f: ['Tần số 150, P rõ trước mỗi QRS', 'PR hằng định', 'Khởi phát từ từ'],
     i: 'Nhịp nhanh xoang — cần phân biệt với cuồng nhĩ 2:1 và SVT.',
     ddx: ['Nhịp nhanh xoang', 'Cuồng nhĩ 2:1', 'AVNRT'], c: 'Thường do nguyên nhân ngoài tim.',
     l: ['Tìm P rõ và khởi phát từ từ để phân biệt.', 'Điều trị nguyên nhân.']
   });
-  ECG('e047', 'Hội chứng WPW', 'Hội chứng di truyền', 'advanced', r({ hr: 76, pr: 100, qrs: 130, delta: true }), {
+  ECG('e047', 'Hội chứng WPW', 'Hội chứng di truyền', 'advanced', r({ hr: 76, pr: 100, qrs: 132, delta: true, qt: 410, axis: 55 }), {
     rhythm: 'Nhịp xoang, tiền kích thích', axis: 30,
     f: ['PR ngắn < 120 ms', 'Sóng delta đầu QRS', 'QRS giãn nhẹ'],
     i: 'Hội chứng WPW với đường dẫn truyền phụ. Cần đánh giá nguy cơ loạn nhịp.',
     ddx: ['WPW', 'Nhịp bộ nối', 'Bệnh cơ tim phì đại'], c: 'Có thể không triệu chứng hoặc gây SVT.',
     l: ['Tam chứng: PR ngắn, delta, QRS rộng.', 'Cần tránh thuốc chẹn nút AV khi có AF tiền kích thích.']
   });
-  ECG('e048', 'Rung nhĩ có tiền kích thích', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 200, rhythm: 'af', delta: true, qrs: 140 }), {
+  ECG('e048', 'Rung nhĩ có tiền kích thích', 'Nhịp nhanh trên thất', 'advanced', r({ hr: 200, rhythm: 'af', preExcited: true, ectopicMorph: 'pvc_rv', ectopicQrs: 140, delta: true, fibAmp: 0.075, qrs: 100, axis: 40 }), {
     rhythm: 'Rung nhĩ + WPW', axis: 20,
     f: ['RR không đều, QRS rộng biến đổi', 'Tần số rất nhanh', 'Hình dạng QRS thay đổi'],
     i: 'Rung nhĩ có tiền kích thích — tình huống nguy hiểm có thể dẫn đến rung thất.',
     ddx: ['AF + WPW', 'AF + block nhánh', 'VT đa dạng'], c: 'Cần xử trí khẩn, tránh thuốc chẹn nút AV.',
     l: ['QRS rộng, không đều, rất nhanh = nghi AF + WPW.', 'Cần đánh giá khẩn và có thể cần sốc điện.']
   });
-  ECG('e049', 'Tạo nhịp nhĩ – thất (dual chamber)', 'Máy tạo nhịp', 'advanced', r({ hr: 70, rhythm: 'paced', pacedMode: 'dual', qrs: 140 }), {
+  ECG('e049', 'Tạo nhịp nhĩ – thất (dual chamber)', 'Máy tạo nhịp', 'advanced', r({ hr: 70, rhythm: 'paced', pacedMode: 'dual', pr: 200, qrs: 140, pacedQrs: 150, qt: 430, axis: -20 }), {
     rhythm: 'Tạo nhịp nhĩ – thất', axis: -20,
     f: ['Xung nhĩ và xung thất', 'QRS rộng sau xung thất', 'Tần số đúng cài đặt'],
     i: 'Tạo nhịp hai buồng — hoạt động đúng chế độ.',
     ddx: ['Tạo nhịp dual', 'Tạo nhịp thất', 'Nhịp xoang + block nhánh'], c: 'Kiểm tra máy định kỳ.',
     l: ['Hai xung trước mỗi QRS là tạo nhịp dual.', 'QRS rộng là bình thường.']
   });
-  ECG('e050', 'Tạo nhịp nhĩ', 'Máy tạo nhịp', 'intermediate', r({ hr: 70, rhythm: 'paced', pacedMode: 'atrial' }), {
+  ECG('e050', 'Tạo nhịp nhĩ', 'Máy tạo nhịp', 'intermediate', r({ hr: 70, rhythm: 'paced', pacedMode: 'atrial', pr: 180, qrs: 90, qt: 400, axis: 55 }), {
     rhythm: 'Tạo nhịp nhĩ', axis: 60,
     f: ['Xung nhỏ trước P', 'QRS hẹp theo sau', 'Dẫn truyền AV tự nhiên'],
     i: 'Tạo nhịp nhĩ với dẫn truyền AV tự nhiên bình thường.',
@@ -6360,42 +6407,42 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 51–56: long QT, Brugada, LVH, RVH, AVB III ---------- */
-  ECG('e051', 'Hội chứng QT dài', 'Hội chứng di truyền', 'advanced', r({ hr: 64, qt: 520, tInv: ['V2', 'V3'] }), {
+  ECG('e051', 'Hội chứng QT dài', 'Hội chứng di truyền', 'advanced', r({ hr: 64, qt: 520, pr: 170, qrs: 88, axis: 50, tShape: {V2: 'biphasic',V3: 'biphasic'}, t: {V2: 0.22,V3: 0.26}, rhythmLead: 'V2' }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['QT khoảng 520 ms, QTc > 500', 'T có thể hai pha hoặc đảo ở V2–V3', 'Không ST chênh'],
     i: 'QT dài đáng kể — cần rà soát thuốc, điện giải và tiền sử ngất.',
     ddx: ['QT dài do thuốc', 'Hạ kali/hạ magiê', 'QT dài bẩm sinh'], c: 'Nguy cơ xoắn đỉnh tăng khi QTc > 500 ms.',
     l: ['Đo QT thủ công và tính QTc.', 'Rà soát mọi thuốc kéo dài QT.']
   });
-  ECG('e052', 'Brugada type 1', 'Hội chứng di truyền', 'advanced', r({ hr: 72, qrs: 120, leads: { V1: { r: 0.1, s: -0.2, r2: 0.7, st: 0.28 }, V2: { r: 0.1, s: -0.15, r2: 0.55, st: 0.22 } } }), {
+  ECG('e052', 'Brugada type 1', 'Hội chứng di truyền', 'advanced', r({ hr: 72, qrs: 118, morph: 'irbbb', pr: 170, qt: 420, axis: 45, rhythmLead: 'V1', st: {V1: 0.32,V2: 0.26}, stShape: {V1: 'coved',V2: 'coved'}, t: {V1: -0.22,V2: -0.16,V3: -0.05} }), {
     rhythm: 'Nhịp xoang', axis: 40,
     f: ['ST chênh lên kiểu coved > 2 mm ở V1–V2', 'T âm sau ST', 'QRS giống RBBB không hoàn toàn'],
     i: 'Hình ảnh Brugada type 1 — nguy cơ loạn nhịp thất và đột tử.',
     ddx: ['Brugada type 1', 'RBBB + ST chênh lên', 'Tái cực sớm'], c: 'Cần đánh giá chuyên khoa và tư vấn gia đình.',
     l: ['Coved ST + T âm ở V1–V2 = type 1.', 'Sốt có thể làm lộ rõ hình ảnh.']
   });
-  ECG('e053', 'Tái cực sớm lành tính', 'Bắt chước STEMI', 'intermediate', r({ hr: 60, st: { V3: 0.12, V4: 0.14, V5: 0.1 } }), {
+  ECG('e053', 'Tái cực sớm lành tính', 'Bắt chước STEMI', 'intermediate', r({ hr: 60, qrs: 90, pr: 160, qt: 400, axis: 60, st: {V3: 0.13,V4: 0.16,V5: 0.12,V6: 0.08,II: 0.06}, stShapeAll: 'concave', t: {V3: 0.58,V4: 0.62,V5: 0.46,V6: 0.32}, tShape: 'tall' }), {
     rhythm: 'Nhịp xoang', axis: 60,
     f: ['ST chênh lên nhẹ, lõm ở V3–V5', 'T cao, không đối xứng', 'Không có ST chênh xuống đối ứng'],
     i: 'Tái cực sớm — biến thể lành tính, không phải STEMI.',
     ddx: ['Tái cực sớm', 'Viêm màng ngoài tim', 'STEMI sớm'], c: 'Thường gặp ở người trẻ, nam, khoẻ mạnh.',
     l: ['ST lõm nhẹ, không đối ứng.', 'Cần so sánh ECG cũ và đánh giá triệu chứng.']
   });
-  ECG('e054', 'Phì đại thất trái kèm strain', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 76, lvh: true, st: { V5: -0.15, V6: -0.12 }, tInv: ['V5', 'V6'] }), {
+  ECG('e054', 'Phì đại thất trái kèm strain', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 76, lvh: true, qrs: 106, pr: 170, qt: 420, axis: 8 }), {
     rhythm: 'Nhịp xoang', axis: -10,
     f: ['R rất cao ở V5, S sâu ở V1', 'ST chênh xuống và T đảo ở V5–V6', 'Trục có thể lệch trái'],
     i: 'Phì đại thất trái với biến đổi ST-T kiểu strain.',
     ddx: ['LVH + strain', 'Thiếu máu cục bộ', 'Tác dụng digoxin'], c: 'Thường gặp trong tăng huyết áp.',
     l: ['Strain đi kèm QRS cao và lan toả.', 'Cần đối chiếu với triệu chứng thiếu máu.']
   });
-  ECG('e055', 'Phì đại thất phải', 'Bệnh tim phải', 'advanced', r({ hr: 82, rvh: true }), {
+  ECG('e055', 'Phì đại thất phải', 'Bệnh tim phải', 'advanced', r({ hr: 82, rvh: true, qrs: 100, pr: 160, qt: 400 }), {
     rhythm: 'Nhịp xoang', axis: 120,
     f: ['R cao ở V1, S sâu ở V5–V6', 'Trục lệch phải', 'ST chênh xuống và T đảo V1–V3'],
     i: 'Phì đại thất phải — gợi ý tăng áp phổi, bệnh van hai lá hoặc bệnh tim bẩm sinh.',
     ddx: ['Phì đại thất phải', 'Thuyên tắc phổi', 'Bệnh phổi mạn'], c: 'Cần đánh giá áp lực động mạch phổi.',
     l: ['R > S ở V1 là dấu hiệu quan trọng.', 'Kết hợp trục phải và ST-T V1–V3.']
   });
-  ECG('e056', 'Block AV độ III', 'Block AV', 'advanced', r({ hr: 42, rhythm: 'avb3', atrialRate: 92, qrs: 150 }), {
+  ECG('e056', 'Block AV độ III', 'Block AV', 'advanced', r({ hr: 42, rhythm: 'avb3', atrialRate: 92, escapeWide: true, qrs: 150, qt: 480, axis: 30, rhythmLead: 'II' }), {
     rhythm: 'Block AV độ III', axis: -20,
     f: ['P đều, QRS đều, hai tần số độc lập', 'PR thay đổi ngẫu nhiên', 'QRS rộng (nhịp thoát thất)'],
     i: 'Block AV độ III — phân ly nhĩ – thất hoàn toàn, nguy cơ ngất và đột tử.',
@@ -6404,133 +6451,133 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 57–75: ischemia / infarction and mimics ---------- */
-  ECG('e057', 'Thiếu máu cục bộ: ST chênh xuống', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 90, st: { V4: -0.18, V5: -0.15, V6: -0.12 } }), {
+  ECG('e057', 'Thiếu máu cục bộ: ST chênh xuống', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 90, st: {V4: -0.2,V5: -0.18,V6: -0.14,I: -0.1,aVL: -0.08}, stShapeAll: 'down', flatT: true, qrs: 90, pr: 160, qt: 400, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 45,
     f: ['ST chênh xuống 1,5–2 mm ở V4–V6', 'ST dốc xuống hoặc ngang', 'T dẹt hoặc đảo nhẹ'],
     i: 'ST chênh xuống gợi ý thiếu máu cục bộ dưới nội mạc, cần đánh giá hội chứng vành cấp.',
     ddx: ['Thiếu máu cục bộ dưới nội mạc', 'Phì đại thất trái strain', 'Tác dụng digoxin'], c: 'Cần so sánh với ECG cũ và đo troponin theo chỉ định.',
     l: ['ST chênh xuống dốc xuống hoặc ngang đáng lo hơn ST lõm.', 'Đánh giá theo vùng và bối cảnh.']
   });
-  ECG('e058', 'ST chênh xuống lan toả + ST chênh lên aVR', 'Thiếu máu cục bộ', 'advanced', r({ hr: 96, st: { aVR: 0.2, V4: -0.15, V5: -0.14, V6: -0.1, II: -0.1, aVF: -0.1 } }), {
+  ECG('e058', 'ST chênh xuống lan toả + ST chênh lên aVR', 'Thiếu máu cục bộ', 'advanced', r({ hr: 96, qrs: 92, pr: 160, qt: 400, axis: 30, st: {aVR: 0.24,aVL: 0.12,V1: 0.1,V4: -0.22,V5: -0.2,V6: -0.14,II: -0.14,III: -0.12,aVF: -0.14}, stShapeAll: 'down', tInv: ['V4','V5','V6','II','III','aVF'] }), {
     rhythm: 'Nhịp xoang', axis: 30,
     f: ['ST chênh lên aVR > 1 mm', 'ST chênh xuống ở nhiều chuyển đạo', 'Có thể kèm T đảo'],
     i: 'Hình ảnh gợi ý thiếu máu cục bộ nặng, có thể do tổn thương thân chung hoặc nhiều nhánh.',
     ddx: ['Tổn thương thân chung', 'Bệnh mạch vành nhiều nhánh', 'Thiếu máu do thiếu oxy'], c: 'Cần đánh giá khẩn.',
     l: ['ST chênh lên aVR + chênh xuống lan toả là dấu hiệu nguy cơ cao.', 'Cần đánh giá mạch vành khẩn.']
   });
-  ECG('e059', 'T đảo đối xứng vùng trước', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 76, tInv: ['V2', 'V3', 'V4'] }), {
+  ECG('e059', 'T đảo đối xứng vùng trước', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 76, t: {V2: -0.45,V3: -0.58,V4: -0.42}, qt: 440, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['T đảo sâu, đối xứng ở V2–V4', 'QT có thể dài', 'Không ST chênh đáng kể'],
     i: 'T đảo đối xứng vùng trước — cần loại trừ thiếu máu cục bộ, đặc biệt hội chứng Wellens.',
     ddx: ['Wellens', 'Thiếu máu cục bộ trước', 'Bệnh cơ tim'], c: 'Có thể gặp trong hội chứng vành cấp không ST chênh.',
     l: ['T đảo sâu đối xứng ở hai chuyển đạo liên tiếp là bất thường.', 'Cần đánh giá mạch vành.']
   });
-  ECG('e060', 'T cao nhọn vùng trước (hyperacute T)', 'Thiếu máu cục bộ', 'advanced', r({ hr: 88, t: { V2: 0.85, V3: 0.9, V4: 0.8 } }), {
+  ECG('e060', 'T cao nhọn vùng trước (hyperacute T)', 'Thiếu máu cục bộ', 'advanced', r({ hr: 88, qrs: 90, pr: 160, qt: 410, axis: 45, st: {V2: 0.1,V3: 0.12,V4: 0.08}, t: {V2: 0.85,V3: 0.95,V4: 0.82}, tShape: 'tall', tW: {V2: 0.072,V3: 0.075,V4: 0.07}, leads: {V2: {r: 0.24},V3: {r: 0.48}} }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['T cao, rộng, không đối xứng ở V2–V4', 'Có thể mất tiến triển R', 'ST chưa chênh rõ'],
     i: 'T cao vùng trước gợi ý giai đoạn sớm của nhồi máu cấp — cần đánh giá khẩn.',
     ddx: ['Hyperacute T', 'Tăng kali máu', 'Tái cực sớm'], c: 'Có thể là dấu hiệu sớm nhất của tắc mạch vành.',
     l: ['T cao nhọn vùng trước + đau ngực cần xử trí như hội chứng vành cấp.', 'So sánh với ECG cũ.']
   });
-  ECG('e061', 'Nhồi máu thành dưới có ST chênh lên', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 92, st: { II: 0.25, III: 0.35, aVF: 0.3, I: -0.1, aVL: -0.15 } }), {
+  ECG('e061', 'Nhồi máu thành dưới có ST chênh lên', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 92, qrs: 92, pr: 160, qt: 410, axis: 60, st: {II: 0.28,III: 0.4,aVF: 0.34,I: -0.12,aVL: -0.18}, t: {II: 0.45,III: 0.52,aVF: 0.44}, tShape: 'tall', qPath: ['III','aVF'], qsPat: [] }), {
     rhythm: 'Nhịp xoang', axis: 70,
     f: ['ST chênh lên ở II, III, aVF', 'ST chênh xuống đối ứng ở I, aVL', 'Có thể có Q ở III, aVF'],
     i: 'Nhồi máu cơ tim cấp thành dưới — cần tái thông sớm theo phác đồ.',
     ddx: ['STEMI thành dưới', 'Viêm màng ngoài tim', 'Tái cực sớm'], c: 'Thường do tắc động mạch vành phải hoặc động mạch mũ.',
     l: ['ST chênh lên II, III, aVF + đối ứng I, aVL.', 'Cần đánh giá thất phải bằng V4R.']
   });
-  ECG('e062', 'Nhồi máu thành dưới + thất phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 88, st: { II: 0.25, III: 0.4, aVF: 0.3, V1: 0.15, V4R: 0.25, I: -0.1 } }), {
+  ECG('e062', 'Nhồi máu thành dưới + thất phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 88, qrs: 92, pr: 160, qt: 410, axis: 60, extraLead: 'right', rhythmLead: 'II', st: {II: 0.28,III: 0.44,aVF: 0.34,V1: 0.18,I: -0.1,V4R: 0.32,V5R: 0.14}, t: {III: 0.5,aVF: 0.42,V4R: 0.3}, tShape: 'tall' }), {
     rhythm: 'Nhịp xoang', axis: 80,
     f: ['ST chênh lên II, III, aVF', 'ST chênh lên V1 và V4R', 'Có thể tụt huyết áp'],
     i: 'Nhồi máu thành dưới kèm thất phải — cần đánh giá huyết động cẩn thận.',
     ddx: ['STEMI dưới + RV', 'STEMI trước', 'Thuyên tắc phổi'], c: 'Tụt huyết áp khi dùng nitrat là dấu hiệu gợi ý.',
     l: ['ST chênh lên V1 trong STEMI dưới gợi ý thất phải.', 'Tránh nitrat khi nghi nhồi máu thất phải.']
   });
-  ECG('e063', 'Nhồi máu thành trước', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 86, st: { V1: 0.2, V2: 0.35, V3: 0.35, V4: 0.25 } }), {
+  ECG('e063', 'Nhồi máu thành trước', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 86, qrs: 92, pr: 160, qt: 410, axis: 50, st: {V1: 0.2,V2: 0.38,V3: 0.4,V4: 0.26}, t: {V2: 0.52,V3: 0.58,V4: 0.46}, tShape: 'tall', qPath: ['V1','V2'] }), {
     rhythm: 'Nhịp xoang', axis: 40,
     f: ['ST chênh lên V1–V4', 'Q hoặc mất R ở V1–V3', 'ST đối ứng có thể ở II, III, aVF'],
     i: 'Nhồi máu cơ tim cấp thành trước — cần tái thông khẩn.',
     ddx: ['STEMI trước', 'Viêm màng ngoài tim', 'LVH giả nhồi máu'], c: 'Thường do tắc động mạch liên thất trước.',
     l: ['V1–V4 tương ứng vùng trước – vách.', 'ST chênh lên càng rõ càng cần tái thông sớm.']
   });
-  ECG('e064', 'Nhồi máu trước – bên rộng', 'Nhồi máu cơ tim', 'advanced', r({ hr: 90, st: { V1: 0.2, V2: 0.3, V3: 0.32, V4: 0.28, V5: 0.22, V6: 0.18, I: 0.12, aVL: 0.12, III: -0.12, aVF: -0.1 } }), {
+  ECG('e064', 'Nhồi máu trước – bên rộng', 'Nhồi máu cơ tim', 'advanced', r({ hr: 90, qrs: 94, pr: 160, qt: 410, axis: 35, st: {V1: 0.2,V2: 0.32,V3: 0.34,V4: 0.3,V5: 0.22,V6: 0.16,I: 0.12,aVL: 0.12,III: -0.12,aVF: -0.1}, t: {V3: 0.5,V4: 0.52,V5: 0.42}, tShape: 'tall' }), {
     rhythm: 'Nhịp xoang', axis: 25,
     f: ['ST chênh lên V1–V6, I, aVL', 'ST đối ứng ở III, aVF', 'Có thể kèm block nhánh'],
     i: 'Nhồi máu cấp vùng trước – bên rộng, tổn thương lớn.',
     ddx: ['STEMI trước – bên', 'Viêm màng ngoài tim', 'Co thắt mạch vành'], c: 'Cần đánh giá khẩn và tái thông.',
     l: ['ST chênh lên lan rộng gợi ý vùng nguy cơ lớn.', 'Đối ứng III, aVF giúp xác nhận.']
   });
-  ECG('e065', 'Nhồi máu thành bên', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 84, st: { I: 0.15, aVL: 0.2, V5: 0.18, V6: 0.15, III: -0.12, aVF: -0.1 } }), {
+  ECG('e065', 'Nhồi máu thành bên', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 84, qrs: 92, pr: 160, qt: 410, axis: 25, st: {I: 0.18,aVL: 0.24,V5: 0.2,V6: 0.16,III: -0.12,aVF: -0.1}, t: {I: 0.4,aVL: 0.42,V5: 0.38}, qPath: ['aVL'] }), {
     rhythm: 'Nhịp xoang', axis: 20,
     f: ['ST chênh lên I, aVL, V5, V6', 'ST đối ứng III, aVF', 'Có thể có Q ở aVL'],
     i: 'Nhồi máu cấp thành bên.',
     ddx: ['STEMI bên', 'Viêm màng ngoài tim', 'Tái cực sớm'], c: 'Thường do tắc động mạch mũ hoặc nhánh bên.',
     l: ['I, aVL, V5, V6 là vùng bên.', 'Đối ứng ở thành dưới.']
   });
-  ECG('e066', 'Nhồi máu thành sau', 'Nhồi máu cơ tim', 'advanced', r({ hr: 82, st: { V1: -0.2, V2: -0.22, V3: -0.18 }, leads: { V1: { r: 0.6 }, V2: { r: 0.7 } } }), {
+  ECG('e066', 'Nhồi máu thành sau', 'Nhồi máu cơ tim', 'advanced', r({ hr: 82, qrs: 92, pr: 160, qt: 410, axis: 60, extraLead: 'posterior', rhythmLead: 'V1', st: {V1: -0.22,V2: -0.24,V3: -0.18,V7: 0.22,V8: 0.26,V9: 0.16}, tallR: ['V1','V2','V3'], tallRAmp: 0.78, t: {V1: 0.45,V2: 0.55,V3: 0.42,V8: 0.4} }), {
     rhythm: 'Nhịp xoang', axis: 60,
     f: ['ST chênh xuống V1–V3', 'R cao ở V1–V2', 'T dương cao V1–V3'],
     i: 'Nhồi máu thành sau — hình ảnh gián tiếp qua V1–V3, cần xác nhận bằng V7–V9.',
     ddx: ['STEMI sau', 'Thiếu máu trước', 'Phì đại thất phải'], c: 'Dễ bị bỏ qua nếu chỉ đọc V1–V3 là “thiếu máu”.',
     l: ['ST chênh xuống V1–V3 + R cao gợi ý thành sau.', 'Ghi thêm V7–V9 để xác nhận.']
   });
-  ECG('e067', 'Hội chứng Wellens', 'Tương đương STEMI', 'advanced', r({ hr: 74, tInv: ['V2', 'V3', 'V4'] }), {
+  ECG('e067', 'Hội chứng Wellens', 'Tương đương STEMI', 'advanced', r({ hr: 74, t: {V2: -0.52,V3: -0.62,V4: -0.46}, qt: 440, qrs: 88, pr: 160, axis: 50, rhythmLead: 'V2' }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['T đảo sâu, đối xứng V2–V4', 'Không ST chênh đáng kể', 'Có thể có tiền sử đau ngực thoáng qua'],
     i: 'Hội chứng Wellens — tương đương STEMI, nguy cơ tắc động mạch liên thất trước.',
     ddx: ['Wellens', 'Thiếu máu cục bộ trước', 'Bệnh cơ tim'], c: 'Cần đánh giá mạch vành khẩn dù bệnh nhân có thể hết đau.',
     l: ['T đảo sâu V2–V4 sau cơn đau là dấu hiệu nguy hiểm.', 'Không dùng nghiệm pháp gắng sức.']
   });
-  ECG('e068', 'De Winter', 'Tương đương STEMI', 'advanced', r({ hr: 92, st: { V2: -0.15, V3: -0.18, V4: -0.2, V5: -0.15 }, t: { V2: 0.8, V3: 0.9, V4: 0.85 } }), {
+  ECG('e068', 'De Winter', 'Tương đương STEMI', 'advanced', r({ hr: 92, qrs: 92, pr: 160, qt: 410, axis: 45, st: {V2: -0.18,V3: -0.2,V4: -0.2,V5: -0.14,aVR: 0.12}, stShapeAll: 'up', t: {V2: 0.82,V3: 0.92,V4: 0.86}, tShape: 'tall', leads: {V2: {r: 0.2},V3: {r: 0.42}} }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh xuống điểm J ở V2–V6', 'T cao nhọn đối xứng', 'Mất tiến triển R'],
     i: 'Hình ảnh De Winter — tương đương tắc động mạch liên thất trước, cần xử trí như STEMI.',
     ddx: ['De Winter', 'Tăng kali máu', 'Thiếu máu cục bộ nặng'], c: 'Không có ST chênh lên nhưng nguy cơ tương đương STEMI.',
     l: ['ST chênh xuống + T cao vùng trước là dấu hiệu nguy hiểm.', 'Cần tái thông khẩn.']
   });
-  ECG('e069', 'ST chênh lên aVR lan toả', 'Tương đương STEMI', 'advanced', r({ hr: 94, st: { aVR: 0.25, aVL: 0.12, V1: 0.1, V4: -0.15, V5: -0.15, II: -0.12, III: -0.12, aVF: -0.12 } }), {
+  ECG('e069', 'ST chênh lên aVR lan toả', 'Tương đương STEMI', 'advanced', r({ hr: 94, qrs: 92, pr: 160, qt: 410, axis: 20, st: {aVR: 0.3,aVL: 0.14,V1: 0.12,V4: -0.2,V5: -0.18,V6: -0.12,II: -0.16,III: -0.14,aVF: -0.16}, stShapeAll: 'down' }), {
     rhythm: 'Nhịp xoang', axis: 20,
     f: ['ST chênh lên aVR và aVL', 'ST chênh xuống nhiều chuyển đạo', 'Có thể kèm block nhánh'],
     i: 'Hình ảnh gợi ý tổn thương thân chung hoặc nhiều nhánh, nguy cơ cao.',
     ddx: ['Tắc thân chung', 'Bệnh nhiều nhánh', 'Thiếu máu do thiếu oxy'], c: 'Cần đánh giá khẩn.',
     l: ['aVR chênh lên + chênh xuống lan toả là hình ảnh nguy hiểm.', 'Cần hội chẩn tim mạch khẩn.']
   });
-  ECG('e070', 'Viêm màng ngoài tim cấp', 'Bắt chước STEMI', 'intermediate', r({ hr: 96, st: { I: 0.15, II: 0.15, aVF: 0.1, V3: 0.15, V4: 0.15, V5: 0.12, V6: 0.1, aVR: -0.12 } }), {
+  ECG('e070', 'Viêm màng ngoài tim cấp', 'Bắt chước STEMI', 'intermediate', r({ hr: 96, qrs: 90, pr: 150, qt: 390, axis: 55, prDepression: true, st: {I: 0.16,II: 0.16,aVF: 0.12,V3: 0.16,V4: 0.16,V5: 0.12,V6: 0.1,aVR: -0.14}, stShapeAll: 'concave' }), {
     rhythm: 'Nhịp xoang', axis: 60,
     f: ['ST chênh lên lan toả nhiều chuyển đạo', 'PR chênh xuống ở nhiều chuyển đạo', 'Không có ST chênh xuống đối ứng (trừ aVR, V1)'],
     i: 'Viêm màng ngoài tim cấp — ST chênh lên lan toả và PR chênh xuống.',
     ddx: ['Viêm màng ngoài tim', 'STEMI', 'Tái cực sớm'], c: 'Cần đánh giá tràn dịch và chèn ép tim.',
     l: ['ST chênh lên lan toả không theo vùng mạch vành.', 'PR chênh xuống là dấu hiệu hỗ trợ.']
   });
-  ECG('e071', 'ST chênh lên do phình vị thất', 'Bắt chước STEMI', 'advanced', r({ hr: 78, st: { V1: 0.2, V2: 0.25, V3: 0.2 }, qPath: ['V1', 'V2', 'V3'] }), {
+  ECG('e071', 'ST chênh lên do phình vị thất', 'Bắt chước STEMI', 'advanced', r({ hr: 78, qsPat: ['V1','V2','V3'], st: {V1: 0.22,V2: 0.28,V3: 0.22}, t: {V1: 0.2,V2: 0.16}, qrs: 110, pr: 170, qt: 430, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['ST chênh lên dai dẳng V1–V3', 'Sóng Q sâu ở V1–V3', 'Không thay đổi theo thời gian'],
     i: 'ST chênh lên dai dẳng kèm Q ở vùng trước gợi ý phình vị thất sau nhồi máu cũ.',
     ddx: ['Phình vị thất', 'STEMI cấp', 'LVH giả nhồi máu'], c: 'Cần so sánh ECG cũ và đánh giá triệu chứng.',
     l: ['ST chênh lên không tiến triển và có Q cũ gợi ý phình vị.', 'So sánh ECG cũ rất quan trọng.']
   });
-  ECG('e072', 'Nhồi máu thành dưới cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 72, qPath: ['II', 'III', 'aVF'] }), {
+  ECG('e072', 'Nhồi máu thành dưới cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 72, qPath: ['II','III','aVF'], t: {III: -0.18,aVF: -0.14}, qrs: 90, pr: 160, qt: 400, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 60,
     f: ['Sóng Q ở II, III, aVF', 'ST đẳng điện hoặc chênh nhẹ', 'T có thể đảo nhẹ'],
     i: 'Nhồi máu thành dưới cũ với Q bệnh lý, không có dấu hiệu cấp.',
     ddx: ['Nhồi máu cũ thành dưới', 'Q sinh lý', 'Bệnh cơ tim'], c: 'Cần phân biệt Q sinh lý với Q bệnh lý.',
     l: ['Q ở III đơn độc có thể bình thường.', 'Q ở II và aVF kèm Q ở III có ý nghĩa hơn.']
   });
-  ECG('e073', 'Nhồi máu thành trước cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 74, qPath: ['V1', 'V2', 'V3', 'V4'] }), {
+  ECG('e073', 'Nhồi máu thành trước cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 74, qsPat: ['V1','V2','V3','V4'], t: {V2: -0.22,V3: -0.26,V4: -0.2}, qrs: 96, pr: 160, qt: 410, axis: 40 }), {
     rhythm: 'Nhịp xoang', axis: 45,
     f: ['QS ở V1–V4, mất R', 'ST đẳng điện', 'T có thể đảo'],
     i: 'Nhồi máu thành trước cũ với mất hoàn toàn sóng R vùng trước.',
     ddx: ['Nhồi máu trước cũ', 'LVH nặng', 'Bệnh cơ tim'], c: 'Cần đánh giá chức năng thất trái.',
     l: ['Mất R V1–V4 là dấu hiệu nhồi máu trước.', 'Có thể kèm phình vị thất.']
   });
-  ECG('e074', 'NSTEMI với ST chênh xuống', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 88, st: { V4: -0.2, V5: -0.18, V6: -0.15, II: -0.1 }, tInv: ['V4', 'V5', 'V6'] }), {
+  ECG('e074', 'NSTEMI với ST chênh xuống', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 88, st: {V4: -0.22,V5: -0.2,V6: -0.16,II: -0.1}, stShapeAll: 'down', tInv: ['V4','V5','V6'], qrs: 90, pr: 160, qt: 400, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 40,
     f: ['ST chênh xuống V4–V6', 'T đảo ở V4–V6', 'Không ST chênh lên'],
     i: 'Biến đổi ST-T gợi ý hội chứng vành cấp không ST chênh lên.',
     ddx: ['NSTE-ACS', 'LVH strain', 'Digoxin'], c: 'Cần đánh giá troponin và triệu chứng.',
     l: ['ST chênh xuống động có ý nghĩa.', 'ECG bình thường không loại trừ NSTE-ACS.']
   });
-  ECG('e075', 'Nhồi máu thành dưới kèm block AV', 'Nhồi máu cơ tim', 'advanced', r({ hr: 48, rhythm: 'avb3', atrialRate: 100, st: { II: 0.2, III: 0.3, aVF: 0.25 }, qrs: 120 }), {
+  ECG('e075', 'Nhồi máu thành dưới kèm block AV', 'Nhồi máu cơ tim', 'advanced', r({ hr: 48, rhythm: 'avb3', atrialRate: 100, escapeWide: false, qrs: 108, pr: null, qt: 440, axis: 55, st: {II: 0.22,III: 0.32,aVF: 0.28,I: -0.1,aVL: -0.14}, t: {III: 0.4,aVF: 0.36} }), {
     rhythm: 'Nhồi máu dưới + block AV độ III', axis: 70,
     f: ['ST chênh lên II, III, aVF', 'P và QRS phân ly, tần số QRS chậm', 'QRS có thể hẹp hoặc rộng'],
     i: 'Nhồi máu thành dưới biến chứng block AV độ III — cần đánh giá tái thông và hỗ trợ nhịp.',
@@ -6560,175 +6607,175 @@ window.DATA = window.DATA || {};
   const r = (m) => m;
 
   /* ---------- 76–100: further ischemia / infarction ---------- */
-  ECG('e076', 'Nhồi máu trước kèm block nhánh phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 88, qrs: 140, st: { V2: 0.25, V3: 0.3, V4: 0.25 }, leads: { V1: { r: 0.2, s: -0.5, r2: 0.55 } } }), {
+  ECG('e076', 'Nhồi máu trước kèm block nhánh phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 88, morph: 'rbbb', qrs: 142, pr: 170, qt: 420, axis: 55, st: {V2: 0.3,V3: 0.34,V4: 0.28}, t: {V2: 0.3,V3: 0.36,V4: 0.28} }), {
     rhythm: 'Nhịp xoang, RBBB + ST chênh lên trước', axis: 55,
     f: ['QRS rộng hình RBBB', 'ST chênh lên V2–V4', 'ST-T không hoàn toàn ngược chiều QRS'],
     i: 'Nhồi máu cấp thành trước kèm block nhánh phải — block nhánh không che lấp được ST chênh lên.',
     ddx: ['STEMI + RBBB', 'RBBB đơn thuần', 'Brugada'], c: 'RBBB không làm mất giá trị của ST chênh lên vùng trước.',
     l: ['RBBB không cản trở chẩn đoán STEMI trước.', 'Đánh giá ST theo vùng, không chỉ theo hình dạng QRS.']
   });
-  ECG('e077', 'Nhồi máu cấp kèm block nhánh trái', 'Nhồi máu cơ tim', 'advanced', r({ hr: 92, qrs: 150, st: { V5: 0.15, V6: 0.12 }, tInv: ['V1', 'V2', 'V3'] }), {
+  ECG('e077', 'Nhồi máu cấp kèm block nhánh trái', 'Nhồi máu cơ tim', 'advanced', r({ hr: 92, morph: 'lbbb', qrs: 150, pr: 180, qt: 440, axis: 20, st: {V5: 0.26,V6: 0.2}, t: {V1: -0.26,V2: -0.3,V3: -0.26,V5: 0.3,V6: 0.24} }), {
     rhythm: 'Nhịp xoang, LBBB', axis: 0,
     f: ['QRS rộng 150 ms kiểu LBBB', 'ST chênh lên nhẹ không tương xứng ở V5–V6', 'T đảo V1–V3'],
     i: 'LBBB với thay đổi ST-T không tương xứng — cần đánh giá theo tiêu chuẩn Sgarbossa và so sánh ECG cũ.',
     ddx: ['LBBB + STEMI', 'LBBB đơn thuần', 'Tạo nhịp thất'], c: 'LBBB mới kèm đau ngực cần xử trí như hội chứng vành cấp.',
     l: ['ST chênh lên không tương xứng với QRS gợi ý nhồi máu.', 'So sánh ECG cũ giúp xác định LBBB mới.']
   });
-  ECG('e078', 'Bệnh cơ tim do căng thẳng (Takotsubo)', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 98, qt: 500, tInv: ['V2', 'V3', 'V4', 'V5', 'V6'] }), {
+  ECG('e078', 'Bệnh cơ tim do căng thẳng (Takotsubo)', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 98, qt: 500, t: {V2: -0.5,V3: -0.62,V4: -0.66,V5: -0.55,V6: -0.4}, qrs: 90, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 40,
     f: ['T đảo sâu lan toả V2–V6', 'QT kéo dài', 'Không có ST chênh lên đáng kể'],
     i: 'Hình ảnh gợi ý bệnh cơ tim căng thẳng (Takotsubo) — cần loại trừ hội chứng vành cấp bằng chụp mạch.',
     ddx: ['Takotsubo', 'Thiếu máu cục bộ đa nhánh', 'Viêm cơ tim'], c: 'Thường sau stress nặng về cảm xúc hoặc thể chất.',
     l: ['T đảo lan toả + QT dài sau stress là gợi ý.', 'Không loại trừ được STEMI nếu chỉ dựa vào ECG.']
   });
-  ECG('e079', 'Co thắt mạch vành', 'Thiếu máu cục bộ', 'advanced', r({ hr: 84, st: { V2: 0.25, V3: 0.3, V4: 0.22, II: -0.1, aVF: -0.1 } }), {
+  ECG('e079', 'Co thắt mạch vành', 'Thiếu máu cục bộ', 'advanced', r({ hr: 84, st: {V2: 0.28,V3: 0.34,V4: 0.24,II: -0.12,aVF: -0.1}, t: {V2: 0.5,V3: 0.55,V4: 0.5}, tShape: 'tall', qrs: 90, pr: 160, qt: 400, axis: 40 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['ST chênh lên thoáng qua V2–V4', 'Có thể đối ứng thành dưới', 'ECG có thể bình thường sau cơn'],
     i: 'ST chênh lên thoáng qua gợi ý co thắt mạch vành (Prinzmetal) — cần đánh giá chuyên khoa.',
     ddx: ['Co thắt mạch vành', 'STEMI do huyết khối', 'Tái cực sớm'], c: 'Cơn đau thường lúc nghỉ, ban đêm.',
     l: ['ST chênh lên thoáng qua là dấu hiệu cần đánh giá.', 'Không thể phân biệt với STEMI chỉ bằng một ECG.']
   });
-  ECG('e080', 'Thiếu máu cục bộ do thiếu máu', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 118, st: { V4: -0.12, V5: -0.1, V6: -0.1 } }), {
+  ECG('e080', 'Thiếu máu cục bộ do thiếu máu', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 118, st: {V4: -0.14,V5: -0.12,V6: -0.12,I: -0.08,II: -0.08}, stShapeAll: 'down', flatT: true, qrs: 88, pr: 150, qt: 340, axis: 50 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 60,
     f: ['Nhịp nhanh xoang', 'ST chênh xuống nhẹ lan toả', 'T dẹt'],
     i: 'Biến đổi ST-T không đặc hiệu ở bệnh nhân thiếu máu — cần đánh giá bệnh mạch vành kèm theo.',
     ddx: ['Thiếu máu cơ tim do thiếu oxy', 'Bệnh mạch vành', 'Tác dụng thuốc'], c: 'Thiếu máu nặng làm tăng nhu cầu và giảm cung cấp oxy.',
     l: ['ST chênh xuống nhẹ có thể gặp trong thiếu máu.', 'Cần đánh giá cả nguyên nhân tim và ngoài tim.']
   });
-  ECG('e081', 'Nhồi máu thành dưới kèm block nhánh phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 86, qrs: 145, st: { II: 0.2, III: 0.3, aVF: 0.25 }, leads: { V1: { r: 0.2, s: -0.5, r2: 0.5 } } }), {
+  ECG('e081', 'Nhồi máu thành dưới kèm block nhánh phải', 'Nhồi máu cơ tim', 'advanced', r({ hr: 86, morph: 'rbbb', qrs: 145, pr: 170, qt: 420, axis: 55, st: {II: 0.24,III: 0.36,aVF: 0.3,I: -0.12,aVL: -0.16}, t: {II: 0.4,III: 0.46,aVF: 0.4} }), {
     rhythm: 'Nhịp xoang, RBBB + ST chênh lên dưới', axis: 75,
     f: ['QRS rộng hình RBBB', 'ST chênh lên II, III, aVF', 'Có thể kèm ST chênh xuống I, aVL'],
     i: 'Nhồi máu thành dưới kèm block nhánh phải — cần tái thông và đánh giá huyết động.',
     ddx: ['STEMI dưới + RBBB', 'RBBB đơn thuần', 'Thuyên tắc phổi'], c: 'RBBB mới trong bối cảnh đau ngực có thể là dấu hiệu thiếu máu.',
     l: ['RBBB không che lấp ST chênh lên thành dưới.', 'Đánh giá V4R và huyết áp.']
   });
-  ECG('e082', 'Viêm màng ngoài tim sau nhồi máu (Dressler)', 'Viêm màng ngoài tim', 'advanced', r({ hr: 96, st: { I: 0.1, II: 0.1, V3: 0.12, V4: 0.12 }, tInv: ['V2', 'V3', 'V4'] }), {
+  ECG('e082', 'Viêm màng ngoài tim sau nhồi máu (Dressler)', 'Viêm màng ngoài tim', 'advanced', r({ hr: 96, qrs: 90, pr: 155, qt: 390, axis: 55, prDepression: true, st: {I: 0.12,II: 0.12,V3: 0.14,V4: 0.14,V5: 0.1,aVR: -0.1}, stShapeAll: 'concave', t: {V2: -0.35,V3: -0.42,V4: -0.36} }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh lên nhẹ nhiều chuyển đạo', 'T đảo lan toả', 'Có thể có PR chênh xuống'],
     i: 'Hình ảnh viêm màng ngoài tim sau nhồi máu (hội chứng Dressler).',
     ddx: ['Dressler', 'Viêm màng ngoài tim do virus', 'Tái thông muộn'], c: 'Xuất hiện vài tuần sau nhồi máu.',
     l: ['Viêm màng ngoài tim muộn sau nhồi máu cần được nhận diện.', 'Điều trị chống viêm theo chỉ định.']
   });
-  ECG('e083', 'Bóc tách động mạch chủ type A', 'Bắt chước STEMI', 'advanced', r({ hr: 104, st: { aVR: 0.18, II: -0.1, III: -0.12, aVF: -0.1 } }), {
+  ECG('e083', 'Bóc tách động mạch chủ type A', 'Bắt chước STEMI', 'advanced', r({ hr: 104, qrs: 90, pr: 155, qt: 390, axis: 10, st: {aVR: 0.24,aVL: 0.12,I: 0.1,II: -0.14,III: -0.18,aVF: -0.14}, tInv: ['II','III','aVF'] }), {
     rhythm: 'Nhịp nhanh xoang', axis: 20,
     f: ['ST chênh lên aVR', 'ST chênh xuống thành dưới', 'Có thể có ST chênh lên V1'],
     i: 'Hình ảnh không đặc hiệu nhưng có thể gặp trong bóc tách động mạch chủ type A — cần đánh giá khẩn khi có đau ngực dữ dội.',
     ddx: ['Bóc tách ĐMC', 'Tắc thân chung', 'STEMI'], c: 'Đau ngực sau xương ức lan sau lưng là gợi ý.',
     l: ['ECG không thể loại trừ bóc tách.', 'Cần hình ảnh học khi nghi ngờ.']
   });
-  ECG('e084', 'Thiếu máu thành dưới không ST chênh', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 82, st: { II: -0.08, III: -0.08 }, tInv: ['II', 'III', 'aVF'] }), {
+  ECG('e084', 'Thiếu máu thành dưới không ST chênh', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 82, t: {II: -0.26,III: -0.3,aVF: -0.26}, st: {III: -0.05}, qrs: 90, pr: 160, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang', axis: 65,
     f: ['T đảo ở II, III, aVF', 'ST gần đẳng điện', 'Không có Q bệnh lý'],
     i: 'T đảo thành dưới — biến đổi không đặc hiệu, cần đối chiếu triệu chứng và ECG cũ.',
     ddx: ['Thiếu máu cục bộ', 'Bệnh cơ tim', 'Tác dụng thuốc'], c: 'Có thể bình thường ở một số người.',
     l: ['T đảo giới hạn ở thành dưới ít đặc hiệu.', 'So sánh ECG cũ là bước quan trọng.']
   });
-  ECG('e085', 'Thiếu máu cục bộ khi gắng sức', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 130, st: { V4: -0.18, V5: -0.18, V6: -0.15 } }), {
+  ECG('e085', 'Thiếu máu cục bộ khi gắng sức', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 130, st: {V4: -0.2,V5: -0.2,V6: -0.16}, stShapeAll: 'down', tInv: ['V4','V5','V6'], qrs: 86, pr: 140, qt: 330, axis: 55 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 60,
     f: ['ST chênh xuống V4–V6 khi nhịp nhanh', 'T dẹt hoặc đảo', 'Hồi phục khi nghỉ (nếu lặp lại)'],
     i: 'ST chênh xuống xuất hiện khi tần số tăng — gợi ý thiếu máu cục bộ khi gắng sức.',
     ddx: ['Thiếu máu cục bộ khi gắng sức', 'ST chênh xuống do tần số nhanh', 'LVH'], c: 'Cần đối chiếu triệu chứng và nghiệm pháp gắng sức có kiểm soát.',
     l: ['ST chênh xuống động theo tần số có ý nghĩa.', 'Không tự làm nghiệm pháp gắng sức khi có bệnh tim nguy hiểm.']
   });
-  ECG('e086', 'Hội chứng vành cấp trên nền phì đại thất trái', 'Bắt chước STEMI', 'advanced', r({ hr: 94, lvh: true, st: { V4: -0.2, V5: -0.22, V6: -0.18 }, tInv: ['V4', 'V5', 'V6'] }), {
+  ECG('e086', 'Hội chứng vành cấp trên nền phì đại thất trái', 'Bắt chước STEMI', 'advanced', r({ hr: 94, lvh: true, lvhStrain: true, qrs: 100, pr: 160, qt: 410, axis: 5, st: {V2: -0.1,V3: -0.12,V4: -0.24,V5: -0.24,V6: -0.2}, tInv: ['V4','V5','V6'] }), {
     rhythm: 'Nhịp xoang', axis: 15,
     f: ['R cao V5–V6, S sâu V1–V2', 'ST chênh xuống và T đảo V4–V6', 'Hình ảnh khó phân biệt strain và thiếu máu'],
     i: 'LVH làm khó đánh giá thiếu máu; cần so sánh ECG cũ và dùng thêm xét nghiệm.',
     ddx: ['LVH + thiếu máu', 'LVH strain', 'NSTE-ACS'], c: 'Tăng huyết áp lâu năm thường có LVH.',
     l: ['Không loại trừ thiếu máu chỉ vì có LVH.', 'So sánh ECG cũ rất hữu ích.']
   });
-  ECG('e087', 'T đảo lan toả không đặc hiệu', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 76, tInv: ['I', 'II', 'aVL', 'V4', 'V5', 'V6'] }), {
+  ECG('e087', 'T đảo lan toả không đặc hiệu', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 76, t: {I: -0.2,II: -0.22,aVL: -0.15,V4: -0.3,V5: -0.25,V6: -0.2}, qrs: 88, pr: 160, qt: 410, axis: 40 }), {
     rhythm: 'Nhịp xoang', axis: 40,
     f: ['T đảo ở nhiều chuyển đạo', 'ST không chênh đáng kể', 'Không có Q bệnh lý'],
     i: 'T đảo lan toả không đặc hiệu — cần đánh giá điện giải, thuốc, thiếu máu và bệnh cơ tim.',
     ddx: ['T đảo không đặc hiệu', 'Thiếu máu cục bộ', 'Rối loạn điện giải'], c: 'Có thể gặp ở người trẻ bình thường.',
     l: ['T đảo lan toả cần đánh giá toàn diện.', 'Không kết luận thiếu máu nếu chỉ có T đảo.']
   });
-  ECG('e088', 'ST chênh lên V1 đơn độc', 'Bắt chước STEMI', 'advanced', r({ hr: 84, st: { V1: 0.2, V2: 0.1 } }), {
+  ECG('e088', 'ST chênh lên V1 đơn độc', 'Bắt chước STEMI', 'advanced', r({ hr: 84, st: {V1: 0.24,V2: 0.1}, stShapeAll: 'concave', rhythmLead: 'V1', qrs: 90, pr: 160, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh lên chỉ ở V1', 'Có thể gặp ở người khoẻ mạnh', 'Không đối ứng'],
     i: 'ST chênh lên V1 đơn độc thường không đặc hiệu; cần đối chiếu triệu chứng và ECG cũ.',
     ddx: ['Tái cực sớm', 'Nhồi máu thất phải', 'Brugada'], c: 'V1 là chuyển đạo dễ có ST chênh lên sinh lý.',
     l: ['ST chênh lên V1 đơn độc ít có giá trị chẩn đoán.', 'Cần thêm V4R và hình ảnh học nếu nghi.']
   });
-  ECG('e089', 'Nhồi máu thành dưới – sau', 'Nhồi máu cơ tim', 'advanced', r({ hr: 90, st: { II: 0.25, III: 0.35, aVF: 0.3, V1: -0.15, V2: -0.18 } }), {
+  ECG('e089', 'Nhồi máu thành dưới – sau', 'Nhồi máu cơ tim', 'advanced', r({ hr: 90, qrs: 92, pr: 160, qt: 410, axis: 60, st: {II: 0.26,III: 0.38,aVF: 0.3,V1: -0.18,V2: -0.2,V3: -0.14}, tallR: ['V1','V2'], tallRAmp: 0.72, t: {III: 0.44,aVF: 0.4,V1: 0.34,V2: 0.42} }), {
     rhythm: 'Nhịp xoang', axis: 75,
     f: ['ST chênh lên II, III, aVF', 'ST chênh xuống V1–V3', 'R tương đối cao V1–V2'],
     i: 'Nhồi máu thành dưới kèm thành sau — vùng tổn thương rộng.',
     ddx: ['STEMI dưới – sau', 'STEMI dưới đơn thuần', 'Viêm màng ngoài tim'], c: 'Cần đánh giá V7–V9 và động mạch mũ.',
     l: ['ST chênh xuống V1–V3 trong STEMI dưới gợi ý thành sau.', 'Đừng nhầm đối ứng với thiếu máu trước.']
   });
-  ECG('e090', 'Nhồi máu cấp kèm QT dài', 'Nhồi máu cơ tim', 'advanced', r({ hr: 82, qt: 500, st: { V2: 0.25, V3: 0.3, V4: 0.25 } }), {
+  ECG('e090', 'Nhồi máu cấp kèm QT dài', 'Nhồi máu cơ tim', 'advanced', r({ hr: 82, qt: 500, st: {V2: 0.28,V3: 0.32,V4: 0.26}, t: {V2: 0.42,V3: 0.46,V4: 0.42}, qrs: 92, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['ST chênh lên V2–V4', 'QT kéo dài', 'T có thể đảo sau đó'],
     i: 'Nhồi máu cấp kèm QT dài — cần theo dõi loạn nhịp thất.',
     ddx: ['STEMI + QT dài', 'Takotsubo', 'Hạ kali'], c: 'QT dài làm tăng nguy cơ xoắn đỉnh.',
     l: ['Đánh giá QT và điện giải ở mọi ca STEMI.', 'Theo dõi nhịp liên tục.']
   });
-  ECG('e091', 'Nhồi máu thành bên cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 74, qPath: ['I', 'aVL'] }), {
+  ECG('e091', 'Nhồi máu thành bên cũ', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 74, qPath: ['I','aVL'], t: {I: -0.16,aVL: -0.14}, qrs: 90, pr: 160, qt: 400, axis: 30 }), {
     rhythm: 'Nhịp xoang', axis: 30,
     f: ['Q ở I và aVL', 'ST đẳng điện', 'T có thể đảo nhẹ'],
     i: 'Nhồi máu thành bên cũ với Q bệnh lý ở I, aVL.',
     ddx: ['Nhồi máu bên cũ', 'Q sinh lý', 'Bệnh cơ tim'], c: 'Q ở I, aVL cần đối chiếu với Q ở các chuyển đạo lân cận.',
     l: ['Q ở I và aVL có thể bệnh lý.', 'So sánh ECG cũ giúp xác định thời điểm.']
   });
-  ECG('e092', 'Nhồi máu đang tiến triển', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 78, qPath: ['V2', 'V3'], tInv: ['V2', 'V3', 'V4'], st: { V2: 0.1, V3: 0.1 } }), {
+  ECG('e092', 'Nhồi máu đang tiến triển', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 78, qPath: ['V2','V3'], st: {V2: 0.12,V3: 0.12}, t: {V2: -0.5,V3: -0.6,V4: -0.44}, qrs: 94, pr: 160, qt: 430, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['Q hình thành ở V2–V3', 'ST còn chênh lên nhẹ', 'T đảo sâu bắt đầu'],
     i: 'Nhồi máu đang tiến triển với Q hình thành và T đảo — cần đánh giá tái thông.',
     ddx: ['Nhồi máu tiến triển', 'Wellens', 'Phình vị thất'], c: 'Hình ảnh chuyển tiếp giữa cấp và bán cấp.',
     l: ['Q + ST còn chênh + T đảo = đang tiến triển.', 'Cần đánh giá mạch vành.']
   });
-  ECG('e093', 'Hội chứng vành cấp ở người trẻ', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 80, tInv: ['V2', 'V3'] }), {
+  ECG('e093', 'Hội chứng vành cấp ở người trẻ', 'Thiếu máu cục bộ', 'intermediate', r({ hr: 80, t: {V2: -0.36,V3: -0.42}, qrs: 88, pr: 160, qt: 420, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['T đảo V2–V3', 'Không ST chênh', 'Không Q'],
     i: 'T đảo vùng trước ở người trẻ — cần loại trừ bệnh mạch vành sớm và bất thường bẩm sinh.',
     ddx: ['Thiếu máu cục bộ', 'Bệnh cơ tim', 'Bất thường mạch vành bẩm sinh'], c: 'Không nên bỏ qua triệu chứng vì tuổi trẻ.',
     l: ['Tuổi trẻ không loại trừ bệnh mạch vành.', 'Cần hỏi tiền sử gia đình.']
   });
-  ECG('e094', 'Thiếu máu cục bộ kèm block AV thoáng qua', 'Thiếu máu cục bộ', 'advanced', r({ hr: 52, rhythm: 'avb2i', pr: 220, st: { II: 0.2, III: 0.3, aVF: 0.2 } }), {
+  ECG('e094', 'Thiếu máu cục bộ kèm block AV thoáng qua', 'Thiếu máu cục bộ', 'advanced', r({ hr: 52, rhythm: 'avb2i', pr: 220, group: 4, qrs: 90, qt: 440, axis: 55, st: {II: 0.2,III: 0.3,aVF: 0.24,I: -0.1,aVL: -0.12}, t: {II: 0.36,III: 0.44,aVF: 0.36} }), {
     rhythm: 'Nhồi máu dưới + Mobitz I', axis: 70,
     f: ['ST chênh lên thành dưới', 'PR dài dần, có QRS bị bỏ', 'Tần số thất chậm'],
     i: 'Nhồi máu thành dưới gây block AV thoáng qua — thường do thiếu máu nút AV và có thể hồi phục sau tái thông.',
     ddx: ['STEMI dưới + block AV', 'Block AV do thuốc', 'Tăng kali'], c: 'Cần theo dõi nhịp và tái thông.',
     l: ['Block AV trong nhồi máu dưới thường thoáng qua.', 'Theo dõi liên tục là bắt buộc.']
   });
-  ECG('e095', 'Nhồi máu trước – vách có Q', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 80, st: { V1: 0.15, V2: 0.2 }, qPath: ['V1', 'V2'] }), {
+  ECG('e095', 'Nhồi máu trước – vách có Q', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 80, qsPat: ['V1','V2'], st: {V1: 0.15,V2: 0.2,V3: 0.1}, qrs: 96, pr: 160, qt: 420, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 45,
     f: ['Q ở V1–V2', 'ST chênh lên nhẹ', 'R mất ở V1–V2'],
     i: 'Nhồi máu trước – vách với Q đã hình thành.',
     ddx: ['STEMI trước – vách', 'Phình vị thất', 'LVH'], c: 'Cần đánh giá mạch vành và chức năng thất.',
     l: ['Q ở V1–V2 gợi ý hoại tử vùng vách.', 'Đánh giá lan rộng bằng V3–V4.']
   });
-  ECG('e096', 'Nhồi máu thành bên thấp', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 86, st: { V5: 0.18, V6: 0.2, I: 0.1, aVL: 0.08 } }), {
+  ECG('e096', 'Nhồi máu thành bên thấp', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 86, st: {V5: 0.2,V6: 0.22,I: 0.12,aVL: 0.1,III: -0.12,aVF: -0.1}, t: {V5: 0.4,V6: 0.36}, qrs: 90, pr: 160, qt: 400, axis: 25 }), {
     rhythm: 'Nhịp xoang', axis: 35,
     f: ['ST chênh lên V5–V6', 'Có thể có ST chênh lên I, aVL', 'Đối ứng ở III, aVF'],
     i: 'Nhồi máu cấp thành bên thấp.',
     ddx: ['STEMI bên thấp', 'Viêm màng ngoài tim', 'Tái cực sớm'], c: 'Cần đánh giá động mạch mũ.',
     l: ['V5–V6 là vùng bên thấp.', 'Tìm đối ứng ở thành dưới.']
   });
-  ECG('e097', 'Thiếu máu cục bộ sau can thiệp', 'Thiếu máu cục bộ', 'advanced', r({ hr: 88, st: { V4: -0.15, V5: -0.15, V6: -0.12 }, tInv: ['V4', 'V5'] }), {
+  ECG('e097', 'Thiếu máu cục bộ sau can thiệp', 'Thiếu máu cục bộ', 'advanced', r({ hr: 88, st: {V4: -0.16,V5: -0.16,V6: -0.12}, stShapeAll: 'down', tInv: ['V4','V5'], qrs: 90, pr: 160, qt: 400, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 45,
     f: ['ST chênh xuống V4–V6', 'T đảo nhẹ', 'Không dấu hiệu tái tắc hoàn toàn'],
     i: 'Biến đổi ST-T sau can thiệp — cần đối chiếu triệu chứng và ECG trước can thiệp.',
     ddx: ['Thiếu máu tồn dư', 'Tổn thương do can thiệp', 'LVH'], c: 'Theo dõi ST sau can thiệp có giá trị.',
     l: ['So sánh với ECG ngay sau can thiệp.', 'Không kết luận tái tắc chỉ dựa vào ST.']
   });
-  ECG('e098', 'Nhồi máu cấp thành trước điển hình', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 88, st: { V1: 0.2, V2: 0.35, V3: 0.4, V4: 0.3 } }), {
+  ECG('e098', 'Nhồi máu cấp thành trước điển hình', 'Nhồi máu cơ tim', 'intermediate', r({ hr: 88, qrs: 92, pr: 160, qt: 410, axis: 45, st: {V1: 0.2,V2: 0.38,V3: 0.42,V4: 0.3,III: -0.1}, t: {V2: 0.6,V3: 0.66,V4: 0.5}, tShape: 'tall' }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['ST chênh lên 3–4 mm ở V2–V3', 'ST chênh lên V1, V4', 'Có thể có đối ứng thành dưới'],
     i: 'Nhồi máu cơ tim cấp thành trước — cần tái thông khẩn theo phác đồ.',
     ddx: ['STEMI trước', 'Viêm màng ngoài tim', 'Tái cực sớm'], c: 'Mẫu tham chiếu cho STEMI vùng trước.',
     l: ['ST chênh lên V2–V3 ≥ 2 mm ở nam, ≥ 1,5 mm ở nữ có ý nghĩa.', 'Cần kích hoạt quy trình STEMI.']
   });
-  ECG('e099', 'Nhồi máu trước rộng kèm nhịp nhanh', 'Nhồi máu cơ tim', 'advanced', r({ hr: 112, st: { V1: 0.25, V2: 0.35, V3: 0.35, V4: 0.3, V5: 0.2, V6: 0.15, I: 0.1, aVL: 0.1 } }), {
+  ECG('e099', 'Nhồi máu trước rộng kèm nhịp nhanh', 'Nhồi máu cơ tim', 'advanced', r({ hr: 112, qrs: 92, pr: 150, qt: 380, axis: 35, st: {V1: 0.25,V2: 0.36,V3: 0.38,V4: 0.32,V5: 0.22,V6: 0.16,I: 0.12,aVL: 0.12,III: -0.12,aVF: -0.1}, t: {V3: 0.5,V4: 0.5}, tShape: 'tall' }), {
     rhythm: 'Nhịp nhanh xoang', axis: 30,
     f: ['ST chênh lên V1–V6, I, aVL', 'Nhịp nhanh xoang', 'Có thể tụt huyết áp'],
     i: 'Nhồi máu cấp vùng trước – bên rộng kèm nhịp nhanh, nguy cơ sốc tim.',
     ddx: ['STEMI rộng', 'Viêm màng ngoài tim', 'Co thắt mạch vành'], c: 'Vùng nguy cơ lớn, cần tái thông khẩn.',
     l: ['ST chênh lên lan rộng = vùng nguy cơ lớn.', 'Đánh giá huyết động song song.']
   });
-  ECG('e100', 'ST chênh xuống nhẹ không đặc hiệu', 'Thiếu máu cục bộ', 'beginner', r({ hr: 78, st: { V5: -0.08, V6: -0.08 } }), {
+  ECG('e100', 'ST chênh xuống nhẹ không đặc hiệu', 'Thiếu máu cục bộ', 'beginner', r({ hr: 78, st: {V5: -0.09,V6: -0.09}, qrs: 90, pr: 160, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh xuống < 1 mm ở V5–V6', 'T bình thường', 'Không Q'],
     i: 'ST chênh xuống rất nhẹ, có thể không đặc hiệu; cần đối chiếu lâm sàng.',
@@ -6737,105 +6784,105 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 101–115: hypertrophy, valves, cardiomyopathy ---------- */
-  ECG('e101', 'Phì đại thất trái (Sokolow–Lyon)', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 70, lvh: true }), {
+  ECG('e101', 'Phì đại thất trái (Sokolow–Lyon)', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 70, lvh: true, lvhStrain: false, qrs: 100, pr: 170, qt: 410, axis: 10, leads: {V1: {s: -1.75},V5: {r: 2.05},V6: {r: 1.55}}, t: {V5: 0.32,V6: 0.24} }), {
     rhythm: 'Nhịp xoang', axis: 0,
     f: ['S ở V1 + R ở V5 > 35 mm', 'R cao ở aVL', 'Có thể kèm ST-T strain'],
     i: 'Phì đại thất trái theo tiêu chuẩn Sokolow–Lyon.',
     ddx: ['LVH', 'Bệnh cơ tim phì đại', 'Tạo nhịp thất'], c: 'Tiêu chuẩn điện thế có độ nhạy thấp.',
     l: ['Sokolow–Lyon: S V1 + R V5/V6 > 35 mm.', 'Không có LVH trên ECG không loại trừ phì đại.']
   });
-  ECG('e102', 'Phì đại thất trái (Cornell)', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 68, lvh: true, leads: { aVL: { r: 1.5 } } }), {
+  ECG('e102', 'Phì đại thất trái (Cornell)', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 68, lvh: true, lvhStrain: false, qrs: 98, pr: 170, qt: 410, axis: 5, leads: {aVL: {r: 1.55},V3: {s: -1.75},V5: {r: 1.85}}, t: {V5: 0.3,V6: 0.22} }), {
     rhythm: 'Nhịp xoang', axis: 10,
     f: ['R ở aVL cao', 'S ở V3 sâu', 'R aVL + S V3 vượt ngưỡng'],
     i: 'Phì đại thất trái theo tiêu chuẩn Cornell, có giá trị ở người lớn tuổi.',
     ddx: ['LVH', 'Bệnh cơ tim phì đại', 'Tăng huyết áp'], c: 'Cornell nhạy hơn ở người cao tuổi.',
     l: ['Cornell dùng aVL và V3.', 'Kết hợp nhiều tiêu chuẩn để tăng độ nhạy.']
   });
-  ECG('e103', 'Phì đại thất phải kèm lớn nhĩ phải', 'Bệnh tim phải', 'advanced', r({ hr: 84, rvh: true, rae: true }), {
+  ECG('e103', 'Phì đại thất phải kèm lớn nhĩ phải', 'Bệnh tim phải', 'advanced', r({ hr: 84, rvh: true, rae: true, qrs: 100, pr: 160, qt: 400 }), {
     rhythm: 'Nhịp xoang', axis: 125,
     f: ['R cao V1, S sâu V5–V6', 'P cao nhọn ở II', 'Trục lệch phải'],
     i: 'Phì đại thất phải kèm lớn nhĩ phải — gợi ý tăng áp phổi hoặc bệnh tim bẩm sinh.',
     ddx: ['Cor pulmonale', 'Tăng áp phổi', 'Hẹp van hai lá'], c: 'Cần đánh giá siêu âm tim.',
     l: ['R > S ở V1 + trục phải + P cao = gánh nặng phải.', 'Tìm nguyên nhân phổi.']
   });
-  ECG('e104', 'Lớn nhĩ trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 76, lae: true }), {
+  ECG('e104', 'Lớn nhĩ trái', 'Bệnh cơ tim & phì đại', 'intermediate', r({ hr: 76, lae: true, pr: 215, qrs: 88, qt: 400, axis: 45, rhythmLead: 'II' }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['P rộng ≥ 120 ms, có khía ở II', 'Phần âm cuối P sâu ở V1', 'PR có thể dài'],
     i: 'Lớn nhĩ trái — gặp trong tăng huyết áp, bệnh van hai lá, suy tim.',
     ddx: ['Lớn nhĩ trái', 'Bệnh van hai lá', 'Rung nhĩ nguy cơ'], c: 'Lớn nhĩ trái làm tăng nguy cơ rung nhĩ.',
     l: ['P rộng có khía + âm cuối V1.', 'Liên quan đến nguy cơ rung nhĩ.']
   });
-  ECG('e105', 'Lớn nhĩ phải', 'Bệnh tim phải', 'intermediate', r({ hr: 80, rae: true }), {
+  ECG('e105', 'Lớn nhĩ phải', 'Bệnh tim phải', 'intermediate', r({ hr: 80, rae: true, qrs: 90, pr: 165, qt: 400, axis: 70, rhythmLead: 'II' }), {
     rhythm: 'Nhịp xoang', axis: 70,
     f: ['P cao ≥ 2,5 mm ở II', 'P dương cao ở V1', 'Có thể kèm trục phải'],
     i: 'Lớn nhĩ phải — gợi ý bệnh phổi mạn hoặc tăng áp phổi.',
     ddx: ['Lớn nhĩ phải', 'Bệnh phổi tắc nghẽn', 'Hẹp van ba lá'], c: 'Thường kèm dấu hiệu thất phải.',
     l: ['P cao nhọn ở II là dấu hiệu chính.', 'Đánh giá thêm V1 và trục.']
   });
-  ECG('e106', 'Hẹp van hai lá', 'Bệnh van tim', 'advanced', r({ hr: 88, rhythm: 'af', lae: true }), {
+  ECG('e106', 'Hẹp van hai lá', 'Bệnh van tim', 'advanced', r({ hr: 88, rhythm: 'af', lae: true, rvh: true, fibAmp: 0.05, qrs: 94, axis: 90 }), {
     rhythm: 'Rung nhĩ', axis: 55,
     f: ['Rung nhĩ', 'Dấu hiệu lớn nhĩ trái', 'Có thể có RVH nhẹ'],
     i: 'Rung nhĩ trên nền lớn nhĩ trái — hình ảnh gợi ý bệnh van hai lá.',
     ddx: ['Hẹp van hai lá', 'Tăng huyết áp', 'Bệnh cơ tim'], c: 'Hẹp van hai lá thường gây rung nhĩ.',
     l: ['Lớn nhĩ trái + rung nhĩ gợi ý bệnh van hai lá.', 'Cần siêu âm tim.']
   });
-  ECG('e107', 'Hẹp van động mạch chủ', 'Bệnh van tim', 'advanced', r({ hr: 72, lvh: true, st: { V5: -0.18, V6: -0.2 }, tInv: ['V5', 'V6', 'I', 'aVL'] }), {
+  ECG('e107', 'Hẹp van động mạch chủ', 'Bệnh van tim', 'advanced', r({ hr: 72, lvh: true, qPath: ['aVL'], st: {V5: -0.18,V6: -0.2}, tInv: ['V5','V6','I','aVL'], qrs: 104, pr: 170, qt: 420, axis: 5 }), {
     rhythm: 'Nhịp xoang', axis: -10,
     f: ['Phì đại thất trái nặng', 'ST chênh xuống, T đảo V5–V6 (strain)', 'Có thể có Q ở aVL'],
     i: 'Hẹp van động mạch chủ với phì đại thất trái và strain.',
     ddx: ['Hẹp van ĐMC', 'Tăng huyết áp', 'Bệnh cơ tim phì đại'], c: 'Cần siêu âm tim và đánh giá triệu chứng.',
     l: ['LVH + strain trong hẹp van ĐMC.', 'Triệu chứng ngất, đau ngực, khó thở là chỉ định đánh giá.']
   });
-  ECG('e108', 'Hở van hai lá mạn', 'Bệnh van tim', 'advanced', r({ hr: 82, lae: true, lvh: true }), {
+  ECG('e108', 'Hở van hai lá mạn', 'Bệnh van tim', 'advanced', r({ hr: 82, lae: true, lvh: true, lvhStrain: false, qrs: 100, pr: 170, qt: 410, axis: 20 }), {
     rhythm: 'Nhịp xoang', axis: 35,
     f: ['Lớn nhĩ trái', 'Phì đại thất trái', 'Có thể có rung nhĩ'],
     i: 'Hở van hai lá mạn với lớn nhĩ trái và phì đại thất trái.',
     ddx: ['Hở van hai lá', 'Bệnh cơ tim giãn', 'Tăng huyết áp'], c: 'Cần đánh giá mức độ hở và chức năng thất.',
     l: ['LAE + LVH gợi ý bệnh van hai lá.', 'Rung nhĩ là biến chứng thường gặp.']
   });
-  ECG('e109', 'Bệnh cơ tim phì đại', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 70, lvh: true, qPath: ['I', 'aVL', 'V5', 'V6'] }), {
+  ECG('e109', 'Bệnh cơ tim phì đại', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 70, lvh: true, lvhStrain: true, pseudoQ: ['I','aVL','V5','V6'], qrs: 104, pr: 160, qt: 420, axis: 10, leads: {V4: {r: 1.85},V5: {r: 2}} }), {
     rhythm: 'Nhịp xoang', axis: 10,
     f: ['Q sâu ở I, aVL, V5–V6', 'R cao V5–V6', 'ST-T strain'],
     i: 'Bệnh cơ tim phì đại với Q sâu bất thường — cần siêu âm tim và tầm soát gia đình.',
     ddx: ['Bệnh cơ tim phì đại', 'LVH do tăng huyết áp', 'Nhồi máu cũ'], c: 'Q sâu ở chuyển đạo bên với LVH là gợi ý.',
     l: ['Q sâu + LVH gợi ý bệnh cơ tim phì đại.', 'Nguy cơ loạn nhịp và đột tử.']
   });
-  ECG('e110', 'Bệnh cơ tim giãn', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 104, lowVoltage: true, lvh: true }), {
+  ECG('e110', 'Bệnh cơ tim giãn', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 104, lvh: true, lvhStrain: false, lowVoltage: true, qrs: 100, pr: 150, qt: 380, axis: 30 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 40,
     f: ['Điện thế tương đối thấp', 'Có thể có LVH nhẹ', 'Nhịp nhanh xoang'],
     i: 'Bệnh cơ tim giãn — ECG thường không đặc hiệu, cần siêu âm tim.',
     ddx: ['Bệnh cơ tim giãn', 'Bệnh mạch vành', 'Viêm cơ tim'], c: 'Chẩn đoán dựa vào hình ảnh và chức năng thất.',
     l: ['ECG không đặc hiệu trong bệnh cơ tim giãn.', 'Cần đánh giá chức năng thất trái.']
   });
-  ECG('e111', 'Bệnh cơ tim hạn chế', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 84, lowVoltage: true, lae: true }), {
+  ECG('e111', 'Bệnh cơ tim hạn chế', 'Bệnh cơ tim & phì đại', 'advanced', r({ hr: 84, lowVoltage: true, lae: true, qrs: 90, pr: 190, qt: 400, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['Điện thế thấp', 'Lớn nhĩ trái', 'Có thể có rung nhĩ'],
     i: 'Điện thế thấp kèm lớn nhĩ trái gợi ý bệnh cơ tim hạn chế hoặc bệnh thâm nhiễm.',
     ddx: ['Bệnh cơ tim hạn chế', 'Tràn dịch màng ngoài tim', 'Suy giáp'], c: 'Cần đánh giá siêu âm và bệnh hệ thống.',
     l: ['Điện thế thấp + LAE là bất thường cần tìm nguyên nhân.', 'Nghĩ đến bệnh thâm nhiễm (amyloid).']
   });
-  ECG('e112', 'Bệnh cơ tim thất phải loạn sản', 'Hội chứng di truyền', 'advanced', r({ hr: 76, qrs: 130, tInv: ['V1', 'V2', 'V3'], leads: { V1: { r: 0.3, r2: 0.35 } } }), {
+  ECG('e112', 'Bệnh cơ tim thất phải loạn sản', 'Hội chứng di truyền', 'advanced', r({ hr: 76, morph: 'irbbb', qrs: 118, epsilon: ['V1','V2'], t: {V1: -0.3,V2: -0.34,V3: -0.24}, qt: 420, pr: 160, axis: 55, rhythmLead: 'V1' }), {
     rhythm: 'Nhịp xoang', axis: 100,
     f: ['QRS giãn nhẹ kiểu RBBB', 'T đảo V1–V3', 'Có thể có ngoại tâm thu thất'],
     i: 'Hình ảnh gợi ý bệnh cơ tim thất phải loạn sản — cần đánh giá chuyên khoa và gia đình.',
     ddx: ['ARVC', 'RBBB + thất phải', 'Brugada'], c: 'Nguy cơ loạn nhịp thất khi gắng sức.',
     l: ['T đảo V1–V3 + RBBB gợi ý ARVC.', 'Cần tầm soát gia đình.']
   });
-  ECG('e113', 'Tăng áp phổi nặng', 'Bệnh tim phải', 'advanced', r({ hr: 92, rvh: true, rae: true }), {
+  ECG('e113', 'Tăng áp phổi nặng', 'Bệnh tim phải', 'advanced', r({ hr: 92, rvh: true, rae: true, qrs: 100, pr: 160, qt: 400 }), {
     rhythm: 'Nhịp xoang', axis: 130,
     f: ['Phì đại thất phải', 'Lớn nhĩ phải', 'ST-T V1–V3 bất thường'],
     i: 'Dấu hiệu gánh nặng thất phải nặng — cần đánh giá tăng áp phổi.',
     ddx: ['Tăng áp phổi', 'Cor pulmonale', 'Hẹp van hai lá'], c: 'Cần siêu âm tim đo áp lực phổi.',
     l: ['RVH + RAE gợi ý tăng áp phổi.', 'Không đặc hiệu nguyên nhân.']
   });
-  ECG('e114', 'Block nhánh trái không điển hình', 'Block nhánh', 'advanced', r({ hr: 72, qrs: 135, tInv: ['V5', 'V6'] }), {
+  ECG('e114', 'Block nhánh trái không điển hình', 'Block nhánh', 'advanced', r({ hr: 72, qrs: 132, tInv: ['V5','V6'], st: {V5: -0.1,V6: -0.1}, leads: {V6: {_c: [[1.05,0.4,0.32]]}}, pr: 170, qt: 430, axis: 25 }), {
     rhythm: 'Nhịp xoang', axis: 15,
     f: ['QRS rộng nhưng không đủ tiêu chuẩn LBBB', 'R ở V6 không có khía', 'T đảo V5–V6'],
     i: 'QRS giãn không điển hình — cần đánh giá bệnh dẫn truyền và bệnh tim nền.',
     ddx: ['Block nhánh không điển hình', 'Tạo nhịp thất', 'LVH nặng'], c: 'Có thể gặp trong bệnh cơ tim.',
     l: ['Không phải mọi QRS rộng đều là block nhánh.', 'Cần đánh giá chuyên khoa.']
   });
-  ECG('e115', 'Phì đại hai thất', 'Bệnh tim phải', 'advanced', r({ hr: 78, lvh: true, rvh: true }), {
+  ECG('e115', 'Phì đại hai thất', 'Bệnh tim phải', 'advanced', r({ hr: 78, biv: true, qrs: 110, pr: 170, qt: 420 }), {
     rhythm: 'Nhịp xoang', axis: 100,
     f: ['R cao V1 và V5–V6', 'Trục phải', 'ST-T bất thường nhiều chuyển đạo'],
     i: 'Phì đại hai thất — gợi ý bệnh tim bẩm sinh hoặc bệnh van nhiều van.',
@@ -6844,70 +6891,70 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 116–125: pericardium, myocarditis ---------- */
-  ECG('e116', 'Viêm màng ngoài tim giai đoạn 1', 'Viêm màng ngoài tim', 'intermediate', r({ hr: 94, st: { I: 0.12, II: 0.12, aVF: 0.1, V4: 0.14, V5: 0.12, V6: 0.1, aVR: -0.1 } }), {
+  ECG('e116', 'Viêm màng ngoài tim giai đoạn 1', 'Viêm màng ngoài tim', 'intermediate', r({ hr: 94, qrs: 90, pr: 150, qt: 390, axis: 55, prDepression: true, st: {I: 0.14,II: 0.14,aVF: 0.1,V4: 0.16,V5: 0.12,V6: 0.1,aVR: -0.12}, stShapeAll: 'concave' }), {
     rhythm: 'Nhịp xoang', axis: 60,
     f: ['ST chênh lên lan toả, lõm', 'PR chênh xuống', 'Không ST chênh xuống đối ứng'],
     i: 'Viêm màng ngoài tim cấp giai đoạn 1.',
     ddx: ['Viêm màng ngoài tim', 'Tái cực sớm', 'STEMI'], c: 'Đau ngực kiểu màng ngoài tim, thay đổi theo tư thế.',
     l: ['ST lan toả + PR chênh xuống là dấu hiệu hỗ trợ.', 'Không có đối ứng theo vùng mạch vành.']
   });
-  ECG('e117', 'Viêm màng ngoài tim giai đoạn 2', 'Viêm màng ngoài tim', 'advanced', r({ hr: 86, tInv: ['I', 'II', 'aVL', 'V4', 'V5', 'V6'] }), {
+  ECG('e117', 'Viêm màng ngoài tim giai đoạn 2', 'Viêm màng ngoài tim', 'advanced', r({ hr: 86, qrs: 90, pr: 160, qt: 400, axis: 50, prDepression: true, st: {V4: -0.05,V5: -0.05}, t: {I: -0.22,II: -0.24,aVL: -0.16,V4: -0.32,V5: -0.28,V6: -0.22} }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['ST trở về đẳng điện', 'T dẹt rồi đảo', 'PR vẫn có thể chênh'],
     i: 'Viêm màng ngoài tim giai đoạn 2 với T dẹt/đảo.',
     ddx: ['Viêm màng ngoài tim giai đoạn 2', 'Thiếu máu cục bộ', 'Bệnh cơ tim'], c: 'Diễn tiến theo tuần.',
     l: ['ST hết chênh nhưng T đảo là giai đoạn tiếp theo.', 'Cần theo dõi diễn tiến.']
   });
-  ECG('e118', 'Tràn dịch màng ngoài tim lượng nhiều', 'Viêm màng ngoài tim', 'advanced', r({ hr: 108, lowVoltage: true }), {
+  ECG('e118', 'Tràn dịch màng ngoài tim lượng nhiều', 'Viêm màng ngoài tim', 'advanced', r({ hr: 108, lowVoltage: true, qrs: 90, pr: 150, qt: 370, axis: 45 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 60,
     f: ['Điện thế thấp toàn bộ', 'Nhịp nhanh xoang', 'Không ST chênh rõ'],
     i: 'Điện thế thấp + nhịp nhanh gợi ý tràn dịch màng ngoài tim lượng nhiều.',
     ddx: ['Tràn dịch màng ngoài tim', 'Béo phì', 'Suy giáp'], c: 'Cần siêu âm tim để đánh giá dịch và chèn ép.',
     l: ['Điện thế thấp + nhịp nhanh là cảnh báo.', 'Siêu âm tim là xét nghiệm quyết định.']
   });
-  ECG('e119', 'Chèn ép tim', 'Viêm màng ngoài tim', 'advanced', r({ hr: 120, lowVoltage: true }), {
+  ECG('e119', 'Chèn ép tim', 'Viêm màng ngoài tim', 'advanced', r({ hr: 120, lowVoltage: true, alternans: true, qrs: 90, pr: 145, qt: 360, axis: 50 }), {
     rhythm: 'Nhịp nhanh xoang', axis: 65,
     f: ['Điện thế thấp', 'Nhịp nhanh xoang', 'Có thể có điện thế luân phiên'],
     i: 'Hình ảnh gợi ý chèn ép tim — tình huống cấp cứu huyết động.',
     ddx: ['Chèn ép tim', 'Tràn dịch lượng nhiều', 'Sốc giảm thể tích'], c: 'Cần đánh giá huyết động và siêu âm khẩn.',
     l: ['Điện thế luân phiên là dấu hiệu gợi ý.', 'Đây là cấp cứu, không chờ đợi.']
   });
-  ECG('e120', 'Viêm cơ tim do virus', 'Viêm cơ tim', 'advanced', r({ hr: 100, tInv: ['II', 'III', 'aVF', 'V4', 'V5'] }), {
+  ECG('e120', 'Viêm cơ tim do virus', 'Viêm cơ tim', 'advanced', r({ hr: 100, tInv: ['II','III','aVF','V4','V5'], st: {V4: 0.08,V5: 0.08}, qrs: 90, pr: 150, qt: 390, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['T đảo nhiều chuyển đạo', 'ST có thể chênh nhẹ', 'Có thể kèm loạn nhịp'],
     i: 'Biến đổi ST-T lan toả gợi ý viêm cơ tim.',
     ddx: ['Viêm cơ tim', 'Thiếu máu cục bộ', 'Takotsubo'], c: 'Thường sau nhiễm virus, kèm đau ngực, khó thở.',
     l: ['ECG không đặc hiệu nhưng thay đổi lan toả.', 'Cần troponin và siêu âm tim.']
   });
-  ECG('e121', 'Viêm cơ tim kèm block AV', 'Viêm cơ tim', 'advanced', r({ hr: 44, rhythm: 'avb3', atrialRate: 100, qrs: 130 }), {
+  ECG('e121', 'Viêm cơ tim kèm block AV', 'Viêm cơ tim', 'advanced', r({ hr: 44, rhythm: 'avb3', atrialRate: 100, qrs: 132, tInv: ['I','II','V4','V5','V6'], qt: 460, axis: 40 }), {
     rhythm: 'Block AV độ III', axis: -20,
     f: ['Block AV hoàn toàn', 'QRS rộng', 'T đảo lan toả có thể kèm'],
     i: 'Viêm cơ tim gây block AV cao độ — cần theo dõi và hỗ trợ nhịp.',
     ddx: ['Viêm cơ tim', 'Bệnh dẫn truyền', 'Block AV do thuốc'], c: 'Block mới ở người trẻ gợi ý viêm cơ tim.',
     l: ['Block AV mới + viêm = cần đánh giá khẩn.', 'Có thể cần máy tạo nhịp tạm thời.']
   });
-  ECG('e122', 'Bệnh thấp tim cấp', 'Bệnh van tim', 'advanced', r({ hr: 92, pr: 230, tInv: ['II', 'III', 'aVF'] }), {
+  ECG('e122', 'Bệnh thấp tim cấp', 'Bệnh van tim', 'advanced', r({ hr: 92, pr: 235, lae: true, t: {II: -0.24,III: -0.28,aVF: -0.24}, qrs: 90, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang, PR dài', axis: 60,
     f: ['PR kéo dài', 'T đảo thành dưới', 'Có thể có lớn nhĩ trái nhẹ'],
     i: 'PR dài kèm biến đổi T — gợi ý bệnh thấp tim cấp ở bối cảnh phù hợp.',
     ddx: ['Thấp tim cấp', 'Viêm cơ tim', 'Block AV độ I'], c: 'Cần đánh giá tiêu chuẩn Jones.',
     l: ['PR dài là dấu hiệu hỗ trợ, không đặc hiệu.', 'Cần bối cảnh lâm sàng.']
   });
-  ECG('e123', 'Viêm màng ngoài tim co thắt', 'Viêm màng ngoài tim', 'advanced', r({ hr: 92, rhythm: 'af', lowVoltage: true, lae: true }), {
+  ECG('e123', 'Viêm màng ngoài tim co thắt', 'Viêm màng ngoài tim', 'advanced', r({ hr: 92, rhythm: 'af', lowVoltage: true, lae: true, fibAmp: 0.045, qrs: 90, axis: 45 }), {
     rhythm: 'Rung nhĩ', axis: 50,
     f: ['Rung nhĩ', 'Điện thế thấp', 'Lớn nhĩ trái'],
     i: 'Rung nhĩ + điện thế thấp + lớn nhĩ trái gợi ý viêm màng ngoài tim co thắt.',
     ddx: ['Viêm màng ngoài tim co thắt', 'Bệnh cơ tim hạn chế', 'Xơ gan tim'], c: 'Cần siêu âm và đánh giá huyết động.',
     l: ['Bộ ba này gợi ý bệnh màng ngoài tim mạn.', 'Cần đánh giá chuyên khoa.']
   });
-  ECG('e124', 'Viêm cơ tim kèm ngoại tâm thu thất', 'Viêm cơ tim', 'advanced', r({ hr: 92, rhythm: 'pvc', qrs: 140, tInv: ['V4', 'V5'] }), {
+  ECG('e124', 'Viêm cơ tim kèm ngoại tâm thu thất', 'Viêm cơ tim', 'advanced', r({ hr: 92, rhythm: 'pvc', extraCount: 3, ectopicMorph: 'pvc_rv', ectopicQrs: 150, tInv: ['V4','V5'], st: {V4: 0.08}, qrs: 90, pr: 160, qt: 400, axis: 50 }), {
     rhythm: 'Nhịp xoang có ngoại tâm thu thất', axis: 45,
     f: ['Ngoại tâm thu thất rải rác', 'T đảo V4–V5', 'Có thể có ST chênh nhẹ'],
     i: 'Viêm cơ tim kèm ngoại tâm thu thất — cần đánh giá chức năng thất và theo dõi.',
     ddx: ['Viêm cơ tim', 'Bệnh mạch vành', 'Bệnh cơ tim'], c: 'Loạn nhịp trong viêm cơ tim có thể nguy hiểm.',
     l: ['Loạn nhịp mới + viêm cần theo dõi.', 'Đánh giá chức năng thất.']
   });
-  ECG('e125', 'Viêm màng ngoài tim do ure', 'Viêm màng ngoài tim', 'advanced', r({ hr: 88, st: { V4: 0.1, V5: 0.1, II: 0.08 }, tInv: ['V4', 'V5'] }), {
+  ECG('e125', 'Viêm màng ngoài tim do ure', 'Viêm màng ngoài tim', 'advanced', r({ hr: 88, st: {V4: 0.12,V5: 0.1,II: 0.08}, stShapeAll: 'concave', tInv: ['V4','V5'], prDepression: true, qrs: 90, pr: 155, qt: 390, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh lên nhẹ', 'T đảo', 'Có thể kèm lớn nhĩ trái'],
     i: 'Viêm màng ngoài tim do ure — cần đánh giá chức năng thận và lọc máu.',
@@ -6916,84 +6963,84 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 126–137: electrolytes and drugs ---------- */
-  ECG('e126', 'Hạ kali máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 84, uWave: true, st: { V4: -0.1, V5: -0.1 } }), {
+  ECG('e126', 'Hạ kali máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 84, uWave: true, uAmp: 0.26, flatT: true, st: {V4: -0.1,V5: -0.1}, qt: 440, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['Sóng U rõ ở V2–V5', 'ST chênh xuống nhẹ', 'T dẹt'],
     i: 'Hạ kali máu với sóng U và ST-T thay đổi.',
     ddx: ['Hạ kali máu', 'Hạ magiê máu', 'Tác dụng digoxin'], c: 'Thường do thuốc lợi tiểu, nôn, tiêu chảy.',
     l: ['Sóng U > 1 mm ở V2–V3 gợi ý hạ kali.', 'Cần kiểm tra magiê kèm theo.']
   });
-  ECG('e127', 'Hạ kali máu nặng', 'Rối loạn điện giải', 'advanced', r({ hr: 72, uWave: true, qt: 480, st: { V3: -0.15, V4: -0.15 }, tInv: ['V3', 'V4'] }), {
+  ECG('e127', 'Hạ kali máu nặng', 'Rối loạn điện giải', 'advanced', r({ hr: 72, uWave: true, uAmp: 0.36, qt: 490, st: {V3: -0.15,V4: -0.15}, t: {V3: -0.13,V4: -0.13}, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['Sóng U lớn', 'QT/U kéo dài', 'ST chênh xuống và T đảo'],
     i: 'Hạ kali nặng gây QT dài và nguy cơ loạn nhịp thất.',
     ddx: ['Hạ kali nặng', 'Hạ magiê', 'QT dài do thuốc'], c: 'Cần bù kali và magiê theo chỉ định.',
     l: ['QT dài giả do U sóng gộp vào T.', 'Nguy cơ xoắn đỉnh.']
   });
-  ECG('e128', 'Tăng kali máu mức độ trung bình', 'Rối loạn điện giải', 'intermediate', r({ hr: 76, peakedT: true }), {
+  ECG('e128', 'Tăng kali máu mức độ trung bình', 'Rối loạn điện giải', 'intermediate', r({ hr: 76, peakedT: true, pr: 205, qrs: 92, qt: 410, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['T cao nhọn, hẹp, đối xứng ở nhiều chuyển đạo', 'PR có thể dài nhẹ', 'P còn rõ'],
     i: 'Tăng kali máu mức trung bình — cần xử trí và theo dõi ECG.',
     ddx: ['Tăng kali máu', 'Tái cực sớm', 'Hyperacute T'], c: 'Thường gặp trong suy thận hoặc dùng thuốc giữ kali.',
     l: ['T cao nhọn lan rộng là dấu hiệu sớm.', 'Cần xét nghiệm kali ngay.']
   });
-  ECG('e129', 'Tăng kali máu nặng — sóng sin', 'Rối loạn điện giải', 'advanced', r({ hr: 60, qrs: 160, pr: 260, peakedT: true }), {
+  ECG('e129', 'Tăng kali máu nặng — sóng sin', 'Rối loạn điện giải', 'advanced', r({ hr: 60, rhythm: 'sine', qrs: 172, ectopicMorph: 'pvc_rv', ectopicQrs: 150, ectopicQT: -0.02, peakedT: true, absentP: true, pr: null, qt: 460, axis: 60 }), {
     rhythm: 'Nhịp chậm, QRS rộng', axis: 20,
     f: ['QRS rất rộng', 'P dẹt hoặc mất', 'Sóng T cao nhọn gộp vào QRS tạo hình sin'],
     i: 'Tăng kali máu nặng — nguy cơ vô tâm thu, cần cấp cứu ngay.',
     ddx: ['Tăng kali nặng', 'Ngộ độc thuốc chẹn kênh natri', 'Toan chuyển hoá nặng'], c: 'Tình huống đe dọa tính mạng.',
     l: ['Sóng sin là giai đoạn cuối trước vô tâm thu.', 'Cần điều trị khẩn.']
   });
-  ECG('e130', 'Hạ calci máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 78, qt: 500 }), {
+  ECG('e130', 'Hạ calci máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 78, qt: 505, qrs: 88, pr: 160, axis: 50, t: {V3: 0.3,V4: 0.3} }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['QT kéo dài', 'ST kéo dài', 'QRS và T ít thay đổi'],
     i: 'QT dài do hạ calci máu.',
     ddx: ['Hạ calci', 'Hạ kali/hạ magiê', 'QT dài do thuốc'], c: 'Gặp sau phẫu thuật tuyến giáp, suy thận, thiếu vitamin D.',
     l: ['QT dài + ST phẳng gợi ý hạ calci.', 'Kiểm tra calci toàn phần và ion hoá.']
   });
-  ECG('e131', 'Tăng calci máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 80, qt: 320 }), {
+  ECG('e131', 'Tăng calci máu', 'Rối loạn điện giải', 'intermediate', r({ hr: 80, qt: 310, flatT: true, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['QT ngắn', 'ST ngắn', 'T có thể giảm biên độ'],
     i: 'QT ngắn gợi ý tăng calci máu.',
     ddx: ['Tăng calci', 'Tác dụng digoxin', 'Bẩm sinh QT ngắn'], c: 'Gặp trong cường tuyến cận giáp, ung thư di căn xương.',
     l: ['QT ngắn là dấu hiệu ít gặp nhưng đáng chú ý.', 'Kiểm tra calci máu.']
   });
-  ECG('e132', 'Hạ magiê máu', 'Rối loạn điện giải', 'advanced', r({ hr: 76, qt: 480, uWave: true, tInv: ['V3', 'V4'] }), {
+  ECG('e132', 'Hạ magiê máu', 'Rối loạn điện giải', 'advanced', r({ hr: 76, qt: 485, uWave: true, uAmp: 0.22, t: {V3: -0.16,V4: -0.16}, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['QT kéo dài', 'Sóng U', 'T đảo nhẹ'],
     i: 'Hạ magiê máu gây QT dài và tăng nguy cơ loạn nhịp.',
     ddx: ['Hạ magiê', 'Hạ kali', 'QT dài do thuốc'], c: 'Thường kèm hạ kali khó điều trị.',
     l: ['Hạ magiê thường đi kèm hạ kali.', 'Cần bù magiê khi QT dài không rõ nguyên nhân.']
   });
-  ECG('e133', 'Ngộ độc digoxin', 'Tác dụng thuốc', 'advanced', r({ hr: 42, rhythm: 'junctional', st: { V5: -0.15, V6: -0.15 } }), {
+  ECG('e133', 'Ngộ độc digoxin', 'Tác dụng thuốc', 'advanced', r({ hr: 42, rhythm: 'junctional', scoop: true, flatT: true, st: {V5: -0.16,V6: -0.16}, qt: 400, qrs: 88, axis: 45 }), {
     rhythm: 'Nhịp bộ nối chậm', axis: 40,
     f: ['ST chênh xuống kiểu “võng”', 'T dẹt hoặc đảo', 'Nhịp chậm bộ nối'],
     i: 'Hình ảnh tác dụng/ngộ độc digoxin — cần kiểm tra nồng độ và điện giải.',
     ddx: ['Ngộ độc digoxin', 'Tác dụng digoxin', 'Hạ kali'], c: 'Hạ kali làm tăng độc tính digoxin.',
     l: ['ST võng + nhịp chậm là gợi ý.', 'Cần đánh giá nồng độ digoxin.']
   });
-  ECG('e134', 'Tác dụng digoxin', 'Tác dụng thuốc', 'intermediate', r({ hr: 70, st: { V5: -0.12, V6: -0.12 }, tInv: ['V5', 'V6'] }), {
+  ECG('e134', 'Tác dụng digoxin', 'Tác dụng thuốc', 'intermediate', r({ hr: 70, scoop: true, flatT: true, t: {V5: -0.1,V6: -0.1}, qt: 360, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['ST chênh xuống lõm', 'T dẹt/đảo', 'QT ngắn'],
     i: 'Biến đổi ST-T kiểu digoxin trong giới hạn điều trị.',
     ddx: ['Tác dụng digoxin', 'LVH strain', 'Thiếu máu'], c: 'Cần phân biệt với thiếu máu cục bộ.',
     l: ['ST võng không đồng nghĩa ngộ độc.', 'Đối chiếu nồng độ thuốc.']
   });
-  ECG('e135', 'Amiodarone và QT dài', 'Tác dụng thuốc', 'advanced', r({ hr: 58, qt: 500 }), {
+  ECG('e135', 'Amiodarone và QT dài', 'Tác dụng thuốc', 'advanced', r({ hr: 58, qt: 505, flatT: true, uWave: true, uAmp: 0.16, qrs: 90, pr: 180, axis: 50 }), {
     rhythm: 'Nhịp xoang chậm', axis: 50,
     f: ['QT kéo dài', 'Nhịp chậm', 'Có thể có T dẹt'],
     i: 'QT dài trên bệnh nhân dùng amiodarone — cần theo dõi.',
     ddx: ['Amiodarone', 'Sotalol', 'Hạ kali'], c: 'Thuốc chống loạn nhịp nhóm III.',
     l: ['Amiodarone kéo dài QT và làm chậm nhịp.', 'Theo dõi QT định kỳ.']
   });
-  ECG('e136', 'Ngộ độc thuốc chống trầm cảm ba vòng', 'Tác dụng thuốc', 'advanced', r({ hr: 118, qrs: 140 }), {
+  ECG('e136', 'Ngộ độc thuốc chống trầm cảm ba vòng', 'Tác dụng thuốc', 'advanced', r({ hr: 118, qrs: 142, axis: 120, pr: 170, qt: 420, leads: {aVR: {_c: [[0.72,0.34,0.22],[-0.26,0.78,0.14]]},V1: {r: 0.5}} }), {
     rhythm: 'Nhịp nhanh xoang, QRS rộng', axis: 60,
     f: ['QRS rộng', 'Nhịp nhanh xoang', 'Có thể có trục lệch phải và R cao aVR'],
     i: 'QRS rộng + nhịp nhanh gợi ý ngộ độc thuốc chẹn kênh natri — cấp cứu.',
     ddx: ['Ngộ độc TCA', 'Ngộ độc flecainide', 'Tăng kali'], c: 'Cần đánh giá khẩn và xử trí theo phác đồ.',
     l: ['QRS rộng + nhịp nhanh sau quá liều thuốc là dấu hiệu nguy hiểm.', 'R cao aVR gợi ý ngộ độc TCA.']
   });
-  ECG('e137', 'Flecainide và QRS rộng', 'Tác dụng thuốc', 'advanced', r({ hr: 96, qrs: 150 }), {
+  ECG('e137', 'Flecainide và QRS rộng', 'Tác dụng thuốc', 'advanced', r({ hr: 96, morph: 'rbbb', qrs: 150, pr: 220, qt: 440, axis: 55 }), {
     rhythm: 'Nhịp xoang, QRS rộng', axis: 50,
     f: ['QRS rộng', 'PR có thể dài', 'T ít thay đổi'],
     i: 'QRS rộng do thuốc chẹn kênh natri — cần đánh giá liều và chức năng tim.',
@@ -7002,91 +7049,91 @@ window.DATA = window.DATA || {};
   });
 
   /* ---------- 138–150: PE, systemic, technical ---------- */
-  ECG('e138', 'Suy giáp', 'Bệnh toàn thân', 'intermediate', r({ hr: 52, lowVoltage: true }), {
+  ECG('e138', 'Suy giáp', 'Bệnh toàn thân', 'intermediate', r({ hr: 52, lowVoltage: true, qt: 470, qrs: 90, pr: 180, axis: 40 }), {
     rhythm: 'Nhịp xoang chậm', axis: 45,
     f: ['Nhịp chậm', 'Điện thế thấp', 'QT có thể dài'],
     i: 'Nhịp chậm + điện thế thấp gợi ý suy giáp.',
     ddx: ['Suy giáp', 'Tác dụng thuốc chẹn beta', 'Bệnh nút xoang'], c: 'Cần xét nghiệm chức năng tuyến giáp.',
     l: ['Suy giáp gây chậm nhịp và điện thế thấp.', 'Có thể có tràn dịch màng ngoài tim.']
   });
-  ECG('e139', 'Thuyên tắc phổi', 'Bệnh tim phải', 'advanced', r({ hr: 112, leads: { I: { s: -0.4 }, III: { q: -0.3, t: -0.2 } } }), {
+  ECG('e139', 'Thuyên tắc phổi', 'Bệnh tim phải', 'advanced', r({ hr: 112, axis: 95, qrs: 92, pr: 150, qt: 370, rhythmLead: 'III', leads: {I: {_c: [[0.36,0.3,0.18],[-0.58,0.74,0.18]]},III: {_c: [[-0.32,0.12,0.1],[0.46,0.36,0.19],[-0.22,0.8,0.14]],t: -0.26},V1: {t: -0.22},V2: {t: -0.16}} }), {
     rhythm: 'Nhịp nhanh xoang', axis: 100,
     f: ['S1Q3T3', 'Nhịp nhanh xoang', 'T đảo ở III và V1'],
     i: 'Dấu hiệu S1Q3T3 gợi ý thuyên tắc phổi, nhưng không đủ nhạy để loại trừ.',
     ddx: ['Thuyên tắc phổi', 'Bệnh phổi mạn', 'Nhồi máu thành dưới'], c: 'Cần đánh giá lâm sàng và D-dimer/CTPA theo chỉ định.',
     l: ['S1Q3T3 không đặc hiệu.', 'Nhịp nhanh xoang là dấu hiệu thường gặp nhất.']
   });
-  ECG('e140', 'Thuyên tắc phổi kèm block nhánh phải', 'Bệnh tim phải', 'advanced', r({ hr: 118, qrs: 135, leads: { V1: { r: 0.25, s: -0.4, r2: 0.45 } }, tInv: ['V1', 'V2', 'V3'] }), {
+  ECG('e140', 'Thuyên tắc phổi kèm block nhánh phải', 'Bệnh tim phải', 'advanced', r({ hr: 118, morph: 'rbbb', qrs: 138, pr: 150, qt: 400, axis: 100, rhythmLead: 'V1' }), {
     rhythm: 'Nhịp nhanh xoang, RBBB', axis: 110,
     f: ['RBBB mới', 'T đảo V1–V3', 'Nhịp nhanh'],
     i: 'RBBB mới + nhịp nhanh gợi ý thuyên tắc phổi lớn.',
     ddx: ['Thuyên tắc phổi', 'Bệnh mạch vành', 'Bệnh phổi'], c: 'Cần đánh giá huyết động khẩn.',
     l: ['RBBB mới + khó thở cấp = nghĩ thuyên tắc phổi.', 'Cần đánh giá khẩn.']
   });
-  ECG('e141', 'Tâm phế mạn', 'Bệnh tim phải', 'advanced', r({ hr: 92, rvh: true, rae: true }), {
+  ECG('e141', 'Tâm phế mạn', 'Bệnh tim phải', 'advanced', r({ hr: 92, rvh: true, rae: true, qrs: 100, pr: 160, qt: 400 }), {
     rhythm: 'Nhịp xoang', axis: 125,
     f: ['Phì đại thất phải', 'Lớn nhĩ phải', 'Trục phải'],
     i: 'Dấu hiệu tâm phế mạn do bệnh phổi.',
     ddx: ['Cor pulmonale', 'Tăng áp phổi', 'Bệnh tim bẩm sinh'], c: 'Bệnh phổi tắc nghẽn lâu năm.',
     l: ['RVH + RAE + trục phải gợi ý tâm phế.', 'Cần đánh giá chức năng phổi.']
   });
-  ECG('e142', 'Bệnh phổi tắc nghẽn mạn', 'Bệnh toàn thân', 'intermediate', r({ hr: 88, lowVoltage: true, axis: 100 }), {
+  ECG('e142', 'Bệnh phổi tắc nghẽn mạn', 'Bệnh toàn thân', 'intermediate', r({ hr: 88, lowVoltage: true, axis: 100, rae: true, leads: {V2: {r: 0.22},V3: {r: 0.34},V4: {r: 0.6}}, qrs: 90, pr: 170, qt: 400 }), {
     rhythm: 'Nhịp xoang', axis: 100,
     f: ['Điện thế thấp', 'Trục phải nhẹ', 'P có thể cao nhọn'],
     i: 'Điện thế thấp + trục phải gợi ý khí phế thũng/bệnh phổi mạn.',
     ddx: ['COPD', 'Tràn khí màng phổi', 'Béo phì'], c: 'Không khí trong phổi làm giảm biên độ.',
     l: ['Điện thế thấp có thể do phổi giãn.', 'Đánh giá chức năng phổi.']
   });
-  ECG('e143', 'Cường giáp với rung nhĩ', 'Bệnh toàn thân', 'intermediate', r({ hr: 118, rhythm: 'af' }), {
+  ECG('e143', 'Cường giáp với rung nhĩ', 'Bệnh toàn thân', 'intermediate', r({ hr: 118, rhythm: 'af', fibAmp: 0.05, qrs: 88, axis: 60 }), {
     rhythm: 'Rung nhĩ', axis: 60,
     f: ['Rung nhĩ', 'Nhịp thất nhanh', 'Không P'],
     i: 'Rung nhĩ trên bệnh nhân cường giáp.',
     ddx: ['Cường giáp', 'Rung nhĩ do bệnh tim', 'Rung nhĩ do rượu'], c: 'Cần xét nghiệm chức năng tuyến giáp ở rung nhĩ mới.',
     l: ['Rung nhĩ mới cần loại trừ cường giáp.', 'Kiểm soát tần số theo chỉ định.']
   });
-  ECG('e144', 'Tăng kali máu điển hình', 'Rối loạn điện giải', 'intermediate', r({ hr: 68, peakedT: true }), {
+  ECG('e144', 'Tăng kali máu điển hình', 'Rối loạn điện giải', 'intermediate', r({ hr: 68, peakedT: true, pr: 205, qrs: 92, qt: 410, axis: 55, rhythmLead: 'V2' }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['T cao nhọn đối xứng ở V2–V5', 'PR dài nhẹ', 'P còn thấy'],
     i: 'Tăng kali máu — dấu hiệu sớm là T cao nhọn.',
     ddx: ['Tăng kali máu', 'Tái cực sớm', 'Hyperacute T'], c: 'Cần xét nghiệm và xử trí theo mức độ.',
     l: ['T cao nhọn hẹp, đối xứng là dấu hiệu sớm.', 'Đo kali ngay khi nghi ngờ.']
   });
-  ECG('e145', 'Xơ gan với hạ kali', 'Bệnh toàn thân', 'advanced', r({ hr: 84, uWave: true, qt: 460 }), {
+  ECG('e145', 'Xơ gan với hạ kali', 'Bệnh toàn thân', 'advanced', r({ hr: 84, uWave: true, uAmp: 0.24, flatT: true, qt: 465, qrs: 88, pr: 160, axis: 50 }), {
     rhythm: 'Nhịp xoang', axis: 50,
     f: ['Sóng U', 'QT dài', 'Có thể có nhịp nhanh'],
     i: 'Hạ kali trên bệnh nhân xơ gan — nguy cơ loạn nhịp.',
     ddx: ['Hạ kali', 'Hạ magiê', 'Tác dụng thuốc'], c: 'Xơ gan thường kèm rối loạn điện giải.',
     l: ['Rối loạn điện giải thường gặp trong xơ gan.', 'Cần theo dõi điện giải.']
   });
-  ECG('e146', 'Suy thận với tăng kali', 'Bệnh toàn thân', 'advanced', r({ hr: 64, qrs: 140, peakedT: true, pr: 240 }), {
+  ECG('e146', 'Suy thận với tăng kali', 'Bệnh toàn thân', 'advanced', r({ hr: 64, qrs: 142, peakedT: true, pr: 245, qt: 430, axis: 55 }), {
     rhythm: 'Nhịp xoang, QRS rộng', axis: 30,
     f: ['QRS rộng', 'T cao nhọn', 'PR dài'],
     i: 'Tăng kali trên bệnh nhân suy thận — nguy cơ loạn nhịp ác tính.',
     ddx: ['Tăng kali', 'Suy thận', 'Toan chuyển hoá'], c: 'Cần xử trí khẩn và có thể lọc máu.',
     l: ['Suy thận + QRS rộng = kiểm tra kali ngay.', 'Có thể cần lọc máu cấp.']
   });
-  ECG('e147', 'Béo phì với điện thế thấp', 'Lỗi kỹ thuật', 'beginner', r({ hr: 78, lowVoltage: true }), {
+  ECG('e147', 'Béo phì với điện thế thấp', 'Lỗi kỹ thuật', 'beginner', r({ hr: 78, lowVoltage: true, qrs: 90, pr: 165, qt: 400, axis: 45 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['Biên độ QRS thấp', 'Không ST-T bất thường', 'P và T giảm biên độ'],
     i: 'Điện thế thấp do lớp mô mỡ dày — không phải bệnh tim.',
     ddx: ['Béo phì', 'Tràn dịch màng ngoài tim', 'Khí phế thũng'], c: 'Cần kiểm tra hiệu chuẩn và tư thế.',
     l: ['Điện thế thấp có thể do nguyên nhân ngoài tim.', 'Không kết luận bệnh lý nếu không có dấu hiệu khác.']
   });
-  ECG('e148', 'Đảo điện cực tay phải – tay trái', 'Lỗi kỹ thuật', 'intermediate', r({ hr: 72 }), {
+  ECG('e148', 'Đảo điện cực tay phải – tay trái', 'Lỗi kỹ thuật', 'intermediate', r({ hr: 72, leadSwap: 'RA-LA', qrs: 88, pr: 160, qt: 400, axis: 60 }), {
     rhythm: 'Nhịp xoang', axis: 120,
     f: ['P âm ở I', 'aVR dương', 'QRS đảo ở I'],
     i: 'Đảo điện cực tay phải – tay trái — lỗi kỹ thuật, không phải bệnh lý.',
     ddx: ['Lỗi điện cực', 'Nhịp lạc chỗ nhĩ', 'Dextrocardia'], c: 'Cần ghi lại sau khi kiểm tra điện cực.',
     l: ['P âm ở I + aVR dương là dấu hiệu kinh điển.', 'Không chẩn đoán bệnh từ hình ảnh lỗi.']
   });
-  ECG('e149', 'Nhiễu do run cơ', 'Lỗi kỹ thuật', 'beginner', r({ hr: 84 }), {
+  ECG('e149', 'Nhiễu do run cơ', 'Lỗi kỹ thuật', 'beginner', r({ hr: 84, tremor: 0.038, wanderAmp: 0.032, qrs: 90, pr: 160, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['Đường nền răng cưa không đều', 'Nhiễu tần số cao', 'QRS vẫn nhận diện được'],
     i: 'Nhiễu do run cơ — cần thư giãn bệnh nhân và ghi lại.',
     ddx: ['Nhiễu cơ', 'Rung nhĩ', 'Nhiễu điện từ'], c: 'Thường gặp khi bệnh nhân lạnh hoặc lo lắng.',
     l: ['Nhiễu có thể bắt chước rung nhĩ.', 'Kiểm tra P ở chuyển đạo khác.']
   });
-  ECG('e150', 'Đặt điện cực ngực sai vị trí', 'Lỗi kỹ thuật', 'intermediate', r({ hr: 74 }), {
+  ECG('e150', 'Đặt điện cực ngực sai vị trí', 'Lỗi kỹ thuật', 'intermediate', r({ hr: 74, precordialHigh: true, qrs: 90, pr: 160, qt: 400, axis: 55 }), {
     rhythm: 'Nhịp xoang', axis: 55,
     f: ['Mất tiến triển R', 'R thấp bất thường ở V1–V3', 'Nhịp và trục không thay đổi'],
     i: 'Hình ảnh giả do đặt điện cực ngực sai — cần ghi lại.',
@@ -8658,8 +8705,8 @@ window.ECG = window.ECG || {};
     });
     await Prog.load();
     const note = document.getElementById('storage-note');
-    if (Store.fallback) note.innerHTML = '<span class="badge amber">Bộ nhớ dự phòng</span> Trình duyệt chặn IndexedDB — dữ liệu lưu bằng localStorage.';
-    else note.innerHTML = '<span class="badge green">Đã lưu cục bộ</span> Tiến độ được giữ trên thiết bị này.';
+    note.innerHTML = Store.fallback ? '<span class="badge amber">Bộ nhớ dự phòng</span>' : '';
+    if (Store.fallback) note.title = 'Trình duyệt chặn IndexedDB — tiến độ được lưu bằng localStorage trên thiết bị này.';
     window.addEventListener('hashchange', () => R.render());
     if (!location.hash) location.replace('#/');
     R.render();
@@ -8668,8 +8715,14 @@ window.ECG = window.ECG || {};
 
 /* ==== 10-ecg.js ==== */
 /* ============================================================
-   ECG waveform engine — deterministic synthetic tracings
-   All output is labelled as an educational synthetic model.
+   ECG waveform engine — deterministic synthetic tracings.
+   Version 2: per-pattern morphology (bundle branch block,
+   fascicular block, ventricular ectopy, pacing, pre-excitation,
+   channelopathy, electrolyte and drug patterns), shaped ST-T,
+   atrial activity models, artefacts and lead-misplacement.
+
+   Mọi hình vẽ đều là mô hình tổng hợp sinh bằng thuật toán cho
+   mục đích giáo dục — không phải bản ghi của bệnh nhân.
    ============================================================ */
 (function (E) {
   'use strict';
@@ -8689,95 +8742,442 @@ window.ECG = window.ECG || {};
   }
   function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
   function g(x, c, w) { const d = (x - c) / w; return Math.exp(-d * d); }
+  /* compact-support pulse: exactly zero outside ±1, smooth inside.
+     Used for QRS components so the drawn complex has a measurable onset/offset. */
+  function pulse(x) { if (x <= -1 || x >= 1) return 0; const c = Math.cos(Math.PI * x / 2); return c * c; }
+  /* deterministic pseudo-random in [0,1) from a seed string + index */
+  function prnd(seed, i) { return mulberry32(hashStr(seed + '#' + i))(); }
 
   const FE = { I: 0, II: 60, III: 120, aVR: -150, aVL: -30, aVF: 90 };
+  const PREC_ANG = { V1: -115, V2: -80, V3: -45, V4: -10, V5: 20, V6: 40 };
+  const LEAD_ANG = Object.assign({}, FE, PREC_ANG);
+
   const PREC = {
     V1: { p: 0.06, q: 0.0, r: 0.16, s: -1.05, t: 0.06 },
     V2: { p: 0.10, q: 0.0, r: 0.36, s: -1.45, t: 0.34 },
-    V3: { p: 0.10, q: 0.02, r: 0.85, s: -0.85, t: 0.44 },
-    V4: { p: 0.10, q: 0.04, r: 1.45, s: -0.28, t: 0.44 },
-    V5: { p: 0.09, q: 0.05, r: 1.40, s: -0.12, t: 0.32 },
-    V6: { p: 0.08, q: 0.05, r: 1.05, s: -0.06, t: 0.24 }
+    V3: { p: 0.10, q: -0.02, r: 0.85, s: -0.85, t: 0.44 },
+    V4: { p: 0.10, q: -0.04, r: 1.45, s: -0.28, t: 0.44 },
+    V5: { p: 0.09, q: -0.05, r: 1.40, s: -0.12, t: 0.32 },
+    V6: { p: 0.08, q: -0.05, r: 1.05, s: -0.06, t: 0.24 }
   };
+  const LIMB = {
+    I: { p: 0.13, t: 0.22 }, II: { p: 0.17, t: 0.28 }, III: { p: 0.07, t: 0.06 },
+    aVR: { p: -0.12, t: -0.20 }, aVL: { p: 0.04, t: 0.05 }, aVF: { p: 0.11, t: 0.16 }
+  };
+  const ALL_LEADS = ['I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'];
 
-  /* ---------- lead profiles ---------- */
-  function buildProfiles(model) {
-    const axis = model.axis == null ? 60 : model.axis;
-    const out = {};
-    const pScale = model.pScale == null ? 1 : model.pScale;
-    const tScale = model.tScale == null ? 1 : model.tScale;
+  /* default QRS component geometry, as fractions of the QRS *span*.
+     Centres and half-widths are chosen so the components together cover
+     [0, 1] of the span, which makes the drawn complex as wide as the
+     interval it is labelled with. */
+  const GEO = {
+    q: { c: 0.10, w: 0.10 }, r: { c: 0.36, w: 0.19 }, s: { c: 0.72, w: 0.20 }, r2: { c: 0.90, w: 0.10 }
+  };
+  /* the drawn span is slightly wider than the interval measured between the
+     8 %-of-peak crossings, so the two agree once the span is scaled up */
+  const SPAN_K = 1.30;
 
-    for (const lead of Object.keys(FE)) {
-      const th = FE[lead] * Math.PI / 180, ax = axis * Math.PI / 180;
-      const proj = Math.cos(th - ax);
-      const base = {
-        I: { p: 0.13, t: 0.22 }, II: { p: 0.17, t: 0.28 }, III: { p: 0.07, t: 0.06 },
-        aVR: { p: -0.12, t: -0.20 }, aVL: { p: 0.04, t: 0.05 }, aVF: { p: 0.11, t: 0.16 }
-      }[lead];
-      out[lead] = {
-        p: base.p, q: 0.025, r: proj > 0 ? 0.95 * proj : 0.04,
-        s: proj < 0 ? 0.95 * proj : 0, t: base.t, st: 0, u: 0, j: 0,
-        flutter: /II|III|aVF/.test(lead) ? -0.20 : (/aVR/.test(lead) ? 0.12 : -0.05)
-      };
-    }
-    for (const lead of Object.keys(PREC)) {
-      const b = PREC[lead];
-      out[lead] = { p: b.p, q: b.q, r: b.r, s: b.s, t: b.t, st: 0, u: 0, j: 0,
-        flutter: lead === 'V1' ? 0.14 : -0.04 };
-    }
+  function spanOf(P) { return (P.qrsDur || 0.09) * SPAN_K; }
 
-    // global morphology modifiers
-    if (model.lvh) {
-      ['V5', 'V6'].forEach(l => { out[l].r *= 1.42; out[l].t *= 0.8; });
-      ['V1', 'V2'].forEach(l => { out[l].s *= 1.35; });
-      out.I.r *= 1.2; out.aVL.r *= 1.2;
-    }
-    if (model.rvh) {
-      out.V1.r = 0.62; out.V1.s = -0.28; out.V1.t = -0.22;
-      out.V2.s = -0.55; out.V5.s = -0.34; out.V6.s = -0.26;
-      out.II.r *= 1.15;
-    }
-    if (model.lowVoltage) { Object.values(out).forEach(o => { o.r *= 0.45; o.s *= 0.45; o.t *= 0.5; o.p *= 0.6; }); }
-    if (model.rae) { out.II.p = 0.32; out.aVF.p = 0.24; out.V1.p = 0.14; }
-    if (model.lae) { out.II.p = 0.20; out.V1.p = -0.10; out.aVF.p = 0.16; }
-    if (model.peakedT) {
-      ['II', 'III', 'aVF', 'V2', 'V3', 'V4', 'V5', 'V6'].forEach(l => { out[l].t = Math.max(out[l].t, 0.15) * 2.6; out[l].tW = 0.036; });
-      out.V1.t = 0.3;
-    }
-    if (model.uWave) { Object.keys(out).forEach(l => { out[l].u = /V2|V3|V4|V5/.test(l) ? 0.16 : 0.05; }); }
-    if (model.flatT) Object.keys(out).forEach(l => { out[l].t *= 0.35; });
-
-    // per-lead explicit overrides
-    if (model.st) for (const l in model.st) if (out[l]) out[l].st = model.st[l];
-    if (model.t) for (const l in model.t) if (out[l]) out[l].t = model.t[l];
-    if (model.leads) {
-      for (const l in model.leads) if (out[l]) Object.assign(out[l], model.leads[l]);
-    }
-    if (model.tInv) model.tInv.forEach(l => { if (out[l]) out[l].t = -Math.abs(out[l].t || 0.15); });
-    if (model.qPath) model.qPath.forEach(l => { if (out[l]) { out[l].q = -(Math.abs(out[l].r) > 0.5 ? 0.34 : 0.16); out[l].r *= 0.55; } });
-    if (model.delta) Object.keys(out).forEach(l => { out[l].delta = true; });
-
-    Object.keys(out).forEach(l => {
-      out[l].p *= pScale;
-      out[l].t *= tScale;
-      out[l].id = l;
-      out[l].phase = 0.35 + 0.5 * Math.random();
-      // timing context used by the ST-T renderer
-      const qd = (model.qrs == null ? 90 : model.qrs) / 1000;
-      const qt = (model.qt == null ? 400 : model.qt) / 1000;
-      out[l].qrsDur = qd;
-      out[l].tCenter = out[l].tCenter || qt * 0.6;
-      out[l].tW = out[l].tW || 0.052;
-      out[l].uCenter = out[l].tCenter + 0.2;
-    });
+  function compsOf(P) {
+    if (P._c) return P._c;
+    const out = [];
+    const push = (amp, key, cf, wf) => {
+      if (!amp) return;
+      const geo = GEO[key];
+      out.push([amp, (cf == null ? geo.c : cf), (wf == null ? geo.w : wf)]);
+    };
+    push(P.q, 'q', P.qc, P.qw);
+    push(P.r, 'r', P.rc, P.rw);
+    push(P.s, 's', P.sc, P.sw);
+    push(P.r2, 'r2', P.r2c, P.r2w);
     return out;
   }
 
-  /* ---------- rhythm / events ---------- */
+  /* ------------------------------------------------------------------
+     M0. morphology presets — coordinated multi-lead changes
+     Component lists are [amplitude mV, centre fraction of span,
+     half-width fraction of span] and always cover [0, 1] of the span.
+     ------------------------------------------------------------------ */
+  const MORPH = {
+    /* Right bundle branch block: rSR' in V1–V2, wide slurred S in I, aVL, V5–V6 */
+    rbbb: {
+      qrsMin: 132,
+      leads: {
+        V1: { _c: [[0.16, 0.16, 0.14], [-0.42, 0.46, 0.12], [0.95, 0.80, 0.15]], t: -0.20, st: -0.06 },
+        V2: { _c: [[0.24, 0.16, 0.14], [-0.58, 0.46, 0.12], [0.66, 0.80, 0.14]], t: -0.18, st: -0.05 },
+        V3: { _c: [[0.45, 0.20, 0.16], [-0.80, 0.52, 0.14], [0.28, 0.82, 0.13]], t: -0.10 },
+        I: { _c: [[0.02, 0.06, 0.06], [0.85, 0.30, 0.17], [-0.44, 0.78, 0.16]], t: 0.18 },
+        aVL: { _c: [[0.44, 0.30, 0.17], [-0.36, 0.78, 0.16]], t: 0.10 },
+        V5: { _c: [[0.03, 0.06, 0.06], [1.05, 0.30, 0.17], [-0.52, 0.78, 0.17]], t: 0.20 },
+        V6: { _c: [[0.03, 0.06, 0.06], [0.92, 0.30, 0.17], [-0.46, 0.78, 0.17]], t: 0.18 },
+        aVR: { _c: [[-0.26, 0.30, 0.17], [0.44, 0.80, 0.14]], t: 0.16 },
+        III: { _c: [[0.32, 0.24, 0.16], [-0.36, 0.54, 0.13], [0.28, 0.82, 0.12]] }
+      }
+    },
+    /* Incomplete RBBB — same shape but the complex does not fill the full
+       QRS span, so it stays under 120 ms as incomplete block should */
+    irbbb: {
+      qrsMin: 104, qrsMax: 118,
+      leads: {
+        V1: { _c: [[0.15, 0.26, 0.12], [-0.48, 0.49, 0.10], [0.55, 0.74, 0.11]], t: -0.08 },
+        V2: { _c: [[0.32, 0.29, 0.13], [-0.85, 0.53, 0.11], [0.26, 0.76, 0.10]] },
+        I: { _c: [[0.86, 0.36, 0.14], [-0.30, 0.73, 0.11]] },
+        V5: { _c: [[1.05, 0.36, 0.14], [-0.32, 0.73, 0.11]] },
+        V6: { _c: [[1.00, 0.36, 0.14], [-0.30, 0.73, 0.11]] }
+      }
+    },
+    /* Left bundle branch block: broad notched R in I, aVL, V5–V6; rS/QS in V1–V3;
+       absent septal q; discordant ST-T */
+    lbbb: {
+      qrsMin: 140,
+      leads: {
+        V1: { _c: [[-0.16, 0.16, 0.10], [-1.25, 0.58, 0.26]], t: 0.34, st: 0.10 },
+        V2: { _c: [[-0.10, 0.14, 0.09], [-1.35, 0.58, 0.27]], t: 0.42, st: 0.12 },
+        V3: { _c: [[0.12, 0.18, 0.12], [-0.95, 0.58, 0.26]], t: 0.36, st: 0.08 },
+        V4: { _c: [[0.42, 0.28, 0.14], [0.80, 0.62, 0.18], [-0.26, 0.92, 0.07]], t: 0.18, st: -0.06 },
+        V5: { _c: [[0.52, 0.26, 0.14], [1.15, 0.62, 0.19], [-0.28, 0.92, 0.07]], t: -0.22, st: -0.14 },
+        V6: { _c: [[0.48, 0.26, 0.14], [1.05, 0.62, 0.19], [-0.24, 0.92, 0.07]], t: -0.20, st: -0.12 },
+        I: { _c: [[0.44, 0.26, 0.14], [0.95, 0.62, 0.19], [-0.22, 0.92, 0.07]], t: -0.16, st: -0.10 },
+        aVL: { _c: [[0.34, 0.26, 0.14], [0.75, 0.62, 0.19], [-0.18, 0.92, 0.07]], t: -0.12, st: -0.08 },
+        aVR: { _c: [[0.28, 0.30, 0.16], [0.82, 0.64, 0.20]], t: 0.20, st: 0.08 },
+        III: { _c: [[0.18, 0.22, 0.13], [-0.78, 0.58, 0.24]], t: 0.14 }
+      }
+    },
+    /* Right ventricular hypertrophy: dominant R in V1, deep S in V5–V6, right axis,
+       strain in V1–V3 unless overridden */
+    rvh: {
+      axis: 110,
+      leads: {
+        V1: { _c: [[0.80, 0.36, 0.24], [-0.34, 0.78, 0.16]], t: -0.24, st: -0.08 },
+        V2: { _c: [[0.55, 0.34, 0.22], [-0.90, 0.74, 0.20]], t: -0.18, st: -0.06 },
+        V3: { _c: [[0.45, 0.32, 0.20], [-0.98, 0.74, 0.20]], t: -0.08 },
+        V4: { _c: [[0.55, 0.32, 0.20], [-0.78, 0.74, 0.20]] },
+        V5: { _c: [[0.56, 0.28, 0.18], [-0.80, 0.72, 0.20]], t: 0.10 },
+        V6: { _c: [[0.44, 0.28, 0.18], [-0.64, 0.72, 0.20]], t: 0.06 },
+        I: { _c: [[0.44, 0.30, 0.18], [-0.50, 0.74, 0.18]], t: 0.04 },
+        aVL: { _c: [[0.24, 0.30, 0.18], [-0.42, 0.74, 0.18]] },
+        II: { _c: [[0.96, 0.34, 0.20], [-0.22, 0.76, 0.14]] },
+        III: { _c: [[0.76, 0.34, 0.20], [-0.18, 0.76, 0.14]] },
+        aVF: { _c: [[0.94, 0.34, 0.20], [-0.22, 0.76, 0.14]] },
+        aVR: { _c: [[-0.58, 0.34, 0.20], [1.05, 0.78, 0.16]] }
+      }
+    },
+    /* Biventricular hypertrophy: RVH pattern in V1 plus LVH voltages in V5–V6 */
+    biv: {
+      axis: 100,
+      leads: {
+        V1: { _c: [[0.72, 0.36, 0.24], [-0.38, 0.78, 0.16]], t: -0.26, st: -0.10 },
+        V2: { _c: [[0.62, 0.34, 0.22], [-1.32, 0.74, 0.20]], t: -0.16 },
+        V3: { _c: [[0.96, 0.32, 0.20], [-1.36, 0.74, 0.20]] },
+        V4: { _c: [[1.60, 0.32, 0.20], [-0.56, 0.74, 0.18]] },
+        V5: { _c: [[1.95, 0.32, 0.20], [-0.32, 0.74, 0.16]], t: 0.14 },
+        V6: { _c: [[1.55, 0.32, 0.20], [-0.24, 0.74, 0.16]], t: 0.12 },
+        I: { _c: [[0.38, 0.34, 0.18], [-0.80, 0.74, 0.18]], t: -0.06 },
+        aVL: { _c: [[0.22, 0.34, 0.18], [-0.55, 0.74, 0.18]], t: -0.04 },
+        II: { _c: [[1.10, 0.34, 0.20], [-0.24, 0.76, 0.14]] },
+        III: { _c: [[0.86, 0.34, 0.20], [-0.20, 0.76, 0.14]] },
+        aVF: { _c: [[1.06, 0.34, 0.20], [-0.22, 0.76, 0.14]] },
+        aVR: { _c: [[-0.40, 0.34, 0.20], [0.95, 0.78, 0.16]] }
+      }
+    },
+    /* Ventricular ectopy from the right ventricle (LBBB-like, inferior axis) */
+    pvc_rv: {
+      qrs: 152,
+      discordantT: 0.30,
+      leads: {
+        V1: { _c: [[-1.15, 0.50, 0.32]] },
+        V2: { _c: [[-0.95, 0.50, 0.32]] },
+        V3: { _c: [[-0.55, 0.50, 0.30]] },
+        V4: { _c: [[0.36, 0.36, 0.20], [-0.62, 0.76, 0.20]] },
+        V5: { _c: [[0.95, 0.40, 0.24], [-0.36, 0.80, 0.16]] },
+        V6: { _c: [[0.86, 0.40, 0.24], [-0.30, 0.80, 0.16]] },
+        I: { _c: [[0.80, 0.40, 0.24], [-0.30, 0.80, 0.16]] },
+        aVL: { _c: [[0.55, 0.40, 0.24], [-0.26, 0.80, 0.16]] },
+        II: { _c: [[0.76, 0.40, 0.24], [-0.26, 0.80, 0.16]] },
+        III: { _c: [[0.56, 0.40, 0.24], [-0.18, 0.80, 0.16]] },
+        aVF: { _c: [[0.72, 0.40, 0.24], [-0.24, 0.80, 0.16]] },
+        aVR: { _c: [[0.62, 0.42, 0.26], [-0.32, 0.82, 0.16]] }
+      }
+    },
+    /* Ventricular ectopy from the left ventricle (RBBB-like, superior axis) */
+    pvc_lv: {
+      qrs: 154,
+      discordantT: 0.30,
+      leads: {
+        V1: { _c: [[0.86, 0.42, 0.24], [-0.36, 0.82, 0.16]] },
+        V2: { _c: [[0.56, 0.42, 0.24], [-0.62, 0.82, 0.18]] },
+        V3: { _c: [[0.20, 0.42, 0.22], [-0.72, 0.82, 0.18]] },
+        V4: { _c: [[-0.36, 0.44, 0.24], [-0.86, 0.84, 0.16]] },
+        V5: { _c: [[-0.76, 0.48, 0.30]] },
+        V6: { _c: [[-0.86, 0.48, 0.30]] },
+        I: { _c: [[-0.80, 0.48, 0.28]] },
+        aVL: { _c: [[-0.55, 0.48, 0.28]] },
+        II: { _c: [[-0.70, 0.48, 0.28]] },
+        III: { _c: [[-0.62, 0.48, 0.28]] },
+        aVF: { _c: [[-0.72, 0.48, 0.28]] },
+        aVR: { _c: [[0.76, 0.48, 0.28]] }
+      }
+    },
+    /* Right ventricular apical pacing: LBBB-like, left superior axis, discordant T */
+    paced_rv: {
+      qrs: 152,
+      discordantT: 0.32,
+      leads: {
+        V1: { _c: [[-1.05, 0.50, 0.32]] },
+        V2: { _c: [[-0.90, 0.50, 0.32]] },
+        V3: { _c: [[-0.46, 0.50, 0.30]] },
+        V4: { _c: [[0.32, 0.38, 0.20], [-0.56, 0.78, 0.20]] },
+        V5: { _c: [[0.86, 0.42, 0.24], [-0.40, 0.82, 0.16]] },
+        V6: { _c: [[0.78, 0.42, 0.24], [-0.36, 0.82, 0.16]] },
+        I: { _c: [[0.72, 0.42, 0.24], [-0.36, 0.82, 0.16]] },
+        aVL: { _c: [[0.46, 0.42, 0.24], [-0.30, 0.82, 0.16]] },
+        II: { _c: [[-0.36, 0.44, 0.24], [-0.56, 0.82, 0.16]] },
+        III: { _c: [[-0.72, 0.48, 0.28]] },
+        aVF: { _c: [[-0.46, 0.44, 0.24], [-0.52, 0.82, 0.16]] },
+        aVR: { _c: [[0.80, 0.46, 0.28]] }
+      }
+    }
+  };
+
+  /* ------------------------------------------------------------------
+     M1. lead profiles
+     ------------------------------------------------------------------ */
+  function baseProfile(lead, axis) {
+    if (PREC[lead]) {
+      const b = PREC[lead];
+      return {
+        p: b.p, q: b.q, r: b.r, s: b.s, t: b.t,
+        st: 0, stShape: 'flat', u: 0, uW: 0.05, j: 0, jW: 0.014,
+        pShape: 'normal', tShape: 'normal', t2: 0, tW: 0.052,
+        flutter: lead === 'V1' ? 0.16 : (lead === 'V2' ? 0.06 : -0.03),
+        fib: lead === 'V1' ? 1.0 : (/V2|II|III|aVF/.test(lead) ? 0.75 : 0.5)
+      };
+    }
+    const b = LIMB[lead] || LIMB.II;
+    const th = FE[lead] * Math.PI / 180, ax = axis * Math.PI / 180;
+    const proj = Math.cos(th - ax);
+    return {
+      p: b.p, q: -0.035, r: proj > 0 ? 0.95 * proj : 0.04,
+      s: proj < 0 ? 0.95 * proj : 0, t: b.t,
+      st: 0, stShape: 'flat', u: 0, uW: 0.05, j: 0, jW: 0.014,
+      pShape: 'normal', tShape: 'normal', t2: 0, tW: 0.052,
+      flutter: /II|III|aVF/.test(lead) ? -0.22 : (/aVR/.test(lead) ? 0.14 : -0.05),
+      fib: /II|III|aVF/.test(lead) ? 0.8 : (/aVR/.test(lead) ? 0.35 : 0.6)
+    };
+  }
+
+  function isWideShape(P) { return !!P._c; }
+
+  function extraLeadsOf(model) {
+    if (model.extraLead === 'right') return ['V4R', 'V5R'];
+    if (model.extraLead === 'posterior') return ['V7', 'V8', 'V9'];
+    if (model.extraLead) return [].concat(model.extraLead);
+    return [];
+  }
+
+  function buildProfiles(model, seed) {
+    const axis = model.axis == null ? 60 : model.axis;
+    const out = {};
+    ALL_LEADS.forEach(l => { out[l] = baseProfile(l, axis); });
+
+    const extra = extraLeadsOf(model);
+    extra.forEach(l => {
+      if (out[l]) return;
+      const base = /V4R/.test(l) ? 'V1' : /V[789]/.test(l) ? 'V2' : 'V1';
+      out[l] = Object.assign({}, baseProfile('V1', axis), {
+        p: 0.06, q: 0, r: /V4R/.test(l) ? 0.30 : 0.28, s: /V4R/.test(l) ? -0.95 : -0.55,
+        t: /V4R/.test(l) ? 0.10 : 0.22, _from: base
+      });
+    });
+
+    const pScale = model.pScale == null ? 1 : model.pScale;
+    const tScale = model.tScale == null ? 1 : model.tScale;
+    const each = (fn) => { Object.keys(out).forEach(l => fn(out[l], l)); };
+
+    /* --- global modifiers --------------------------------------- */
+    if (model.lvh) {
+      ['V5', 'V6'].forEach(l => { out[l].r *= 1.42; out[l].t *= 0.8; });
+      ['V1', 'V2'].forEach(l => { out[l].s *= 1.30; });
+      out.I.r *= 1.18; out.aVL.r *= 1.45; out.aVL.s = -0.22;
+      out.V3.s = Math.min(out.V3.s, -1.05);
+      if (model.lvhStrain !== false) {
+        ['V5', 'V6'].forEach(l => { out[l].st = -0.14; out[l].stShape = 'down'; out[l].t = -Math.abs(out[l].t) * 0.75; });
+        out.I.st = -0.10; out.aVL.st = -0.08;
+        out.I.t = -Math.abs(out.I.t) * 0.6;
+        ['V1', 'V2'].forEach(l => { out[l].st = (out[l].st || 0) + 0.06; });
+      }
+    }
+    if (model.rvh) applyMorph(out, MORPH.rvh);
+    if (model.biv) applyMorph(out, MORPH.biv);
+    if (model.morph && MORPH[model.morph]) applyMorph(out, MORPH[model.morph]);
+    if (model.lowVoltage) each(o => { o.r *= 0.45; o.s *= 0.45; o.t *= 0.5; o.p *= 0.6; o.st *= 0.6; });
+
+    if (model.rae) { out.II.p = 0.30; out.aVF.p = 0.24; out.V1.p = 0.14; out.III.p = 0.20; }
+    if (model.lae) {
+      out.II.p = 0.20; out.aVF.p = 0.16; out.III.p = 0.13;
+      out.II.pShape = 'broad'; out.aVF.pShape = 'broad';
+      out.V1.p = 0.09; out.V1.pNeg = -0.14;
+    }
+    if (model.peakedT) {
+      each((o, l) => {
+        if (/aVR/.test(l)) return;
+        o.t = Math.max(Math.abs(o.t), 0.15) * 2.6 * (/V2|V3|V4|V5/.test(l) ? 1.08 : 0.9);
+        o.tW = 0.038; o.tShape = 'peaked';
+        o.t2 = 0; o.u = 0;
+      });
+      out.V1.t = Math.abs(out.V1.t) * 1.9;
+    }
+    if (model.uWave) {
+      each((o, l) => {
+        const prom = /V2|V3|V4|V5/.test(l) ? 1 : (/V1|V6|II/.test(l) ? 0.5 : 0.25);
+        o.u = (model.uAmp == null ? 0.20 : model.uAmp) * prom;
+        o.uW = model.uAmp && model.uAmp > 0.28 ? 0.062 : 0.05;
+      });
+    }
+    if (model.flatT) each(o => { o.t *= 0.32; o.t2 *= 0.4; });
+    if (model.tallT) each((o, l) => { if (!/aVR/.test(l)) { o.t = Math.max(o.t, 0.35) * 1.9; o.tW = 0.075; o.tShape = 'tall'; } });
+    if (model.scoop) each((o, l) => { o.scoopAmp = 1; if (!/aVR/.test(l)) o.stShape = 'scoop'; if (/V5|V6|II|III|aVF/.test(l)) o.st = -Math.abs(o.st || 0.14); });
+    if (model.discordantT) each(o => { o.discordantT = model.discordantT; });
+    if (model.osborn) each((o, l) => { if (/V[2-6]|II|III|aVF/.test(l)) o.j = model.osborn; else o.j = model.osborn * 0.4; });
+    if (model.epsilon) model.epsilon.forEach(l => { if (out[l]) out[l].eps = 0.18; });
+    if (model.jDepression) each(o => { o.prSeg = -(model.jDepression); });
+    if (model.prDepression) each((o, l) => { o.prSeg = /aVR/.test(l) ? 0.06 : -0.075; });
+
+    /* --- morphology of atrial activity -------------------------- */
+    if (model.pInvert) each(o => { o.p = -Math.abs(o.p) * (o.p < 0 ? 1 : 0.85); });
+    if (model.absentP) each(o => { o.p = 0; o.pNeg = 0; });
+
+    /* --- per-lead explicit overrides ---------------------------- */
+    if (model.st) for (const l in model.st) if (out[l]) out[l].st = model.st[l];
+    if (model.stShape) for (const l in model.stShape) if (out[l]) out[l].stShape = model.stShape[l];
+    else if (model.stShapeAll) each(o => { o.stShape = model.stShapeAll; });
+    if (model.t) for (const l in model.t) if (out[l]) out[l].t = model.t[l];
+    if (model.tShape) for (const l in model.tShape) if (out[l]) out[l].tShape = model.tShape[l];
+    if (model.tW) for (const l in model.tW) if (out[l]) out[l].tW = model.tW[l];
+    if (model.leads) {
+      for (const l in model.leads) {
+        if (!out[l]) continue;
+        const ov = model.leads[l];
+        if (ov._c) { out[l]._c = null; delete out[l]._c; }
+        Object.assign(out[l], ov);
+        if (ov._c) out[l]._c = ov._c;
+        if (ov.q != null || ov.r != null || ov.s != null || ov.r2 != null) out[l]._c = null;
+        if (!out[l]._c) delete out[l]._c;
+      }
+    }
+    if (model.tInv) model.tInv.forEach(l => { if (out[l]) out[l].t = -Math.abs(out[l].t || 0.15); });
+    if (model.qPath) model.qPath.forEach(l => {
+      if (!out[l]) return;
+      out[l]._c = null;
+      const deep = Math.abs(out[l].r) > 0.5;
+      out[l].q = -(deep ? 0.36 : 0.18);
+      out[l].qc = 0.20; out[l].qw = 0.11;
+      out[l].r *= 0.40;
+    });
+    /* deep narrow "pseudoinfarct" Q of hypertrophic cardiomyopathy: the R is preserved */
+    if (model.pseudoQ) model.pseudoQ.forEach(l => {
+      if (!out[l]) return;
+      out[l]._c = null;
+      out[l].q = -(Math.abs(out[l].r) > 0.5 ? 0.45 : 0.25);
+      out[l].qc = 0.15; out[l].qw = 0.065;
+    });
+    if (model.qsPat) model.qsPat.forEach(l => { if (out[l]) { out[l]._c = null; out[l].q = 0; out[l].r = 0.02; out[l].s = -1.15; } });
+    if (model.tallR) model.tallR.forEach(l => {
+      if (!out[l]) return;
+      const p = out[l];
+      if (p._c) return;
+      const target = model.tallRAmp || 0.75;
+      p.r = target; p.s = -Math.abs(p.s) * 0.35;
+    });
+    if (model.delta) each(o => { o.delta = true; });
+    if (model.deltaScale) each(o => { o.delta = true; o.deltaK = model.deltaScale; });
+
+    /* --- finalise ---------------------------------------------- */
+    const qd = (model.qrs == null ? 90 : model.qrs) / 1000;
+    const qt = (model.qt == null ? 400 : model.qt) / 1000;
+    Object.keys(out).forEach((l, i) => {
+      const o = out[l];
+      o.p *= pScale;
+      o.t *= tScale;
+      o.id = l;
+      o.phase = 0.25 + 0.75 * prnd(seed || 'ecg', i * 7 + 3);
+      o.qrsDur = qd;
+      o.qrsSpan = qd * SPAN_K;
+      o.tCenter = o.tCenter || qt * 0.66;
+      o.tW = o.tW || 0.052;
+      o.uCenter = qt + 0.06;
+      if (o.pNeg == null) o.pNeg = 0;
+    });
+
+    /* ectopic and paced beat morphologies */
+    const ectopicDefault = model.ectopicMorph || 'pvc_rv';
+    const makeSet = (morphKey) => {
+      const set = {};
+      ALL_LEADS.concat(extra).forEach(l => { set[l] = baseProfile(l, axis); });
+      applyMorph(set, MORPH[morphKey] || MORPH.pvc_rv);
+      Object.keys(set).forEach(l => {
+        const o = set[l];
+        o.id = l;
+        o.phase = out[l] ? out[l].phase : 0.5;
+        o.qrsDur = (model.ectopicQrs == null ? 150 : model.ectopicQrs) / 1000;
+        o.qrsSpan = o.qrsDur * SPAN_K;
+        o.tCenter = o.qrsDur + (model.ectopicQT == null ? 0.18 : model.ectopicQT);
+        o.tW = 0.060;
+        o.uCenter = o.tCenter + 0.2;
+        o.pNeg = 0;
+        o.ectopic = true;
+        if (o.discordantT === undefined) o.discordantT = 0.30;
+        /* electrolyte and drug patterns shape the wide complex too */
+        if (model.peakedT && !/aVR/.test(l)) {
+          o.t = Math.max(Math.abs(o.t), 0.55) * 1.3; o.tW = 0.045; o.tShape = 'peaked'; o.discordantT = 0;
+        }
+        if (model.flatT) { o.t *= 0.3; }
+        if (model.uWave && !/aVR/.test(l)) { o.u = (model.uAmp == null ? 0.2 : model.uAmp) * 0.8; o.uW = 0.055; }
+        if (model.st) for (const k in model.st) if (k === l) o.st = model.st[k];
+        if (model.t && model.t[l] != null) { o.t = model.t[l]; o.discordantT = 0; }
+        if (model.tShape && model.tShape[l]) o.tShape = model.tShape[l];
+      });
+      if (model.leads) for (const l in model.leads) if (set[l]) Object.assign(set[l], model.leads[l]);
+      return set;
+    };
+    const ectopicAlt = { default: makeSet(ectopicDefault) };
+    ['pvc_rv', 'pvc_lv', 'paced_rv'].forEach(m => { ectopicAlt[m] = makeSet(m); });
+    const ectopic = ectopicAlt.default;
+
+    const paced = makeSet('paced_rv');
+    Object.keys(paced).forEach(l => {
+      paced[l].qrsDur = (model.pacedQrs == null ? 152 : model.pacedQrs) / 1000;
+      paced[l].qrsSpan = paced[l].qrsDur * SPAN_K;
+      paced[l].tCenter = paced[l].qrsDur + 0.30;
+      paced[l].pNeg = 0;
+      paced[l].ectopic = false;
+      paced[l].paced = true;
+    });
+
+    return { sinus: out, ectopic: ectopic, ectopicAlt: ectopicAlt, paced: paced };
+  }
+
+  function applyMorph(out, M) {
+    if (!M) return;
+    if (M.leads) {
+      for (const l in M.leads) {
+        if (!out[l]) continue;
+        const ov = M.leads[l];
+        if (ov._c) { out[l]._c = ov._c; }
+        Object.keys(ov).forEach(k => { if (k !== '_c') out[l][k] = ov[k]; });
+      }
+    }
+    if (M.discordantT) Object.keys(out).forEach(l => { out[l].discordantT = M.discordantT; });
+  }
+
+  /* ------------------------------------------------------------------
+     M2. rhythm / beat schedule
+     ------------------------------------------------------------------ */
   function buildRhythm(model, seed) {
     const rnd = mulberry32(hashStr(seed + ':' + (model.hr || 70) + ':' + (model.rhythm || 'sinus')));
     const kind = model.rhythm || 'sinus';
-    const hr = clamp(model.hr || 72, 18, 320);
+    const hr = clamp(model.hr || 72, 14, 320);
     const rr = 60 / hr;
     const pr = (model.pr == null ? 160 : model.pr) / 1000;
     const qrs = (model.qrs == null ? 90 : model.qrs) / 1000;
@@ -8785,10 +9185,10 @@ window.ECG = window.ECG || {};
     const beats = [];
     const total = 10.8;
     const R = {
-      kind, hr, rr, pr, qrs, qt, beats,
-      twist: kind === 'torsades', vf: kind === 'vf', asys: kind === 'asystole'
+      kind, hr, rr, pr, qrs, qt, beats, total,
+      twist: kind === 'torsades', vf: kind === 'vf', asys: kind === 'asystole',
+      sine: kind === 'sine'
     };
-
     const addBeat = (qrsT, pT, opts) => {
       beats.push(Object.assign({ qrs: qrsT, p: pT, pScale: 1, blocked: false }, opts || {}));
     };
@@ -8797,8 +9197,9 @@ window.ECG = window.ECG || {};
 
     if (kind === 'avb3') {
       const aRate = model.atrialRate || 78, vRate = hr;
+      const wideEscape = model.escapeWide !== false;
       for (let t = 0.28; t < total; t += 60 / aRate) addBeat(null, t);
-      for (let t = 0.9; t < total; t += 60 / vRate) addBeat(t, null);
+      for (let t = 0.9; t < total; t += 60 / vRate) addBeat(t, null, wideEscape ? { wide: true, ectopic: true } : { escape: true });
       R.completeBlock = true;
       return R;
     }
@@ -8807,20 +9208,21 @@ window.ECG = window.ECG || {};
       const group = model.group || 4;
       let t = 0.45, prc = 0.17, i = 0;
       while (t < total) {
-        if (i % group === group - 1) { addBeat(null, t - prc, { blocked: true }); }
-        else { addBeat(t, t - prc); prc = Math.min(0.42, prc + 0.055); }
-        i++; t += rr;
+        if (i % group === group - 1) { addBeat(null, t - prc, { blocked: true }); t += rr * 1.35; }
+        else { addBeat(t, t - prc); prc = Math.min(0.42, prc + 0.055); t += rr; }
+        i++;
       }
-      R.prRange = [0.17, 0.34]; return R;
+      R.prRange = [0.17, 0.34];
+      return R;
     }
 
     if (kind === 'avb2ii') {
       const group = model.group || 3;
       let t = 0.45, i = 0;
       while (t < total) {
-        if (i > 0 && i % group === group - 1) addBeat(null, t - pr);
-        else addBeat(t, t - pr);
-        i++; t += rr;
+        if (i > 0 && i % group === group - 1) { addBeat(null, t - pr, { blocked: true }); t += rr * 1.6; }
+        else { addBeat(t, t - pr); t += rr; }
+        i++;
       }
       return R;
     }
@@ -8832,31 +9234,43 @@ window.ECG = window.ECG || {};
 
     if (kind === 'af') {
       let t = 0.32;
-      while (t < total) { addBeat(t, null); t += rr * (0.55 + 0.85 * rnd()); }
-      R.fibrillate = true; return R;
+      const wide = model.preExcited;
+      while (t < total) {
+        addBeat(t, null, wide ? { wide: true, ectopic: true, jitter: 0.85 + 0.45 * rnd() } : {});
+        t += rr * (0.55 + 0.85 * rnd());
+      }
+      R.fibrillate = true;
+      R.fibAmp = model.fibAmp == null ? (model.coarseAF ? 0.13 : 0.055) : model.fibAmp;
+      return R;
     }
 
     if (kind === 'flutter') {
       const ratio = model.avRatio || Math.max(1, Math.round(300 / hr));
       const ventRR = 60 / (300 / ratio);
-      for (let t = 0.4; t < total; t += ventRR * (model.variableAV ? (0.8 + 0.4 * rnd()) : 1)) addBeat(t, null);
-      R.flutter = true; R.flutterPeriod = 0.2; return R;
+      for (let t = 0.4; t < total; t += ventRR * (model.variableAV ? (0.82 + 0.36 * rnd()) : 1)) addBeat(t, null);
+      R.flutter = true;
+      R.flutterPeriod = 0.2;
+      R.flutterAmp = model.flutterAmp == null ? 0.20 : model.flutterAmp;
+      return R;
     }
 
     if (kind === 'junc' || kind === 'junctional') {
-      for (let t = 0.6; t < total; t += rr) addBeat(t, model.retrogradeP ? t + 0.06 : null);
+      for (let t = 0.6; t < total; t += rr) {
+        if (model.retrogradeP) addBeat(t, t + (model.rp == null ? 0.075 : model.rp), { retrograde: true });
+        else addBeat(t, null);
+      }
       return R;
     }
 
     if (kind === 'ivr' || kind === 'idioventricular') {
-      for (let t = 0.5; t < total; t += rr) addBeat(t, null, { wide: true });
+      for (let t = 0.5; t < total; t += rr) addBeat(t, null, { wide: true, ectopic: true });
       return R;
     }
 
     if (kind === 'paced') {
       const avd = (model.pr == null ? 160 : model.pr) / 1000;
       for (let t = 0.5; t < total; t += rr) {
-        if (model.pacedMode === 'atrial') addBeat(t, t - avd);
+        if (model.pacedMode === 'atrial') addBeat(t, t - avd, { atrialSpike: true });
         else if (model.pacedMode === 'dual') addBeat(t, t - (avd + 0.12), { paced: true, atrialSpike: true });
         else addBeat(t, null, { paced: true });
       }
@@ -8865,34 +9279,64 @@ window.ECG = window.ECG || {};
 
     if (kind === 'mat') {
       let t = 0.4;
-      while (t < total) { addBeat(t, t - (0.12 + 0.1 * rnd()), { pScale: 0.55 + 0.8 * rnd() }); t += rr * (0.7 + 0.5 * rnd()); }
+      while (t < total) {
+        addBeat(t, t - (0.12 + 0.10 * rnd()), { pScale: 0.45 + 1.0 * rnd(), pShapeVar: Math.floor(rnd() * 3) });
+        t += rr * (0.68 + 0.55 * rnd());
+      }
+      R.multiP = true;
       return R;
     }
 
     if (kind === 'vt' || kind === 'torsades') {
-      for (let t = 0.36; t < total; t += rr) addBeat(t, null, { wide: true });
+      for (let t = 0.36; t < total; t += rr) addBeat(t, null, { wide: true, ectopic: true });
+      if (model.dissociatedP) {
+        const aRate = model.atrialRate || 84;
+        for (let t = 0.2; t < total; t += 60 / aRate) addBeat(null, t, { dissociated: true, pScale: 0.8 });
+      }
+      return R;
+    }
+
+    if (kind === 'sine') {
+      for (let t = 0.4; t < total; t += rr) addBeat(t, null, { wide: true, ectopic: true, sine: true });
+      return R;
+    }
+
+    /* sinus arrest / sino-atrial block */
+    if (kind === 'sinus_pause') {
+      let t = 0.42, i = 0;
+      const pauseAfter = model.pauseAfter == null ? 3 : model.pauseAfter;
+      while (t < total) {
+        addBeat(t, model.absentP ? null : t - pr);
+        i++;
+        if (i === pauseAfter) { t += rr * (model.pauseFactor || 2.4); i = 0; }
+        else t += rr;
+      }
+      R.pause = true;
       return R;
     }
 
     /* ectopy patterns: isolated PVC/PAC, bigeminy, trigeminy, couplet, NSVT */
-    if (kind === 'pvc' || kind === 'pac' || kind === 'bigeminy' || kind === 'trigeminy' || kind === 'couplet' || kind === 'nsvt') {
+    if (kind === 'pvc' || kind === 'pac' || kind === 'bigeminy' || kind === 'trigeminy' ||
+        kind === 'couplet' || kind === 'nsvt' || kind === 'multifocal_pvc') {
       const periodic = kind === 'bigeminy' ? 2 : kind === 'trigeminy' ? 3 : 0;
-      let t = 0.45, i = 0;
+      const extras = model.extraCount == null ? 2 : model.extraCount;
+      let t = 0.45, i = 0, extrasDone = 0;
       while (t < total) {
         if (kind === 'nsvt' && i === 5) {
-          for (let k = 0; k < 4; k++) addBeat(t + k * 0.34, null, { wide: true });
-          t += 4 * 0.34; i += 4; continue;
+          for (let k = 0; k < 4; k++) addBeat(t + k * (60 / (model.nsvtRate || 160)), null, { wide: true, ectopic: true });
+          t += 4 * (60 / (model.nsvtRate || 160)) + rr; i += 4; continue;
         }
-        if (kind === 'couplet' && i === 4) {
-          addBeat(t, null, { wide: true });
-          addBeat(t + 0.34, null, { wide: true });
-          t += 0.34 + rr * 1.7; i += 2; continue;
+        if (kind === 'couplet' && extrasDone === 0 && i >= 3) {
+          addBeat(t, null, { wide: true, ectopic: true, morph: model.secondMorph });
+          addBeat(t + 60 / (model.coupletRate || 150), null, { wide: true, ectopic: true, morph: model.secondMorph });
+          t += 60 / (model.coupletRate || 150) + rr * 1.6; i += 2; extrasDone++; continue;
         }
-        const prem = periodic ? (i % periodic === periodic - 1) : (i === 4 || i === 9);
-        if (prem && kind !== 'nsvt') {
-          if (kind === 'pac') addBeat(t, t - 0.13, { pScale: 0.5 });
-          else addBeat(t, null, { wide: true });
-          t += rr * 1.9; i++; continue;
+        const prem = periodic ? (i % periodic === periodic - 1) : (i === 4 || i === 4 + (model.extraGap || 6));
+        if (prem && extrasDone < (periodic ? 999 : extras) && kind !== 'nsvt') {
+          if (kind === 'pac') addBeat(t, t - 0.13, { pScale: 0.5, premature: true });
+          else addBeat(t, null, { wide: true, ectopic: true, morph: (kind === 'multifocal_pvc' && extrasDone % 2) ? 'pvc_lv' : null });
+          extrasDone++;
+          t += rr * (kind === 'pac' ? 1.55 : 1.85); i++; continue;
         }
         addBeat(t, t - pr);
         t += rr; i++;
@@ -8902,14 +9346,15 @@ window.ECG = window.ECG || {};
     }
 
     if (kind === 'svt') {
-      for (let t = 0.3; t < total; t += rr) addBeat(t, model.retrogradeP ? t + model.rp || 0.06 : null);
+      const rp = model.rp == null ? 0.055 : model.rp;
+      for (let t = 0.3; t < total; t += rr) addBeat(t, t + rp, { retrograde: true, pseudoR: model.pseudoR });
       return R;
     }
 
     // sinus family (default)
     let t = 0.42, i = 0;
     while (t < total) {
-      const vary = model.arrhythmia ? 0.12 * Math.sin(i * 1.35) : 0;
+      const vary = model.arrhythmia ? 0.14 * Math.sin(i * 1.35) : 0;
       const pT = model.absentP ? null : t - pr;
       addBeat(t, pT);
       i++;
@@ -8918,106 +9363,229 @@ window.ECG = window.ECG || {};
     return R;
   }
 
-  /* ---------- single-lead signal ---------- */
-  function flutterValue(t, P, R) {
+  /* ------------------------------------------------------------------
+     M3. single-lead signal
+     ------------------------------------------------------------------ */
+  function sawtooth(ph, amp) {
+    /* classic flutter wave: sharp downstroke, then a slow linear return */
+    const s = ph < 0.12 ? -(ph / 0.12) : -(1 - (ph - 0.12) / 0.88);
+    return amp * s;
+  }
+
+  function flutterLead(t, P, R) {
     const per = R.flutterPeriod || 0.2;
+    const amp = R.flutterAmp == null ? 0.20 : R.flutterAmp;
     const ph = ((t % per) + per) % per / per;
-    const tri = 1 - 2 * Math.abs(ph - 0.5) / 0.5;
-    return P.flutter * (0.55 + 0.45 * tri);
+    const pol = P.flutter < 0 ? -1 : 1;
+    return sawtooth(ph, 1) * amp * pol;
   }
 
-  function vfValue(t, P, R, seedPhase) {
-    const env = 0.55 + 0.45 * Math.sin(2 * Math.PI * 0.32 * t + seedPhase);
-    return env * (0.26 * Math.sin(2 * Math.PI * 4.2 * t + seedPhase * 2.1) +
-      0.16 * Math.sin(2 * Math.PI * 6.4 * t + seedPhase * 3.3) +
-      0.10 * Math.sin(2 * Math.PI * 2.6 * t + seedPhase));
+  function fibValue(t, P, R, leadSeed) {
+    const amp = R.fibAmp || 0.055;
+    const s = P.fib == null ? 0.6 : P.fib;
+    let v = 0;
+    const f = [4.4, 5.6, 6.9, 8.3, 9.6];
+    for (let i = 0; i < f.length; i++) {
+      v += Math.sin(2 * Math.PI * f[i] * t + leadSeed * (i + 1.7) + i * 1.31);
+    }
+    const mod = 0.7 + 0.3 * Math.sin(2 * Math.PI * 0.9 * t + leadSeed);
+    return amp * s * (v / 3.2) * mod;
   }
 
-  function qrsValue(d, P, qrsDur, wide) {
-    const dur = wide ? Math.max(qrsDur, 0.135) : qrsDur;
+  function vfValue(t, coarseness, leadSeed) {
+    const f = [3.1, 4.3, 5.2, 6.4, 7.7, 9.1];
+    let v = 0;
+    for (let i = 0; i < f.length; i++) {
+      v += Math.sin(2 * Math.PI * f[i] * t + leadSeed * (i + 1.3) + i * 2.11) / (1 + i * 0.55);
+    }
+    const env = 0.6 + 0.4 * Math.sin(2 * Math.PI * 0.3 * t + leadSeed);
+    return env * v * coarseness;
+  }
+
+  function qrsValue(d, P, opts) {
+    const comps = compsOf(P);
+    const span = spanOf(P);
     let v = 0;
     if (P.delta) {
-      const dd = (d + 0.048) / 0.062;
-      if (dd > 0 && dd < 1) v += 0.42 * P.r * dd;
+      const dd = (d + 0.052) / 0.070;
+      const k = P.deltaK || 1;
+      if (dd > 0 && dd < 1) v += 0.45 * k * netQRS(P) * dd;
     }
-    const qc = 0.09 * dur, rc = 0.36 * dur, sc = 0.68 * dur, r2c = 0.92 * dur;
-    const wq = 0.085 * dur, wr = 0.115 * dur, ws = 0.16 * dur, wr2 = 0.08 * dur;
-    if (d < -wq * 2 || d > dur + wr2 * 3) return v;
-    if (P.q) v += P.q * g(d, qc, wq);
-    if (P.r) v += P.r * g(d, rc, wr);
-    if (P.s) v += P.s * g(d, sc, ws);
-    if (P.r2) v += P.r2 * g(d, r2c, wr2);
-    if (wide) v *= 1.35;
+    for (let i = 0; i < comps.length; i++) {
+      const c = comps[i];
+      const w = c[2] * span;
+      if (w > 0) v += c[0] * pulse((d - c[1] * span) / w);
+    }
+    if (P.eps) v += P.eps * pulse((d - span * 1.06) / 0.014);
     return v;
   }
 
-  function sttValue(d, P, model) {
-    const qd = P.qrsDur || 0.09;
-    let v = 0;
+  function netQRS(P) {
+    const comps = compsOf(P);
+    const span = spanOf(P);
+    let a = 0;
+    for (let i = 0; i < comps.length; i++) a += comps[i][0] * comps[i][2] * span * 0.64;
+    return a;
+  }
+
+  function stValue(d, P, model) {
+    const span = spanOf(P);
     const tc = P.tCenter, tw = P.tW || 0.055;
-    const stStart = qd * 0.72;
-    const stDur = Math.max(0.05, tc - stStart + tw * 1.4);
-    if (d >= stStart && d <= stStart + stDur && P.st) {
-      const rampIn = Math.min(1, (d - stStart) / 0.018);
-      const rampOut = Math.min(1, (stStart + stDur - d) / (tw * 1.6));
-      v += P.st * rampIn * rampOut;
-      if (model.scoop) v -= 0.055 * rampIn * Math.sin(Math.PI * Math.min(1, (d - stStart) / (stDur || 0.2)));
+    const stStart = span * 0.96;
+    const stDur = Math.max(0.05, tc - stStart - tw * 0.4);
+    let v = 0;
+    const st = P.st || 0;
+    if (st && d >= stStart && d <= stStart + stDur) {
+      const u = clamp((d - stStart) / (stDur || 0.2), 0, 1);
+      let shape = 1;
+      switch (P.stShape) {
+        case 'down': shape = 1 - 0.45 * u; break;
+        case 'up': shape = 0.35 + 0.75 * u; break;
+        case 'concave': shape = Math.pow(Math.sin(Math.PI * Math.max(0.001, u)), 0.55); break;
+        case 'coved': shape = u < 0.62 ? 1 : 1 - 0.55 * (u - 0.62) / 0.38; break;
+        case 'scoop': shape = Math.sin(Math.PI * u); break;
+        case 'flat': default: shape = 1;
+      }
+      const rampIn = Math.min(1, (d - stStart) / 0.016);
+      const rampOut = Math.min(1, (stStart + stDur - d) / (tw * 0.7));
+      v += st * shape * rampIn * rampOut;
     }
-    if (P.t && Math.abs(d - tc) < tw * 3.4) v += P.t * g(d, tc, tw);
-    if (P.t2) v += P.t2 * g(d, tc + tw * 2.1, tw * 0.9);
-    if (P.u) v += P.u * g(d, P.uCenter, 0.045);
-    if (P.j) v += P.j * g(d, qd + 0.008, 0.014);
+    if (P.t && Math.abs(d - tc) < tw * 3.6) v += P.t * g(d, tc, tw);
+    if (P.t2) v += P.t2 * g(d, tc + tw * 2.3, tw * 0.95);
+    if (P.tShape === 'biphasic') v += -Math.abs(P.t) * 0.9 * g(d, tc + tw * 2.6, tw * 1.0);
+    if (P.u) v += P.u * g(d, P.uCenter, P.uW || 0.05);
+    if (P.j) v += P.j * g(d, span * 1.02, P.jW || 0.016);
     return v;
   }
 
-  function signal(t, P, model, R, seedPhase) {
+  function netSTT(P) {
+    let a = 0;
+    if (P.t) a += P.t * (P.tW || 0.055);
+    if (P.st) a += P.st * 0.08;
+    return a;
+  }
+
+  function pValue(dp, P, beat, model) {
+    if (dp <= -0.03 || dp >= 0.20) return 0;
+    const s = (beat && beat.pScale) || 1;
     let v = 0;
-    if (model.wander !== false) v += 0.018 * Math.sin(2 * Math.PI * 0.21 * t + seedPhase);
-    if (R.asys) return v + 0.008 * Math.sin(2 * Math.PI * 0.4 * t);
-    if (R.vf) return v + vfValue(t, P, R, seedPhase);
-    if (R.fibrillate) v += 0.03 * Math.sin(2 * Math.PI * 5.3 * t + seedPhase * 4) + 0.022 * Math.sin(2 * Math.PI * 7.1 * t + seedPhase * 2);
-    if (R.flutter) v += flutterValue(t, P, R);
-    if (model.prDepression) {
-      // handled inside beat loop through P wave; simple baseline depression before QRS
+    if (P.pShape === 'broad') {
+      v = P.p * 0.62 * (g(dp, 0.045, 0.030) + g(dp, 0.105, 0.030));
+    } else if (P.pShape === 'peaked') {
+      v = P.p * g(dp, 0.060, 0.024);
+    } else {
+      v = P.p * g(dp, 0.060, 0.031);
     }
+    if (P.pNeg) v += P.pNeg * g(dp, 0.132, 0.030);
+    if (beat && beat.retrograde) v *= 0.85;
+    return v * s;
+  }
+
+  function beatProfile(profiles, beat) {
+    if (!beat) return profiles.sinus;
+    if (beat.paced) return profiles.paced;
+    if (beat.ectopic) return (beat.morph && profiles.ectopicAlt[beat.morph]) || profiles.ectopic;
+    return profiles.sinus;
+  }
+
+  function signal(t, lead, profiles, model, R, seedPhase) {
+    const P0 = profiles.sinus[lead] || profiles.sinus.II;
+    let v = 0;
+    const wanderAmp = model.wanderAmp == null ? 0.018 : model.wanderAmp;
+    v += wanderAmp * Math.sin(2 * Math.PI * 0.22 * t + seedPhase);
+    if (model.tremor) {
+      const a = model.tremor;
+      v += a * (Math.sin(2 * Math.PI * 23.7 * t + seedPhase * 3.1) * 0.6 +
+                Math.sin(2 * Math.PI * 31.3 * t + seedPhase * 1.7) * 0.4) *
+           (0.65 + 0.35 * Math.sin(2 * Math.PI * 4.3 * t + seedPhase));
+      v += a * 0.55 * Math.sin(2 * Math.PI * 2.1 * t + seedPhase * 5.3);
+    }
+    if (model.mains) v += model.mains * Math.sin(2 * Math.PI * 50 * t);
+
+    if (R.asys) return v + 0.006 * Math.sin(2 * Math.PI * 0.4 * t + seedPhase);
+    if (R.vf) return v + vfValue(t, model.vfCoarse === false ? 0.10 : 0.30, seedPhase * 2.7);
+    if (R.fibrillate) v += fibValue(t, P0, R, seedPhase * 3.3);
+    if (R.flutter) v += flutterLead(t, P0, R);
+
     for (let i = 0; i < R.beats.length; i++) {
       const b = R.beats[i];
+      const prof = beatProfile(profiles, b);
+      const P = prof[lead] || prof.II || P0;
       if (b.p != null) {
-        const dp = t - b.p;
-        if (dp > -0.02 && dp < 0.17) {
-          v += P.p * (b.pScale || 1) * g(dp, 0.055, 0.030) * (model.prDepression ? 1 : 1);
-        }
+        v += pValue(t - b.p, P, b, model);
       }
       if (b.qrs == null) continue;
-      const d = t - b.qrs;
-      if (d > -0.09 && d < R.qrs + 0.03) {
+      const jit = b.jitter || 1;
+      const d = (t - b.qrs) / jit;
+      const span = P.qrsSpan || R.qrs * SPAN_K;
+      if (d > -0.10 && d < span + 0.06) {
         let amp = 1;
-        if (model.alternans && i % 2 === 1) amp = 0.68;
-        v += qrsValue(d, P, R.qrs, b.wide) * amp;
-        if (b.paced) v += (Math.abs(d) < 0.004 ? 1.1 : 0);
+        if (model.alternans && i % 2 === 1) amp = 0.66;
+        let q = qrsValue(d, P, b);
+        if (R.twist) {
+          const ang = (LEAD_ANG[lead] == null ? 40 : LEAD_ANG[lead]) * Math.PI / 180;
+          const th = (2 * Math.PI * b.qrs) / (model.twistPeriod || 1.55);
+          q *= Math.cos(ang - th) * 1.55;
+        }
+        v += q * amp;
+        if (b.paced) v += (Math.abs(d + 0.004) < 0.0045 ? 1.4 : 0);
+        if (b.atrialSpike && b.p != null) {
+          const da = t - b.p;
+          v += (Math.abs(da + 0.030) < 0.0045 ? 0.55 : 0);
+        }
       }
-      if (d >= R.qrs * 0.6 && d <= R.qt + 0.16) {
-        v += sttValue(d, P, model);
+      const sttEnd = (P.tCenter || 0.3) + (P.tW || 0.05) * 3.6;
+      if (d >= span * 0.5 && d <= Math.max(sttEnd, R.qt + 0.14)) {
+        const prof2 = P.ectopic ? Object.assign({}, P, {
+          st: (P.st || 0) + (model.stEctopic || 0),
+          t: P.discordantT ? -Math.sign(netQRS(P) || 1) * P.discordantT : P.t
+        }) : P;
+        v += stValue(d, prof2, model);
       }
       if (model.prDepression && b.p != null) {
         const dp2 = t - b.p;
-        if (dp2 > 0.10 && dp2 < R.pr - 0.01) v -= 0.045;
+        if (dp2 > 0.11 && dp2 < R.pr - 0.005) v += (P.prSeg == null ? -0.075 : P.prSeg);
       }
     }
-    if (R.twist) {
-      const ph = Math.cos(Math.PI * t / 1.15);
-      v *= 0.55 + 0.6 * ph;
+    if (model.leadArtifact && model.leadArtifact[lead]) {
+      v += model.leadArtifact[lead] * Math.sin(2 * Math.PI * 7.3 * t + seedPhase);
     }
     return v;
   }
 
-  /* ---------- SVG building ---------- */
+  /* ------------------------------------------------------------------
+     M4. lead misplacement
+     ------------------------------------------------------------------ */
+  const SWAP_MAP = { I: '-I', II: 'III', III: 'II', aVR: 'aVL', aVL: 'aVR', aVF: 'aVF' };
+
+  function makeReader(profiles, model, R, seed) {
+    const raw = (lead, t) => signal(t, lead, profiles, model, R, (profiles.sinus[lead] || {}).phase || 0.4);
+    const swap = model.leadSwap;
+    const precShift = model.precordialHigh;
+    return function read(displayLead, t) {
+      let src = displayLead;
+      let sign = 1;
+      if (swap === 'RA-LA' && SWAP_MAP[displayLead]) {
+        const m = SWAP_MAP[displayLead];
+        if (m.charAt(0) === '-') { src = m.slice(1); sign = -1; } else src = m;
+      }
+      let v = raw(src, t) * sign;
+      if (precShift && /^V[1-4]$/.test(displayLead)) {
+        const n = parseInt(displayLead.slice(1), 10);
+        v = v * 0.45 - raw('V' + Math.min(6, n + 2), t) * 0.55;
+      }
+      return v;
+    };
+  }
+
+  /* ------------------------------------------------------------------
+     M5. SVG building
+     ------------------------------------------------------------------ */
   let uid = 0;
   function round1(x) { return Math.round(x * 10) / 10; }
 
   function gridDefs(id) {
-    const minor = 0.25; // 1 mm
-    const major = minor * 5;
+    const minor = 0.25, major = minor * 5;
     return '<defs><pattern id="' + id + '" width="' + (major * MM) + '" height="' + (major * MM) + '" patternUnits="userSpaceOnUse">' +
       '<rect width="' + (major * MM) + '" height="' + (major * MM) + '" fill="#ffffff"/>' +
       '<path d="M0 0H' + (major * MM) + 'M0 0V' + (major * MM) + '" stroke="#e9a9ae" stroke-width="0.9"/>' +
@@ -9027,16 +9595,15 @@ window.ECG = window.ECG || {};
       '</pattern></defs>';
   }
 
-  function leadPath(lead, P, model, R, cfg) {
+  function leadPath(lead, read, model, R, cfg) {
     const { t0, dur, x, y, w, h } = cfg;
-    const baseline = y + h / 2 + (P.baseline || 0) * PX_PER_MV;
+    const baseline = y + h / 2;
     const pxPerSec = w / dur;
     const step = cfg.step || 0.0025;
-    const seedPhase = P.phase || 0.4;
     const pts = [];
     const maxV = h / 2 / PX_PER_MV - 0.04;
     for (let t = t0; t <= t0 + dur + 1e-9; t += step) {
-      let v = signal(t, P, model, R, seedPhase);
+      let v = read(lead, t);
       v = clamp(v, -maxV, maxV);
       const px = x + (t - t0) * pxPerSec;
       const py = baseline - v * PX_PER_MV;
@@ -9047,26 +9614,25 @@ window.ECG = window.ECG || {};
 
   function buildSVG(config) {
     const { width, height, cells, model, rhythm, entry, labels = true, cal = true } = config;
-    const id = 'g' + (++uid) + '_' + Math.floor(Math.random() * 1e5);
+    const id = 'g' + (++uid) + '_' + (entry && entry.id ? entry.id : 'x');
+    const read = config.read;
     let out = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + width + ' ' + height + '" width="' + width + '" height="' + height + '" role="img" aria-label="' +
       (entry ? E.U.attr(entry.title) : 'ECG mô phỏng') + '">';
     out += gridDefs(id);
     out += '<rect width="100%" height="100%" fill="url(#' + id + ')"/>';
     out += '<rect x="0" y="0" width="' + width + '" height="' + height + '" fill="none" stroke="#d8a5a9" stroke-width="1"/>';
 
-    // draw waveforms first, then labels
     let hl = '';
     cells.forEach(c => {
       if (!c.highlight || !c.lead || c.hidden) return;
       hl += '<rect x="' + c.x + '" y="' + c.y + '" width="' + c.w + '" height="' + c.h + '" fill="#0a63c9" fill-opacity="0.07" stroke="#0a63c9" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 3"/>';
     });
     if (hl) out += hl;
+
     let waves = '';
     cells.forEach(c => {
       if (!c.lead || c.hidden) return;
-      const P = config.profiles[c.lead];
-      if (!P) return;
-      const d = leadPath(c.lead, P, model, rhythm, c);
+      const d = leadPath(c.lead, read, model, rhythm, c);
       waves += '<g clip-path="url(#' + id + '_c' + c.k + ')"><path d="' + d + '" fill="none" stroke="#101418" stroke-width="' + (config.stroke || 1.35) + '" stroke-linejoin="round" stroke-linecap="round"/></g>';
     });
     let clips = '';
@@ -9094,49 +9660,67 @@ window.ECG = window.ECG || {};
     return out;
   }
 
-  /* ---------- public renders ---------- */
+  /* ------------------------------------------------------------------
+     M6. public API
+     ------------------------------------------------------------------ */
   const ECG = E.ECG = {};
+
+  function prepare(entry) {
+    const model = Object.assign({}, (entry && entry.model) || {});
+    if (!model.hr) model.hr = 72;
+    const seed = (entry && (entry.id || entry.title)) || 'ecg';
+    const profiles = buildProfiles(model, seed);
+    const rhythm = buildRhythm(model, seed);
+    const read = makeReader(profiles, model, rhythm, seed);
+    return { model, profiles, rhythm, read, seed };
+  }
+
+  /* extra display leads for right-sided / posterior recordings */
+  function extraLeadsOf(model) {
+    if (model.extraLead === 'right') return ['V4R', 'V5R'];
+    if (model.extraLead === 'posterior') return ['V7', 'V8', 'V9'];
+    if (model.extraLead) return [].concat(model.extraLead);
+    return [];
+  }
 
   ECG.render = function (entry, opts) {
     opts = opts || {};
-    const model = Object.assign({}, entry.model || {});
-    if (!model.hr) model.hr = 72;
-    const profiles = buildProfiles(model);
-    const rhythm = buildRhythm(model, entry.id || entry.title || 'ecg');
-    const W = 1076, H = 448;
-    const CW = 262.5, CH = 104, X0 = 26, Y0 = 8;
+    const prep = prepare(entry);
+    const model = prep.model;
+    const W = 1076, CH = 190, CW = 262.5, X0 = 26, Y0 = 8;
     const rows = [['I', 'aVR', 'V1', 'V4'], ['II', 'aVL', 'V2', 'V5'], ['III', 'aVF', 'V3', 'V6']];
     const cells = [];
     let k = 0;
     rows.forEach((row, r) => row.forEach((lead, c) => {
       cells.push({ k: k++, lead, t0: c * 2.5, dur: 2.5, x: X0 + c * CW, y: Y0 + r * CH, w: CW, h: CH, cal: r === 0 && c === 0 });
     }));
+    const extra = extraLeadsOf(model);
     const stripLead = model.rhythmLead || 'II';
-    cells.push({ k: k++, lead: stripLead, t0: 0, dur: 10, x: X0, y: Y0 + 3 * CH, w: 4 * CW, h: CH, strip: true, step: 0.004 });
+    const strips = [{ lead: stripLead, label: stripLead }].concat(extra.map(l => ({ lead: l, label: l })));
+    strips.forEach((s, i) => {
+      cells.push({ k: k++, lead: s.lead, t0: 0, dur: 10, x: X0, y: Y0 + (3 + i) * CH, w: 4 * CW, h: CH, strip: true, step: 0.004 });
+    });
+    const H = Y0 + (3 + strips.length) * CH;
     if (opts.highlight) cells.forEach(c => { if (opts.highlight.includes(c.lead)) c.highlight = true; });
-    const svg = buildSVG({ width: W, height: H, cells, model, rhythm, entry, profiles, stroke: 1.35 });
-    return svg;
+    return buildSVG({ width: W, height: H, cells, model, rhythm: prep.rhythm, entry, read: prep.read, stroke: 1.35 });
   };
 
   ECG.thumb = function (entry) {
-    const model = Object.assign({}, entry.model || {});
-    if (!model.hr) model.hr = 72;
-    const profiles = buildProfiles(model);
-    const rhythm = buildRhythm(model, entry.id || entry.title || 'ecg');
-    const W = 300, H = 112, H1 = 52, H2 = 52, X0 = 4;
-    const leadA = 'II', leadB = model.libraryThumbLead || 'V2';
+    const prep = prepare(entry);
+    const model = prep.model;
+    const W = 300, H = 212, H1 = 100, H2 = 100, X0 = 4;
+    const leadA = model.thumbLead || 'II';
+    const leadB = model.libraryThumbLead || 'V2';
     const cells = [
       { k: 0, lead: leadA, t0: 0, dur: 5, x: X0, y: 4, w: W - 8, h: H1, step: 0.006 },
       { k: 1, lead: leadB, t0: 0, dur: 5, x: X0, y: 4 + H1 + 4, w: W - 8, h: H2, step: 0.006 }
     ];
-    return buildSVG({ width: W, height: H, cells, model, rhythm, entry, profiles, stroke: 1.15, labels: true, cal: false });
+    return buildSVG({ width: W, height: H, cells, model, rhythm: prep.rhythm, entry, read: prep.read, stroke: 1.15, labels: true, cal: false });
   };
 
-  // generic multi-row strip for the simulator
   ECG.renderLeads = function (model, leads, opts) {
     opts = opts || {};
-    const profiles = buildProfiles(model);
-    const rhythm = buildRhythm(model, opts.seed || 'sim');
+    const prep = prepare({ id: opts.seed || 'sim', title: 'ECG mô phỏng', model });
     const dur = opts.dur || 5;
     const W = opts.width || 900;
     const rowH = opts.rowH || 92;
@@ -9146,20 +9730,30 @@ window.ECG = window.ECG || {};
       k: i, lead, t0: 0, dur, x: X0, y: 6 + i * rowH, w: W - X0 - 6, h: rowH,
       step: opts.step || 0.003, cal: i === 0
     }));
-    return buildSVG({ width: W, height: H, cells, model, rhythm, profiles, stroke: 1.3, labels: true, cal: true });
+    return buildSVG({ width: W, height: H, cells, model: prep.model, rhythm: prep.rhythm, entry: { title: 'ECG mô phỏng' }, read: prep.read, stroke: 1.3, labels: true, cal: true });
   };
 
   ECG.summary = function (entry) {
-    const m = entry.model || {};
+    const m = (entry && entry.model) || {};
     const rate = m.hr || 72;
-    const parts = [];
-    parts.push(rate + ' bpm');
+    const parts = [rate + ' bpm'];
     if (m.qrs != null) parts.push('QRS ' + m.qrs + ' ms');
     if (m.pr != null) parts.push('PR ' + m.pr + ' ms');
     if (m.qt != null) parts.push('QT ' + m.qt + ' ms');
     return parts.join(' · ');
   };
+
+  /* programmatic access used by the automated waveform checker */
+  ECG.sample = function (entry, lead, t) {
+    const prep = prepare(entry);
+    return prep.read(lead, t);
+  };
+  ECG.prepare = prepare;
+  ECG.patterns = Object.keys(MORPH);
 })(window.ECG);
+
+
+
 
 /* ==== 20-content.js ==== */
 /* ============================================================
@@ -9225,8 +9819,7 @@ window.ECG = window.ECG || {};
     })() : '<div class="card pad-lg"><span class="eyebrow">Bắt đầu</span>' +
       '<h2 class="mt-8" style="font-size:21px">Bắt đầu từ nền tảng điện sinh lý</h2>' +
       '<p class="muted small mt-8">Đọc tuần tự từ giải phẫu hệ dẫn truyền đến phân tích ECG có hệ thống.</p>' +
-      '<div class="btn-row mt-16"><a class="btn primary" href="#/lesson/' + ((D.lessons || [])[0] || {}).id + '">Mở bài đầu tiên ' + E.icon('arrowRight') + '</a>' +
-      '<a class="btn" href="#/curriculum">Xem giáo trình</a></div></div>';
+      '<div class="btn-row mt-16"><a class="btn primary" href="#/lesson/' + ((D.lessons || [])[0] || {}).id + '">Mở bài đầu tiên ' + E.icon('arrowRight') + '</a></div></div>';
 
     const modules = [
       { href: '#/library', icon: 'library', title: 'Thư viện ECG', desc: 'Thư viện hình điện tâm đồ tổng hợp theo nhóm bệnh lý, có chế độ đọc mù và so sánh.', n: (D.ecgs || []).length + ' mẫu' },
@@ -9237,39 +9830,45 @@ window.ECG = window.ECG || {};
       { href: '#/ddx', icon: 'diff', title: 'Chẩn đoán phân biệt', desc: 'So sánh song song các cặp bệnh lý hay nhầm lẫn trên ECG.', n: (D.ddx || []).length + ' bảng' }
     ];
 
+    const hasProgress = doneLessons > 0 || quizzes.length > 0 || casesDone > 0 || streak > 0;
+    const anyBook = (D.books || []).some(b => E.Prog.bookProgress(b.id).done > 0);
+    const num = (a, b) => a + ' <span class="muted" style="font-size:12.5px;font-weight:500">/ ' + b + '</span>';
+
+    const stats = hasProgress ?
+      '<div class="stat-strip mb-24">' +
+        '<div><div class="k">Bài học hoàn thành</div><div class="v">' + num(doneLessons, totalLessons) + '</div><div class="s">trên ' + (D.books || []).length + ' quyển</div></div>' +
+        '<div><div class="k">Điểm trắc nghiệm TB</div><div class="v">' + (avgScore == null ? '—' : avgScore + '%') + '</div><div class="s">' + quizzes.length + ' lượt làm bài</div></div>' +
+        '<div><div class="k">Ca lâm sàng đã luyện</div><div class="v">' + num(casesDone, (D.cases || []).length) + '</div><div class="s">' + (casesDone ? 'Tiếp tục luyện ca mới' : 'Chưa luyện ca nào') + '</div></div>' +
+        '<div><div class="k">Chuỗi học tập</div><div class="v">' + streak + ' <span class="muted" style="font-size:12.5px;font-weight:500">ngày</span></div><div class="s">' + (due ? due + ' thẻ cần ôn hôm nay' : 'Không có thẻ đến hạn') + '</div></div>' +
+      '</div>' : '';
+
+    const moduleRows = modules.map(m =>
+      '<a class="mod-row" href="' + m.href + '" title="' + U.attr(m.desc) + '">' +
+      '<span class="ic">' + E.icon(m.icon) + '</span>' +
+      '<span class="t">' + U.esc(m.title) + '</span>' +
+      '<span class="n">' + U.esc(m.n) + '</span></a>').join('');
+
     const bookBars = (D.books || []).map(b => {
       const p = E.Prog.bookProgress(b.id);
-      return '<div style="padding:10px 0;border-bottom:1px solid var(--line)">' +
-        '<div class="row between" style="margin-bottom:6px"><a href="#/book/' + b.id + '" style="font-size:13.5px;font-weight:550">' + U.esc(b.title) + '</a>' +
-        '<span class="tiny muted mono">' + p.done + '/' + p.total + '</span></div>' +
-        '<div class="bar"><i style="width:' + p.pct + '%"></i></div></div>';
+      return '<div class="book-row"><div class="rb"><a href="#/book/' + b.id + '">' + U.esc(b.title) + '</a>' +
+        '<span class="n">' + p.done + '/' + p.total + '</span></div>' +
+        (p.done ? '<div class="bar slim"><i style="width:' + p.pct + '%"></i></div>' : '') + '</div>';
     }).join('');
 
-    return head('Chào mừng đến với ECG Mastery',
-      'Học điện tâm đồ từ cơ chế điện sinh lý đến ra quyết định trong cấp cứu tim mạch — giáo trình 6 quyển, 67 chương, thư viện hình, ca lâm sàng và công cụ đo.',
-      '<a class="btn primary" href="#/curriculum">Giáo trình ' + E.icon('book') + '</a><a class="btn" href="#/workspace">Phân tích ECG ' + E.icon('wave') + '</a>') +
-      '<div class="grid cols-4 mb-24">' +
-        statCard('Bài học hoàn thành', doneLessons + '<span class="small muted"> / ' + totalLessons + '</span>', 'trên ' + (D.books || []).length + ' quyển giáo trình') +
-        statCard('Điểm trắc nghiệm TB', avgScore == null ? '—' : avgScore + '<span class="small muted">%</span>', quizzes.length + ' lượt làm bài') +
-        statCard('Ca lâm sàng đã luyện', String(casesDone), (D.cases || []).length + ' ca trong thư viện') +
-        statCard('Chuỗi học tập', streak + '<span class="small muted"> ngày</span>', due ? due + ' thẻ cần ôn hôm nay' : 'Không có thẻ đến hạn') +
-      '</div>' +
-      '<div class="grid cols-2 mb-24">' +
-        continueCard +
-        '<div class="card"><div class="card-head"><h3>Tiến độ theo quyển</h3><a class="small" href="#/progress">Chi tiết</a></div>' + bookBars + '</div>' +
-      '</div>' +
-      '<h2 style="font-size:18px;margin:30px 0 14px">Các mô-đun học tập</h2>' +
-      '<div class="grid auto">' + modules.map(m =>
-        '<a class="card" href="' + m.href + '" style="text-decoration:none;color:inherit">' +
-        '<div class="row between"><span style="color:var(--accent)">' + E.icon(m.icon) + '</span><span class="tiny muted">' + U.esc(m.n) + '</span></div>' +
-        '<h3 class="mt-8" style="font-size:15.5px">' + U.esc(m.title) + '</h3>' +
-        '<p class="small muted mt-8" style="line-height:1.55">' + U.esc(m.desc) + '</p></a>').join('') +
-      '</div>' +
-      '<div class="callout caution mt-24">' + E.icon('warn', 'ic') +
+    const caution = '<div class="callout caution mt-24">' + E.icon('warn', 'ic') +
       '<div><b>Lưu ý sử dụng.</b> ECG Mastery là công cụ học tập. Toàn bộ hình điện tâm đồ trong ứng dụng là <b>mô hình tổng hợp được tạo bằng thuật toán</b>, không phải bản ghi của bệnh nhân thật, và không thể dùng để thay thế chẩn đoán trên lâm sàng. Không trì hoãn xử trí cấp cứu để tra cứu.</div></div>';
-  }
-  function statCard(k, v, s) {
-    return '<div class="stat"><div class="k">' + U.esc(k) + '</div><div class="v">' + v + '</div><div class="s">' + U.esc(s || '') + '</div></div>';
+
+    return head('Chào mừng đến với ECG Mastery',
+      'Học điện tâm đồ từ cơ chế điện sinh lý đến ra quyết định trong cấp cứu tim mạch — giáo trình 6 quyển, 67 chương, thư viện hình và công cụ phân tích.',
+      '<a class="btn primary" href="#/curriculum">Giáo trình ' + E.icon('book') + '</a>') +
+      stats +
+      '<div class="grid cols-2 mb-24">' +
+        '<div>' + continueCard + caution + '</div>' +
+        '<div class="card"><div class="card-head"><h3>' + (anyBook ? 'Tiến độ theo quyển' : 'Giáo trình') + '</h3>' +
+        '<a class="small" href="' + (anyBook ? '#/progress' : '#/curriculum') + '">' + (anyBook ? 'Chi tiết' : 'Xem giáo trình') + '</a></div>' + bookBars + '</div>' +
+      '</div>' +
+      '<h2 style="font-size:17px;margin:26px 0 12px">Các mô-đun học tập</h2>' +
+      '<div class="mod-list">' + moduleRows + '</div>';
   }
 
   /* ---------------- curriculum ---------------- */
@@ -9366,7 +9965,7 @@ window.ECG = window.ECG || {};
   function ecgCard(e) {
     return '<a class="lib-card" href="#/ecg/' + e.id + '"><div class="thumb" data-thumb="' + e.id + '"></div>' +
       '<div class="body"><h3>' + U.esc(e.title) + '</h3>' +
-      '<div class="meta"><span class="badge">' + U.esc(e.category) + '</span>' + E.diffBadge(e.difficulty) + '</div></div></a>';
+      '<div class="lib-meta"><span class="cat">' + U.esc(e.category) + '</span>' + E.diffBadge(e.difficulty) + '</div></div></a>';
   }
   E.ecgCard = ecgCard;
 
@@ -9581,7 +10180,7 @@ window.ECG = window.ECG || {};
         '<div class="thumb" data-thumb="' + e.id + '"></div>' +
         '<div class="body"><div class="row between"><h3>' + U.esc(e.title) + '</h3>' + (seen ? '<span class="badge green" title="Đã xem">✓</span>' : '') + '</div>' +
         '<div class="tiny muted">' + U.esc(e.rhythm) + ' · ' + (e.model.hr || '—') + ' bpm</div>' +
-        '<div class="meta"><span class="badge">' + U.esc(e.category) + '</span>' + E.diffBadge(e.difficulty) + '</div></div></a>';
+        '<div class="lib-meta"><span class="cat">' + U.esc(e.category) + '</span>' + E.diffBadge(e.difficulty) + '</div></div></a>';
     }).join('');
 
     const html = '<div class="page wide">' +
@@ -9603,7 +10202,7 @@ window.ECG = window.ECG || {};
       (list.length ? '<div class="lib-grid" id="lib-grid">' + cardHtml + '</div>' :
         '<div class="empty">Không có ECG nào khớp bộ lọc. <button class="btn sm" id="lib-reset">Xoá bộ lọc</button></div>') +
       '<div class="callout caution mt-24">' + E.icon('warn', 'ic') +
-      '<div><b>Về nguồn gốc hình ảnh.</b> Các hình trong thư viện là <b>mô hình sóng tổng hợp</b> sinh từ mô hình điện học tối giản (sóng P, phức bộ QRS, đoạn ST, sóng T). Chúng tái hiện các dấu hiệu điện tâm đồ tiêu biểu nhưng không phải bản ghi của bệnh nhân, không có giá trị như bằng chứng lâm sàng và không phản ánh đầy đủ mọi chi tiết của điện tâm đồ thật.</div></div>' +
+      '<div><b>Về nguồn gốc hình ảnh.</b> Các hình trong thư viện là <b>mô hình sóng tổng hợp</b> sinh từ mô hình điện học tối giản (sóng P, phức bộ QRS, đoạn ST, sóng T). Chúng tái hiện các dấu hiệu điện tâm đồ tiêu biểu nhưng không phải bản ghi của bệnh nhân, không có giá trị như bằng chứng lâm sàng và không phản ánh đầy đủ mọi chi tiết của điện tâm đồ thật. Một số dạng sóng được cách điệu hoá có chủ đích — sóng răng cưa của cuồng động nhĩ, hỗn loạn của rung thất, xoắn đỉnh và các artefact — nên chỉ dùng để nhận diện hình thái, không dùng để đo định lượng.</div></div>' +
       '</div>';
 
     return {
@@ -10561,7 +11160,7 @@ window.ECG = window.ECG || {};
 
 
 /* ==== 60-simulator.js ==== */
-/* ============================================================
+﻿/* ============================================================
    ECG simulator — parameter-driven synthetic waveforms
    ============================================================ */
 (function (E) {
@@ -10665,7 +11264,7 @@ window.ECG = window.ECG || {};
     const box = root.querySelector('#sim-ecg');
     const leads = S.leadSet === 'all' ? LEADS12 : LEADS6;
     const model = modelFromState();
-    box.innerHTML = E.ECG.renderLeads(model, leads, { dur: 5, width: 900, rowH: S.leadSet === 'all' ? 62 : 88, seed: 'sim' + S.state.hr + S.state.rhythm + S.state.qrs });
+    box.innerHTML = E.ECG.renderLeads(model, leads, { dur: 5, width: 900, rowH: S.leadSet === 'all' ? 104 : 118, seed: 'sim' + S.state.hr + S.state.rhythm + S.state.qrs });
     const out = root.querySelector('#sim-desc');
     if (out) out.textContent = describe();
   }
@@ -10771,6 +11370,7 @@ window.ECG = window.ECG || {};
 
   E.R.register('simulator', simView);
 })(window.ECG);
+
 
 /* ==== 65-tools.js ==== */
 /* ============================================================
@@ -11730,6 +12330,7 @@ window.ECG = window.ECG || {};
     const streak = E.Prog.streak();
     const weak = E.Prog.weakTopics();
     const due = E.Prog.dueCards();
+    const acts = E.Prog.totalActivities();
 
     const books = (D.books || []).map(b => {
       const p = E.Prog.bookProgress(b.id);
@@ -11775,24 +12376,25 @@ window.ECG = window.ECG || {};
       '<div class="row"><a class="btn" href="#/review">' + E.icon('clock') + ' Ôn tập (' + due.length + ')</a>' +
       '<a class="btn" href="#/settings">' + E.icon('settings') + ' Cài đặt</a></div></div>' +
 
-      '<div class="stat-grid">' +
-        statCard(E.icon('check'), doneLessons + '/' + totalLessons, 'Bài học hoàn thành', Math.round(100 * doneLessons / (totalLessons || 1)) + '% chương trình') +
-        statCard(E.icon('quiz'), accuracy + '%', 'Độ chính xác trắc nghiệm', answered + ' câu đã trả lời') +
-        statCard(E.icon('case'), casesDone + '/' + totalCases, 'Ca lâm sàng đã làm', casesDone ? 'Điểm trung bình ' + avgCase(st.cases) + '%' : 'Chưa có ca nào') +
-        statCard(E.icon('clock'), String(streak), 'Chuỗi ngày học liên tiếp', streak ? 'Tiếp tục duy trì!' : 'Bắt đầu hôm nay') +
+      '<div class="stat-strip">' +
+        '<div><div class="k">Bài học hoàn thành</div><div class="v">' + doneLessons + ' <span class="muted" style="font-size:12.5px;font-weight:500">/ ' + totalLessons + '</span></div><div class="s">' + Math.round(100 * doneLessons / (totalLessons || 1)) + '% chương trình</div></div>' +
+        '<div><div class="k">Độ chính xác trắc nghiệm</div><div class="v">' + accuracy + '%</div><div class="s">' + answered + ' câu đã trả lời</div></div>' +
+        '<div><div class="k">Ca lâm sàng đã làm</div><div class="v">' + casesDone + ' <span class="muted" style="font-size:12.5px;font-weight:500">/ ' + totalCases + '</span></div><div class="s">' + (casesDone ? 'Điểm trung bình ' + avgCase(st.cases) + '%' : 'Chưa có ca nào') + '</div></div>' +
+        '<div><div class="k">Chuỗi ngày học</div><div class="v">' + streak + '</div><div class="s">' + (streak ? 'Tiếp tục duy trì' : 'Bắt đầu hôm nay') + '</div></div>' +
       '</div>' +
 
       '<div class="grid" style="grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:20px">' +
         '<div class="stack">' +
           '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Tiến độ theo quyển</h2><span class="tiny muted">' + doneLessons + ' bài</span></div>' +
-            '<div class="stack mt-16">' + books.map(({ b, p }) =>
-              '<div><div class="row between small"><a href="#/book/' + b.id + '" style="font-weight:500">' + U.esc(b.short || b.title) + '</a>' +
-              '<span class="muted mono">' + p.done + '/' + p.total + '</span></div>' +
-              '<div class="bar mt-8"><i style="width:' + p.pct + '%"></i></div></div>').join('') + '</div></div>' +
+            '<div>' + books.map(({ b, p }) =>
+              '<div class="book-row"><div class="rb"><a href="#/book/' + b.id + '">' + U.esc(b.short || b.title) + '</a>' +
+              '<span class="n">' + p.done + '/' + p.total + '</span></div>' +
+              (p.done ? '<div class="bar slim"><i style="width:' + p.pct + '%"></i></div>' : '') + '</div>').join('') + '</div></div>' +
           '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Hoạt động 12 tuần</h2>' +
-            '<span class="tiny muted">' + E.Prog.totalActivities() + ' hoạt động</span></div>' +
-            '<div class="heatmap mt-16">' + cells.join('') + '</div>' +
-            '<div class="row' + '" style="gap:14px;margin-top:8px"><span class="tiny muted">Ít</span><span class="hm-cell l0"></span><span class="hm-cell l1"></span><span class="hm-cell l2"></span><span class="hm-cell l3"></span><span class="tiny muted">Nhiều</span></div></div>' +
+            '<span class="tiny muted">' + acts + ' hoạt động</span></div>' +
+            '<div class="heatmap mt-16' + (acts ? '' : ' hm-dim') + '">' + cells.join('') + '</div>' +
+            (acts ? '<div class="row" style="gap:14px;margin-top:8px"><span class="tiny muted">Ít</span><span class="hm-cell l0"></span><span class="hm-cell l1"></span><span class="hm-cell l2"></span><span class="hm-cell l3"></span><span class="tiny muted">Nhiều</span></div>' :
+              '<p class="tiny muted mt-16">Chưa có hoạt động. Đọc bài hoặc làm trắc nghiệm để bắt đầu ghi nhận.</p>') + '</div>' +
           '<div class="card pad-lg"><h2 style="font-size:16px">Điểm cần củng cố</h2>' +
             (weak.length ? '<div class="stack mt-16">' + weak.slice(0, 6).map(w =>
               '<div><div class="row between small"><span>' + U.esc(w.topic) + '</span><span class="mono muted">' + w.pct + '%</span></div>' +
@@ -11805,29 +12407,24 @@ window.ECG = window.ECG || {};
             '<h3 class="mt-8" style="font-size:15px">' + U.esc(nextLesson.title) + '</h3>' +
             '<p class="small muted mt-8">' + U.esc(nextLesson.subtitle || '') + '</p>' +
             '<a class="btn primary mt-16" href="#/lesson/' + nextLesson.id + '">Học tiếp ' + E.icon('arrowRight') + '</a></div>' : '') +
-          '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Đã đánh dấu</h2><span class="tiny muted">' + bm.length + '</span></div>' +
-            (bm.length ? bm.map(x => '<a class="side-row" href="' + x.href + '"><span class="badge">' + x.kind + '</span><span class="small">' + U.esc(x.label) + '</span></a>').join('') :
-              '<p class="small muted mt-8">Chưa có mục nào. Dùng biểu tượng đánh dấu trong bài học hoặc trang ECG.</p>') + '</div>' +
-          '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Ghi chú của bạn</h2><span class="tiny muted">' + notes.length + '</span></div>' +
-            (notes.length ? notes.map(n => '<div class="note-item"><a href="' + n.href + '" class="small" style="font-weight:600">' + U.esc(n.label) + '</a>' +
-              '<p class="small muted mt-8" style="line-height:1.55">' + U.esc(n.text.slice(0, 160)) + (n.text.length > 160 ? '…' : '') + '</p></div>').join('') :
-              '<p class="small muted mt-8">Ghi chú bạn tạo trong bài học sẽ xuất hiện ở đây.</p>') + '</div>' +
-          '<div class="card pad-lg"><h2 style="font-size:16px">Lịch sử trắc nghiệm</h2>' +
-            (quizzes.length ? quizzes.slice(0, 8).map(q =>
+          (bm.length ? '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Đã đánh dấu</h2><span class="tiny muted">' + bm.length + '</span></div>' +
+            bm.map(x => '<a class="side-row" href="' + x.href + '"><span class="badge">' + x.kind + '</span><span class="small">' + U.esc(x.label) + '</span></a>').join('') + '</div>' : '') +
+          (notes.length ? '<div class="card pad-lg"><div class="row between"><h2 style="font-size:16px">Ghi chú của bạn</h2><span class="tiny muted">' + notes.length + '</span></div>' +
+            notes.map(n => '<div class="note-item"><a href="' + n.href + '" class="small" style="font-weight:600">' + U.esc(n.label) + '</a>' +
+              '<p class="small muted mt-8" style="line-height:1.55">' + U.esc(n.text.slice(0, 160)) + (n.text.length > 160 ? '...' : '') + '</p></div>').join('') + '</div>' : '') +
+          (quizzes.length ? '<div class="card pad-lg"><h2 style="font-size:16px">Lịch sử trắc nghiệm</h2>' +
+            quizzes.slice(0, 8).map(q =>
               '<div class="row between" style="padding:7px 0;border-bottom:1px solid var(--line)">' +
               '<div><div class="small">' + (q.mode === 'exam' ? 'Đề tính giờ' : 'Luyện tập') + (q.topic ? ' · ' + U.esc(q.topic) : '') + '</div>' +
               '<div class="tiny muted">' + U.fmtDate(q.date) + '</div></div>' +
-              '<span class="badge ' + (Math.round(100 * q.score / q.total) >= 70 ? 'green' : 'amber') + '">' + q.score + '/' + q.total + '</span></div>').join('') :
-              '<p class="small muted mt-8">Chưa có lượt nào.</p>') + '</div>' +
+              '<span class="badge ' + (Math.round(100 * q.score / q.total) >= 70 ? 'green' : 'amber') + '">' + q.score + '/' + q.total + '</span></div>').join('') + '</div>' : '') +
+          (bm.length || notes.length || quizzes.length ? '' :
+            '<div class="empty-line">Đánh dấu, ghi chú và lịch sử trắc nghiệm sẽ xuất hiện ở đây khi bạn bắt đầu học.</div>') +
         '</div>' +
       '</div></div>';
 
     return { title: 'Tiến độ', html };
 
-    function statCard(icon, v, label, sub) {
-      return '<div class="stat-card"><div class="ic">' + icon + '</div><div><div class="v">' + v + '</div>' +
-        '<div class="k">' + U.esc(label) + '</div><div class="tiny muted mt-8">' + U.esc(sub) + '</div></div></div>';
-    }
     function avgCase(cases) {
       const vals = Object.values(cases || {});
       if (!vals.length) return 0;
